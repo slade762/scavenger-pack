@@ -10,7 +10,7 @@
   "density": 0.52167857,
   "clumpSize": 0.5,
   "colorVariation": 1.918796,
-  "brightness": 0.5,
+  "brightness": 1.0009314,
   "height": 0.72480357,
   "heightRandom": 0.25230262,
   "lean": 4.1268406,
@@ -23,7 +23,7 @@
   "ambient": true,
   "trample": true,
   "recoverSeconds": 6.0,
-  "renderChunks": 4,
+  "renderChunks": 8,
   "renderDistance": 128,
   "nearDistance": 32,
   "shaderPackFallback": true

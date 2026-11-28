@@ -136,7 +136,7 @@
 	headlampCone = true
 	#Headlamp cone length in blocks.
 	#Range: 1.0 ~ 12.0
-	headlampConeLength = 4.0
+	headlampConeLength = 2.5
 	#Headlamp cone strength at the lamp (fades to 0 at the end).
 	#Range: 0.0 ~ 1.0
 	headlampConeAlpha = 0.22
@@ -657,7 +657,7 @@
 	#Options: stalker (muted, green shadows, warm grey highlights), tarkov (cold blue-grey, contrasty),
 	#vanilla_plus (light touch, close to normal colors), off.
 	#Cycle presets in game with the color grade key (F7 by default, Controls > Zone Tactical).
-	preset = "off"
+	preset = "vanilla_plus"
 	#How strong the grade is. 1.0 = full, 0.5 = half way between Elaris' look and the grade.
 	#Range: 0.0 ~ 1.0
 	strength = 1.0
@@ -826,7 +826,117 @@
 	#Range: 2.0 ~ 6.0
 	armourSleeve = 3.75
 
-
 [native_look]
+	#0.93.9: with NO shader pack on (plain Embeddium), draw the SCAVENGER colour grade (F7 presets) and the
+	#Zone FX (radiation grain, psi fringe, emission pulse, low health, lens rain, visor dirt, vignette) in one cheap
+	#full-screen pass. Does nothing while a shader pack is on.
 	enabled = true
-	sunShadows = false
+	#Sun shadows without a shader pack: terrain near you is drawn again from the sun into a small
+	#depth map, and blocks the sun can't see get darker. Terrain only for now (players and mobs don't cast or get them).
+	sunShadows = true
+	#How far around you shadows reach, in blocks (half the width of the shadow area).
+	#Range: 16.0 ~ 128.0
+	shadowDistance = 48.0
+	#Shadow map size: 512, 1024, 2048 or 4096. Bigger = sharper but slower. With shadowDistance 48,
+	#1024 gives about 10 texels per block (crisp, slightly pixel-edged).
+	#Range: 512 ~ 4096
+	shadowResolution = 1024
+	#How dark shadows are. 0.45 = shaded side is 45% darker in full sun.
+	#Range: 0.0 ~ 0.9
+	shadowStrength = 0.45
+	#Tilts the sun's path north/south in degrees so midday shadows aren't straight down (like shader packs' sun path rotation).
+	#Range: -45.0 ~ 45.0
+	sunPathTilt = 25.0
+	#Moonlight shadows at night, as a share of the daytime strength. 0 = none.
+	#Range: 0.0 ~ 1.0
+	moonShadows = 0.35
+	#Redraw the shadow map every N frames (1 = every frame). 2 roughly halves the cost; shadows still follow you smoothly.
+	#Range: 1 ~ 6
+	shadowInterval = 4
+	#Headlamp spotlight brightness without a shader pack (yours, other players' and NPCs'). 0 = off.
+	#Range: 0.0 ~ 4.0
+	headlampIntensity = 1.3
+	#How far headlamp beams reach, in blocks.
+	#Range: 12.0 ~ 64.0
+	headlampRange = 40.0
+	#Headlamp beam half-angle in degrees (wider = a bigger, softer circle).
+	#Range: 10.0 ~ 60.0
+	headlampAngle = 30.0
+	#Our own sky without a shader pack: blue gradient, sun glow and drifting clouds (vanilla clouds hidden while it's on).
+	sky = true
+	#Cloud cover for the native sky. 0 = clear (and vanilla clouds come back), 0.5 = scattered, 1 = overcast. Rain adds more.
+	#Range: 0.0 ~ 1.0
+	clouds = 0.5
+	#Distance haze on nearby terrain, in the sky's colour. 1 = light haze (about a third at the edge of your render distance), 0 = none.
+	#Range: 0.0 ~ 3.0
+	haze = 1.5
+	#Warm sunlight / cool shade on terrain in daytime. 0 = off, 1 = default.
+	#Range: 0.0 ~ 2.0
+	sunTint = 1.0
+	#Cloud size (bigger = bigger clouds).
+	#Range: 150.0 ~ 2000.0
+	cloudScale = 500.0
+	#Cloud edge softness (small = crisp edges).
+	#Range: 0.02 ~ 0.4
+	cloudSoftness = 0.08
+	#Fine detail eating into cloud edges (0 = smooth blobs).
+	#Range: 0.0 ~ 0.6
+	cloudDetail = 0.18
+	#How visible headlamp beams are in the air (dust/haze in the beam), in the dark. 0 = off.
+	#Range: 0.0 ~ 0.5
+	headlampBeamHaze = 0.025
+	#Light rays (sun shafts) through trees, windows and gaps, strongest looking toward the sun. Needs sunShadows. 0 = off.
+	#Range: 0.0 ~ 3.0
+	sunRays = 2.0
+	#Players, NPCs and mobs near you cast sun shadows (and block light rays).
+	entityShadows = true
+	#How far from you entities cast shadows, in blocks.
+	#Range: 8.0 ~ 48.0
+	entityShadowDistance = 24.0
+	#You cast a shadow too (also in first person).
+	selfShadow = true
+	#Soft reflections on water (and ice) of the sky and whatever is on screen. 0 = off, 1 = default.
+	#Range: 0.0 ~ 2.0
+	reflections = 1.0
+	#Sunlight glowing through leaves and grass when you look toward the sun (like shader packs' subsurface light). 0 = off.
+	#Range: 0.0 ~ 3.0
+	leafGlow = 1.75
+	#Distant terrain gets softer the deeper it is in the haze. 0 = off.
+	#Range: 0.0 ~ 2.0
+	fogBlur = 1.0
+	#How tightly the leaf glow hugs the sun's direction: small = glows over a wide area, big = only right around the sun.
+	#Range: 0.5 ~ 8.0
+	leafGlowFocus = 2.0
+	#Haze on Distant Horizons terrain (reads DH's depth). Debug switch.
+	hazeOnDistantHorizons = true
+	#Shadow edge softness (blur radius in shadow-map pixels). 0 = hard edges.
+	#Range: 0.0 ~ 4.0
+	shadowSoftness = 1.0
+	#Anti-aliasing (FXAA) on the finished picture: smoother edges, less shimmer in the distance. 0 = off, 1 = full.
+	#Range: 0.0 ~ 1.0
+	antiAliasing = 0.0
+	#Debug picture: 0 = normal, 1 = depth sources (red Minecraft, green Distant Horizons, blue hand), 2 = distance bands.
+	#Range: 0 ~ 2
+	debugView = 0
+	#Steadies the far distance while you stand still (blends with the last frame, stops Distant Horizons edge flicker). 0 = off.
+	#Range: 0.0 ~ 0.9
+	steadyDistance = 0.6
+	#Soft bloom: bright things (sun, sky gaps, lamps, fire) bleed a soft glow. 0 = off.
+	#Range: 0.0 ~ 2.0
+	bloom = 1.0
+	#How bright something must be to glow (lower = more things glow).
+	#Range: 0.3 ~ 0.95
+	bloomThreshold = 0.9
+	#Light sources (end rods, torches, lanterns, glowstone...) shine brighter than anything they light, so they really glow. 0 = off, 1.5 = default, 3 = blinding.
+	#Range: 0.0 ~ 3.0
+	emissive = 1.5
+	#At night the bloom kicks in on dimmer lights and gets stronger (0 = same as day, 1 = default).
+	#Range: 0.0 ~ 2.0
+	bloomNight = 1.0
+	#Light ray colour by day: 0 = pale gold, 1 = orange.
+	#Range: 0.0 ~ 1.5
+	sunRaysWarmth = 0.6
+	#Darker nights: how much of the moon/sky light is taken away at night (torches and lamps keep full strength). 0 = vanilla.
+	#Range: 0.0 ~ 0.95
+	nightDarkness = 0.65
+
