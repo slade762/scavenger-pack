@@ -826,3 +826,28 @@
 	#Range: 2.0 ~ 6.0
 	armourSleeve = 3.75
 
+[native_look]
+	#0.93.9: with NO shader pack on (plain Embeddium), draw the SCAVENGER colour grade (F7 presets) and the
+	#Zone FX (radiation grain, psi fringe, emission pulse, low health, lens rain, visor dirt, vignette) in one cheap
+	#full-screen pass. Does nothing while a shader pack is on.
+	enabled = true
+	#Sun shadows without a shader pack: terrain near you is drawn again from the sun into a small
+	#depth map, and blocks the sun can't see get darker. Terrain only for now (players and mobs don't cast or get them).
+	sunShadows = false
+	#How far around you shadows reach, in blocks (half the width of the shadow area).
+	#Range: 16.0 ~ 128.0
+	shadowDistance = 48.0
+	#Shadow map size: 512, 1024, 2048 or 4096. Bigger = sharper but slower. With shadowDistance 48,
+	#1024 gives about 10 texels per block (crisp, slightly pixel-edged).
+	#Range: 512 ~ 4096
+	shadowResolution = 1024
+	#How dark shadows are. 0.45 = shaded side is 45% darker in full sun.
+	#Range: 0.0 ~ 0.9
+	shadowStrength = 0.45
+	#Tilts the sun's path north/south in degrees so midday shadows aren't straight down (like shader packs' sun path rotation).
+	#Range: -45.0 ~ 45.0
+	sunPathTilt = 25.0
+	#Moonlight shadows at night, as a share of the daytime strength. 0 = none.
+	#Range: 0.0 ~ 1.0
+	moonShadows = 0.35
+
