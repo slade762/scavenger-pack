@@ -657,7 +657,7 @@
 	#Options: stalker (muted, green shadows, warm grey highlights), tarkov (cold blue-grey, contrasty),
 	#vanilla_plus (light touch, close to normal colors), off.
 	#Cycle presets in game with the color grade key (F7 by default, Controls > Zone Tactical).
-	preset = "vanilla_plus"
+	preset = "stalker"
 	#How strong the grade is. 1.0 = full, 0.5 = half way between Elaris' look and the grade.
 	#Range: 0.0 ~ 1.0
 	strength = 1.0
@@ -939,4 +939,7 @@
 	#Darker nights: how much of the moon/sky light is taken away at night (torches and lamps keep full strength). 0 = vanilla.
 	#Range: 0.0 ~ 0.95
 	nightDarkness = 0.65
+	#How visible OTHER players' and NPCs' headlamp beams are in the air (headlampBeamHaze is yours).
+	#Range: 0.0 ~ 0.5
+	headlampBeamHazeOthers = 0.05
 
