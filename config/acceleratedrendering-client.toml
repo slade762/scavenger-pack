@@ -202,7 +202,7 @@
 	#- DISABLED: Block entity filter will be disabled and all block entities will be accelerated.
 	#- ENABLED: Block entity filter will test if the block entities should be accelerated when rendering based on the filter values and the filter type.
 	#Allowed Values: DISABLED, ENABLED
-	block_entity_filter = "DISABLED"
+	block_entity_filter = "ENABLED"
 	#- DISABLED: Item filter will be disabled and all items will be accelerated.
 	#- ENABLED: Item filter will test if the items should be accelerated when rendering based on the filter values and the filter type.
 	#Allowed Values: DISABLED, ENABLED
@@ -239,7 +239,7 @@
 	entity_filter_values = ["extinction:.*", "pomkotsmechs:.*", "pomkotsmechsextension:.*"]
 	#You can configure the block entity filter by this list.
 	#Block entity filter will use this list and the filter type to determine if a block entity can pass the filter.
-	block_entity_filter_values = []
+	block_entity_filter_values = ["minecraft:banner"]
 	#You can configure the item filter by this list.
 	#Item filter will use this list and the filter type to determine if an item can pass the filter.
 	item_filter_values = []

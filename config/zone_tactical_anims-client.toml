@@ -427,7 +427,7 @@
 	#Shaders: players' slung (back) guns cast a shadow. false = no back gun in the shadow (cheaper).
 	backGunShadow = false
 	#TaCZ NPCs (scavengers, bandits, military) put their gun away when they are not fighting: no gun drawn until they aim or get hurt. Also a big FPS saving where NPCs gather.
-	npcIdleHolster = true
+	npcIdleHolster = false
 	#Seconds a TaCZ NPC keeps its gun out after it last aimed or was hurt.
 	#Range: 1 ~ 120
 	npcCombatSeconds = 10
@@ -657,7 +657,7 @@
 	#Options: stalker (muted, green shadows, warm grey highlights), tarkov (cold blue-grey, contrasty),
 	#vanilla_plus (light touch, close to normal colors), off.
 	#Cycle presets in game with the color grade key (F7 by default, Controls > Zone Tactical).
-	preset = "stalker"
+	preset = "vanilla_plus"
 	#How strong the grade is. 1.0 = full, 0.5 = half way between Elaris' look and the grade.
 	#Range: 0.0 ~ 1.0
 	strength = 1.0
@@ -911,7 +911,7 @@
 	hazeOnDistantHorizons = true
 	#Shadow edge softness (blur radius in shadow-map pixels). 0 = hard edges.
 	#Range: 0.0 ~ 4.0
-	shadowSoftness = 1.0
+	shadowSoftness = 0.0
 	#Anti-aliasing (FXAA) on the finished picture: smoother edges, less shimmer in the distance. 0 = off, 1 = full.
 	#Range: 0.0 ~ 1.0
 	antiAliasing = 0.0
@@ -939,7 +939,34 @@
 	#Darker nights: how much of the moon/sky light is taken away at night (torches and lamps keep full strength). 0 = vanilla.
 	#Range: 0.0 ~ 0.95
 	nightDarkness = 0.65
+	#Darker interiors: sky light fades faster the further it reaches inside (doors and windows stay bright, back rooms go dark). 0 = vanilla, 1 = cave-dark.
+	#Range: 0.0 ~ 1.0
+	indoorDarkness = 0.6
+	#Lamp light falls off faster away from the lamp (smaller, stronger pools of light; light levels and mob spawning unchanged). 0 = vanilla.
+	#Range: 0.0 ~ 1.0
+	blockLightFalloff = 0.5
+	#Warm (orange) tint on surfaces lit by torches, lanterns, candles and fire. 0 = vanilla.
+	#Range: 0.0 ~ 1.0
+	blockLightWarmth = 0.5
+	#Rain is darker and moodier: the whole picture and the rain haze dim while it rains. 0 = off.
+	#Range: 0.0 ~ 1.0
+	rainDarkness = 0.4
+	#Diagnostics: every 10 s, log how many milliseconds of GPU time each native-look part takes (sun shadow map, light rays, post passes) and the frame time. For tuning FPS.
+	nativeLookTimings = false
 	#How visible OTHER players' and NPCs' headlamp beams are in the air (headlampBeamHaze is yours).
 	#Range: 0.0 ~ 0.5
 	headlampBeamHazeOthers = 0.05
+
+[dialogue]
+	#0.94.0: STALKER 2-style talk screen for Custom NPCs (compact option bars in the NPC's faction colour,
+	#the NPC's line typed out underneath). Off = the old Custom NPCs dialog window.
+	enabled = true
+	#Letters per second when an NPC's line types out (0 = show it all at once).
+	#Range: 0.0 ~ 400.0
+	typingSpeed = 45.0
+	#Little blips as an NPC's line types out (each NPC has its own pitch).
+	blips = true
+	#Blip loudness.
+	#Range: 0.0 ~ 1.0
+	blipVolume = 0.35
 

@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "trackingMode": "COMBINED",
   "maxDurationSeconds": 60,
   "maxSteps": 50,
