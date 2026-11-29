@@ -1,12 +1,12 @@
 name = "SCAVENGER"
 author = "Slade"
-version = "2026.11.29.0605"
+version = "2026.11.29.1006"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c2f09ffcfd365bbbc2e446f37c7cd4f276d3bda437cf9b98eed517a8d872af36"
+hash = "718082b40c4bdfb87333739b8518cc22d97650dde17e7cbd95cf39d7277ebe95"
 
 [versions]
 forge = "47.4.29"

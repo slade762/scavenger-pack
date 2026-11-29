@@ -657,7 +657,7 @@
 	#Options: stalker (muted, green shadows, warm grey highlights), tarkov (cold blue-grey, contrasty),
 	#vanilla_plus (light touch, close to normal colors), off.
 	#Cycle presets in game with the color grade key (F7 by default, Controls > Zone Tactical).
-	preset = "vanilla_plus"
+	preset = "off"
 	#How strong the grade is. 1.0 = full, 0.5 = half way between Elaris' look and the grade.
 	#Range: 0.0 ~ 1.0
 	strength = 1.0
@@ -861,7 +861,7 @@
 	headlampRange = 40.0
 	#Headlamp beam half-angle in degrees (wider = a bigger, softer circle).
 	#Range: 10.0 ~ 60.0
-	headlampAngle = 30.0
+	headlampAngle = 42.0
 	#Our own sky without a shader pack: blue gradient, sun glow and drifting clouds (vanilla clouds hidden while it's on).
 	sky = true
 	#Cloud cover for the native sky. 0 = clear (and vanilla clouds come back), 0.5 = scattered, 1 = overcast. Rain adds more.
@@ -884,7 +884,7 @@
 	cloudDetail = 0.18
 	#How visible headlamp beams are in the air (dust/haze in the beam), in the dark. 0 = off.
 	#Range: 0.0 ~ 0.5
-	headlampBeamHaze = 0.025
+	headlampBeamHaze = 0.015
 	#Light rays (sun shafts) through trees, windows and gaps, strongest looking toward the sun. Needs sunShadows. 0 = off.
 	#Range: 0.0 ~ 3.0
 	sunRays = 2.0
