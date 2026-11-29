@@ -1,4 +1,5 @@
 #version 150
+// SCAVENGER (11/29): ZTA headlamps baked in (zta also patches at compile time; this works even if that hook misses)
 
 in vec3 Position;
 in vec4 Color;
@@ -27,6 +28,9 @@ uniform vec4 WfWave4;
 uniform vec4 WfWave5;
 
 out float vertexDistance;
+out vec3 zta_kjPos;
+out vec3 zta_kjBase;
+out float zta_kjLm;
 out vec4 vertexColor;
 out vec2 texUV;               // tuft texture coordinate (x < 0 = this vertex has no texture)
 
@@ -660,6 +664,10 @@ void main() {
     vertexColor = vec4(baseCol, 1.0) * light;
     texUV = tuftRegion > 0.5 ? tuftUV(tuftRegion, tuftEdge, fTex, TuftAtlas) : vec2(-1.0);
 
+    vec4 zta_view = ModelViewMat * vec4(p, 1.0);
+    zta_kjPos = transpose(mat3(ModelViewMat)) * zta_view.xyz;
+    zta_kjBase = baseCol;
+    zta_kjLm = dot(light.rgb, vec3(0.299, 0.587, 0.114));
     gl_Position = ProjMat * ModelViewMat * vec4(p, 1.0);
     vertexDistance = fogDistance((ModelViewMat * vec4(p, 1.0)).xyz, FogShape);
 }
