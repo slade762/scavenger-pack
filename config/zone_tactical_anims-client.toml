@@ -380,8 +380,6 @@
 	#0.78: size of the quest / PDA job diamonds and their text (1.0 = the 0.77 size).
 	#Range: 0.4 ~ 1.5
 	markerScale = 0.75
-	#0.78: draw headlamps (yours and other players') with Sodium Dynamic Lights. Needs the server's headlamp.serverLightBlocks off.
-	dynamicHeadlamp = true
 	#0.83: never draw the vanilla armour row (the inventory shows your armour).
 	hideArmorBar = true
 	#Never draw the vanilla hearts row (Anomaly Zone's health panel shows your health). 0.85: the panel is kept.
@@ -395,6 +393,9 @@
 	#How far other people's headlamp beams reach (blocks). Each beam stops at the first wall it hits.
 	#Range: 8.0 ~ 64.0
 	headlampOthersRange = 32.0
+	#0.78: extra block light from headlamps (yours and other players') with Sodium Dynamic Lights.
+	#0.94.1 (Ward 11/29): off by default - the shader / native-look spotlight lights the world for everyone. Turn on if a lamp gives no light.
+	dynamicHeadlampLights = false
 
 [holster]
 	#Gun in hotbar slot 1 is slung on your back when not held. 1 draws it, 1 again (or H) slings it.
@@ -657,7 +658,7 @@
 	#Options: stalker (muted, green shadows, warm grey highlights), tarkov (cold blue-grey, contrasty),
 	#vanilla_plus (light touch, close to normal colors), off.
 	#Cycle presets in game with the color grade key (F7 by default, Controls > Zone Tactical).
-	preset = "off"
+	preset = "stalker"
 	#How strong the grade is. 1.0 = full, 0.5 = half way between Elaris' look and the grade.
 	#Range: 0.0 ~ 1.0
 	strength = 1.0
@@ -860,7 +861,7 @@
 	#Range: 12.0 ~ 64.0
 	headlampRange = 40.0
 	#Headlamp beam half-angle in degrees (wider = a bigger, softer circle).
-	#Range: 10.0 ~ 60.0
+	#Range: 10.0 ~ 70.0
 	headlampAngle = 42.0
 	#Our own sky without a shader pack: blue gradient, sun glow and drifting clouds (vanilla clouds hidden while it's on).
 	sky = true
