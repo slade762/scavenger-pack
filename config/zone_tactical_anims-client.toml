@@ -945,7 +945,7 @@
 	indoorDarkness = 0.6
 	#Lamp light falls off faster away from the lamp (smaller, stronger pools of light; light levels and mob spawning unchanged). 0 = vanilla.
 	#Range: 0.0 ~ 1.0
-	blockLightFalloff = 0.5
+	blockLightFalloff = 0.3
 	#Warm (orange) tint on surfaces lit by torches, lanterns, candles and fire. 0 = vanilla.
 	#Range: 0.0 ~ 1.0
 	blockLightWarmth = 0.5
