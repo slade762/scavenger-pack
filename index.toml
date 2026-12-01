@@ -6902,10 +6902,6 @@ file = "mods/TreeChop-1.20.1-forge-0.19.0-fixed.jar"
 hash = "219fbe5bf8d862dc7b524ca5a0151f66bba4d53a01010858e136a9e8c4d55d4f"
 
 [[files]]
-file = "mods/trmtr-1.20.1-1.0.0-forge.jar"
-hash = "b6242d714ada9003be934d430460447210bb0ee29ab6a901b679552fc81b209a"
-
-[[files]]
 file = "mods/true-window.pw.toml"
 hash = "bb3ea6105a33a7915c9a8e908a28e304b8c9b586239ba5729f3ec8dbde21f686"
 metafile = true
