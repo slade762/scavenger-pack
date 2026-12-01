@@ -205,3 +205,11 @@
 	#0.88.5: Custom NPCs' "Quest Complete" / "New Quest" lines stay out of chat (the toast pop-up still shows).
 	noQuestChat = true
 
+[titanFire]
+	#1.0.8: titan weapons fire as soon as the trigger is pulled. Stock Titan Combat makes you hold the trigger for the
+	#weapon's raise time (0.3-0.8 s) before every new burst, and a quick tap often fired nothing.
+	quickFire = true
+	#Ticks to bring a holstered (lowered) gun up before the first shot (stock 6-16; 20 ticks = 1 s).
+	#Range: 0 ~ 40
+	raiseLoweredTicks = 4
+

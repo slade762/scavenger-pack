@@ -971,3 +971,9 @@
 	#Range: 0.0 ~ 1.0
 	blipVolume = 0.35
 
+[titanCamera]
+	#1.0.8: Titan Combat camera shake (titan footsteps, landings, explosions, heavy weapons). Off by default.
+	shake = false
+	#1.0.8: the camera kicks up when a titan weapon fires. Off by default.
+	recoil = false
+
