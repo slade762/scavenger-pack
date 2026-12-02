@@ -230,4 +230,6 @@
 	#Highest rise (blocks) a titan climbs without jumping.
 	#Range: 0.6 ~ 3.0
 	stepHeight = 2.1
+	#1.0.24: titans aren't slowed by berry bushes, cobwebs, powder snow, soul sand or honey.
+	ignoreSlowTerrain = true
 

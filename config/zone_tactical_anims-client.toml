@@ -831,7 +831,7 @@
 	#0.93.9: with NO shader pack on (plain Embeddium), draw the SCAVENGER colour grade (F7 presets) and the
 	#Zone FX (radiation grain, psi fringe, emission pulse, low health, lens rain, visor dirt, vignette) in one cheap
 	#full-screen pass. Does nothing while a shader pack is on.
-	enabled = false
+	enabled = true
 	#Sun shadows without a shader pack: terrain near you is drawn again from the sun into a small
 	#depth map, and blocks the sun can't see get darker. Terrain only for now (players and mobs don't cast or get them).
 	sunShadows = true
@@ -978,4 +978,6 @@
 	recoil = false
 	#1.0.18: titan bullets are drawn as glowing tracer streaks (TaCZ style) instead of Titan Combat's slug box.
 	tracers = true
+	#1.0.25: the cockpit HUD shows the titan under your crosshair: name, class, distance, shield and hull.
+	targetReadout = true
 
