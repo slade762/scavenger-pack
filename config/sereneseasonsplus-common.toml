@@ -30,9 +30,9 @@
 
 [dayNightCycle]
 	#Change the daylight and nighttime proportions according to the current in-game sub-season, giving summer longer days and winter longer nights.
-	changeDayNightLengthsWithSeasons = true
+	changeDayNightLengthsWithSeasons = false
 	#Allow Serene Seasons Plus to control Better Days day and night speed values. Disable this if Better Days or another mod should control time speed by itself.
-	allowSeasonalControlOfBetterDaysTimeSpeed = true
+	allowSeasonalControlOfBetterDaysTimeSpeed = false
 	#Keep one complete day and night at a fixed total elapsed length while seasons change the daylight/night split. When false, the original seasonal speed behavior is preserved. This does not sync to the computer clock.
 	keepFullDayNightCycleAtFixedLength = true
 	#Total elapsed real-world minutes in one complete day and night when keepFullDayNightCycleAtFixedLength is enabled. Set to 1440 for 24 hours. This controls duration only and does not sync to the computer clock.
