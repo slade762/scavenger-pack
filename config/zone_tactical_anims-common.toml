@@ -225,4 +225,9 @@
 	#1.0.22: a piloted titan's body and legs always face where the pilot looks (no view swinging ahead of a
 	#standing titan). Keeps the cockpit camera, the gun and the shots lined up while turning in place.
 	lockFacing = true
+	#1.0.23: titans climb 1-2 block rises without stopping, even mid-boost (vanilla only steps when on the ground).
+	stepAssist = true
+	#Highest rise (blocks) a titan climbs without jumping.
+	#Range: 0.6 ~ 3.0
+	stepHeight = 2.1
 
