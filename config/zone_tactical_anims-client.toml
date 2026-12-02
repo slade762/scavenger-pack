@@ -976,4 +976,6 @@
 	shake = false
 	#1.0.8: the camera kicks up when a titan weapon fires. Off by default.
 	recoil = false
+	#1.0.18: titan bullets are drawn as glowing tracer streaks (TaCZ style) instead of Titan Combat's slug box.
+	tracers = true
 

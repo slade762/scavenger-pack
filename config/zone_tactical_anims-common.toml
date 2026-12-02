@@ -212,4 +212,14 @@
 	#Ticks to bring a holstered (lowered) gun up before the first shot (stock 6-16; 20 ticks = 1 s).
 	#Range: 0 ~ 40
 	raiseLoweredTicks = 4
+	#1.0.18: titan shots leave the gun's barrel (measured per titan class) instead of Titan Combat's fixed point
+	#beside the cockpit, which made them look like they came from behind the camera. Aim is unchanged (the crosshair).
+	muzzleFromGun = true
+	#1.0.18: titan weapon damage multiplier against anything that isn't a titan (mutants, zombies, NPCs, players on foot).
+	#Titan-vs-titan damage is unchanged. 3 = a Snork (24 hp) dies to one hit from almost every titan gun.
+	#Range: 0.1 ~ 20.0
+	nonTitanDamage = 3.0
+	#1.0.18: every pellet of a titan shotgun blast (and every round of a fast burst) counts against non-titans.
+	#Stock, the target's 0.5 s hurt immunity swallowed every pellet after the first.
+	pelletsStack = true
 
