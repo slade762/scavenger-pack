@@ -6128,11 +6128,6 @@ hash = "4e50ec7cfbb16937a03a3a46fb619245abe943ef86c1a3afe29d7cf63bd45011"
 metafile = true
 
 [[files]]
-file = "mods/coastal-waves.pw.toml"
-hash = "750816a8a9604a83e8e9588ceb1d5f865741130b770f7ded6aad575db5ea585d"
-metafile = true
-
-[[files]]
 file = "mods/collective-1.20.1-8.87.jar"
 hash = "5206c9a902dbc498657c06c092924afc08d8b7e1c8680d21b0c1a3bdcc2f8115"
 
@@ -6955,6 +6950,10 @@ file = "mods/watut-forge-1.20.1-1.2.3.jar"
 hash = "19a7291187e1074dac0ade56f95cdb84936e8563c55afdc0b86c90ea7cd80a9e"
 
 [[files]]
+file = "mods/whitecap-2.4.1-forge-1.20.1.jar"
+hash = "387a6d82fd842a3c579e05dd96df34b930b7057a481a9b9bc594db17eabdaeaa"
+
+[[files]]
 file = "mods/worldedit-mod-7-2-15.pw.toml"
 hash = "8ccf7320293a993c717c6894348e07ba3507f3d467521ef9cb605d31ac3536d3"
 metafile = true
@@ -6984,7 +6983,7 @@ hash = "d6364e3b3ffea4b912889d3dcd3e2acebf7d663b22b96402402fbd383eefa460"
 
 [[files]]
 file = "mods/zone_tactical_anims-0.1.0.jar"
-hash = "c502f40a04e582afef5b7194e52e803e30da314fb9d857451dc8d666cee7e863"
+hash = "0d8123dbc6e96123989434a1b4e8aadeae648f24378f60bffee330dcce8896af"
 
 [[files]]
 file = "options.txt"
