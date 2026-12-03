@@ -1,0 +1,820 @@
+# Let There Be Atmosphere
+# Global settings. Per-biome settings live in biomes.json next to this file.
+# Colours are RRGGBB hex. Delete a line to get its default back.
+
+# Master
+
+# Turns the mod off without removing it.
+enabled=true
+
+# Fog
+
+# Fog that takes its colour and its distance from the biome you are in.
+dynamicFogEnabled=true
+
+# Fog colour for any biome you have not given one of its own.
+defaultFogHex=88BFEA
+
+# Where the fog starts, as a share of your render distance.
+fogStartMultiplier=0.45
+
+# How strongly the biome's own colour pulls the fog. 0 keeps vanilla's.
+biomeTintStrength=0.82
+
+# How much of the sky colour bleeds down into the fog.
+skyFogBlendStrength=0.55
+
+# Extra saturation on the finished fog colour. 0 is untouched.
+fogColorVivid=0.42
+
+# Widens the band where fog fades in, so the edge of the loaded world is
+# less obvious.
+chunkBorderFogSoftness=0.14
+
+# How fast the fog colour catches up when it changes.
+fogTransitionSpeed=0.015
+
+# Same, for the fog distances rather than the colour.
+distanceTransitionSpeed=0.015
+
+# Thickness multiplier on the whole fog. Above 1 pulls both ends in.
+fogDensity=1.0
+
+# Night fog, as multipliers on the day distances. 1.0 leaves night alone.
+nightFogStartMul=1.0
+nightFogEndMul=1.0
+
+# Fog underground, where no sky reaches. Below 1 closes the walls in, and
+# the second value is the shortest the fog is ever allowed to end.
+caveFogScale=1.0
+caveFogMinEnd=24.0
+
+# Depth and distance
+
+# Haze on the terrain in front of you, so distance reads as distance.
+nearHazeStrength=0.25
+
+# How far in that haze pulls the far end of the fog.
+
+# Darkness closing in as you get near bedrock.
+voidFogEnabled=true
+
+# A soft band of fog colour along the horizon line.
+hazeOverlayEnabled=true
+hazeOverlayStrength=0.15
+
+# Fogs the sky itself ahead of the terrain so the skyline dissolves. 1.0 is
+# off. Try 0.8 or so.
+skyFogEnd=1.0
+
+# Weather
+
+# How close rain pulls the fog in.
+rainFogDensity=0.05
+
+# How hard a storm pulls the fog toward its rain colour. 1.0 is normal.
+weatherFogDarkening=1.0
+
+# Extra darkening a storm lays on the sky and on the clouds, on top of what
+# the game already does. 0 is off.
+weatherSkyDarkening=0.0
+weatherCloudDarkening=0.0
+
+# Underwater
+
+# Lets a biome set its own underwater colour and visibility.
+waterFogEnabled=true
+
+# How far you can see underwater. 1.0 is vanilla.
+waterFogDistance=1.0
+
+# Clouds
+
+# How far clouds reach, in chunks, whatever your render distance is.
+cloudRangeChunks=32
+
+# Keeps clouds out of the terrain fog, so a long cloud range is actually
+# visible instead of fading into haze.
+cloudOwnFog=true
+
+# Stars
+
+# Density is a percentage. Above 100 stacks extra layers of stars.
+starsEnabled=true
+starAmount=100.0
+starBrightness=1.0
+
+# How much the stars shimmer. 0 holds them still.
+starTwinkle=0.35
+
+# Stars during the day.
+dayStarsEnabled=false
+dayStarAmount=100.0
+dayStarBrightness=1.0
+dayStarTwinkle=0.35
+
+# Grass, leaves and water
+
+# Recolours blocks rather than the air.
+biomeColorsEnabled=true
+
+# 1.0 is vanilla for all four.
+vegSaturation=1.15
+vegBrightness=1.1
+
+# How much grass and leaves drift between sunny and deep green patches
+# across the land. 0 is off.
+vegVariation=0.6
+
+# Lifts grass and leaves toward a lighter, sunnier lime green. 0 is off.
+vegSunny=0.0
+waterSaturation=1.0
+waterBrightness=1.0
+
+# Art style
+
+# Pixel draws effects like light under water, puffs and stars as chunky
+# pixel art that matches Minecraft's blocks.
+fx.pixelArt=true
+
+# Toon outlines: a dark line around mobs, players and the shapes of the
+# world.
+fx.toonOutlines=false
+fx.toonOutlineStrength=0.6
+fx.toonOutlineWidth=1.0
+fx.toonOutlineHex=000000
+fx.toonOutlineBlocks=true
+fx.toonOutlineDistance=64.0
+
+# Sunset
+
+# Warms the fog while you face the rising or setting sun.
+fx.sunsetFog=0.7
+
+# On gives the long, red-walking window newer Minecraft versions use. Off
+# gives the narrow 1.20 one.
+fx.sunsetWide=true
+
+# Weather tint
+
+# Casts the screen cold while weather is falling on you.
+fx.weatherTint=true
+
+# How heavy the cast gets in a downpour.
+fx.weatherTintStrength=0.55
+
+# Colour for rain, then for snow.
+fx.rainTintHex=8AA8CC
+fx.snowTintHex=D8E4F0
+
+# Coloured light
+
+# Warm light from torches and lava, cold light from the sky after dark.
+fx.lightTint=true
+
+# Light around each flame softly breathes, every torch on its own rhythm.
+fx.torchFlicker=true
+
+# Colour of block light, and how far to push it.
+fx.blockLightHex=FFD8AC
+fx.blockLightStrength=0.55
+
+# Colour of night sky light, and how far to push it.
+fx.skyLightNightHex=7A7AFF
+fx.skyLightStrength=0.6
+
+# Warm cast on sky light while the sun sits on the horizon.
+fx.sunLightTint=true
+fx.sunLightHex=FFB775
+fx.sunLightStrength=0.55
+
+# Comets
+
+# Streaks crossing the night sky.
+fx.comets=true
+
+# Chance per tick that a new one starts, and how many may fly at once.
+fx.cometRate=0.015
+fx.cometMax=4.0
+
+# Flight speed, tail length and brightness.
+fx.cometSpeed=1.0
+fx.cometTail=1.0
+fx.cometBrightness=1.0
+
+# Colour scheme: 0 uses the colour below, 1 warm, 2 cool, 3 white, 4 gives
+# every comet one of the three at random.
+fx.cometPalette=0
+
+# Head colour, used when the scheme is 0.
+fx.cometHex=FFF2D0
+
+# Size of the burning head, and how high above the horizon they start.
+fx.cometHeadSize=1.0
+fx.cometAngle=62.0
+
+# Chance per tick that a whole shower opens instead of a single streak, and
+# how many fall from one radiant when it does.
+fx.cometShowerChance=6.0E-4
+fx.cometShowerSize=7.0
+
+# Shower nights: some nights become a meteor shower with many more shooting
+# stars. Chance is the share of nights, 0 to 1.
+fx.showerNights=true
+fx.showerNightChance=0.12
+
+# Aurora
+
+# Curtains of light over cold biomes on clear nights.
+fx.aurora=true
+
+# How bright they glow, and how often a night is bright enough to show
+# them. 1 is how the Auroras mod tuned both.
+fx.auroraBrightness=1.0
+fx.auroraFrequency=1.0
+
+# How fast the curtains ripple and drift.
+fx.auroraSpeed=1.0
+
+# Sun and moon
+
+# Size of each, as a multiple of what Minecraft draws.
+fx.sunScale=1.0
+fx.moonScale=1.0
+
+# A soft glow around each.
+fx.skyGlow=true
+fx.sunGlowStrength=0.45
+fx.moonGlowStrength=1.0
+
+# God rays
+
+# Shafts of sunlight breaking through clouds, leaves and ridges when you
+# look toward the sun.
+fx.godRays=true
+fx.godRayStrength=0.6
+fx.godRayLength=0.4
+
+# Soft coloured rings across the screen when you look near the sun.
+fx.lensFlare=true
+fx.lensFlareStrength=0.6
+
+# Indoors and in caves, faint flat shafts of sunlight from windows, doors
+# and holes, with dust specks glowing inside them.
+fx.indoorSunbeams=true
+fx.waterRays=true
+fx.waterRaysStrength=1.0
+
+# Rippling sunlight patterns on the seabed, plus fine motes drifting in the
+# water.
+fx.caustics=false
+fx.causticsStrength=1.0
+
+# Rainbows
+
+# A rainbow can open opposite the sun as rain clears in daylight, with a
+# faint second bow outside it.
+fx.rainbows=true
+fx.rainbowChance=0.6
+fx.rainbowBrightness=1.0
+
+# Lightning flash
+
+# Each strike flickers the sky, clouds, fog and daylight a few times,
+# brightest toward the bolt.
+fx.lightningFlash=true
+fx.lightningFlashStrength=1.0
+
+# Puddles and splashes
+
+# Rain gathers into reflective puddles on open ground, with ripples while
+# it pours, drying out a few minutes after.
+fx.puddles=true
+fx.rainSplashes=true
+fx.puddleAmount=1.0
+
+# Colour grade
+
+# One gentle pass over the finished picture.
+fx.grade=true
+
+# Saturation, where 1 leaves colour alone, and how much soft contrast to
+# add.
+fx.gradeSaturation=1.25
+
+# Vibrance lifts dull colours and leaves already vivid ones alone.
+fx.gradeVibrance=0.45
+fx.gradeContrast=0.15
+
+# Warm above 0, cool below.
+fx.gradeWarmth=0.25
+
+# How dark the screen edges get, and how much colour drains from dark areas
+# while you stand in the dark.
+fx.gradeVignette=0.15
+fx.gradeDarkDesaturation=0.15
+
+# While you stand somewhere dark (caves, night, no torch nearby), extra
+# vignette and colour loss over the whole picture.
+fx.gradeDimVignette=0.2
+fx.gradeDimFade=0.15
+
+# Glow
+
+# Bright parts of the picture bleed soft light over their surroundings.
+fx.bloom=true
+
+# How much light spills, how bright a pixel must be to spill any (0 to 1),
+# and how far it reaches (0 tight, 0.9 a wide haze).
+fx.bloomStrength=1.0
+fx.bloomThreshold=0.85
+fx.bloomSpread=0.75
+
+# Ambient occlusion
+
+# Soft shade in corners, under overhangs and where things touch the ground.
+fx.ambientOcclusion=true
+fx.ambientOcclusionStrength=0.45
+
+# Things block the sun near you and cast soft shadows on the ground and
+# walls.
+fx.sunShadows=true
+fx.sunShadowStrength=0.5
+fx.sunShadowSoftness=0.5
+fx.shadowResolution=1
+
+# The colour shadows lean toward, like the cool blue shade on a sunny day.
+# Strength 0 keeps them plain grey.
+fx.shadowTintHex=5A6CB8
+fx.shadowTint=0.35
+
+# Cloud colour
+
+# How far the clouds dim after dark, and how much of the fog colour bleeds
+# into them so they sit in the same air as everything else.
+fx.cloudNightDarken=0.25
+fx.cloudFogBlend=0.0
+
+# Cloud shadows
+
+# Shadows of the clouds overhead sliding across the ground in daylight,
+# cast along the sun so they stretch out in the morning and evening.
+fx.cloudShadows=true
+fx.cloudShadowStrength=0.35
+fx.cloudShadowSoftness=0.6
+
+# Haze band
+
+# A band of haze standing in the world along the horizon.
+fx.hazeBand=true
+fx.hazeBandStrength=0.45
+
+# Where the band sits, in blocks above or below sea level, and how far out
+# it stands.
+fx.hazeBandBottom=-20.0
+fx.hazeBandMiddle=4.0
+fx.hazeBandTop=56.0
+fx.hazeBandRadius=192.0
+
+# Ground mist
+
+# Mist lying in the low ground around you, light at dawn and after rain,
+# thick and low in swamps when swampMist is on.
+fx.groundMist=true
+fx.groundMistDensity=1.0
+fx.swampMist=true
+fx.groundMistHeight=16.0
+
+# Air
+
+# Drifting motes in biomes that ask for them.
+fx.mist=true
+
+# Global rate multiplier, how far out they spawn, and the per-tick cap.
+fx.mistRate=1.0
+fx.mistRadius=16.0
+fx.mistPerTick=2.0
+
+# How hard the wind pushes them along.
+fx.windStrength=1.0
+
+# Heat haze and cold air
+
+# Hot places shimmer: deserts and badlands in clear daylight ripple in the
+# distance, the air near lava wavers, and the Nether does both a little.
+fx.heatHaze=true
+fx.heatHazeStrength=1.0
+fx.coldAir=true
+fx.coldAirStrength=1.0
+
+# Cave dust and sparkle
+
+# Underground, dust drifts through torchlit air, amethyst glints and sculk
+# breathes out faint teal motes.
+fx.caveDust=true
+fx.caveSparkle=true
+fx.caveDustAmount=1.0
+
+# Underground, small drops form on damp ceilings under water and in lush
+# and dripstone caves, then fall and ring the water below.
+fx.caveDrips=true
+
+# Lava life
+
+# Open lava throws embers and ash, now and then pops and spits droplets,
+# and steams where it meets water.
+fx.lavaLife=true
+fx.lavaLifeAmount=1.0
+
+# Nether
+
+# Soft light shafts hang in the Nether fog, tinted by the biome.
+fx.netherRays=true
+fx.netherRaysStrength=0.5
+
+# A glowing haze lies low over the lava seas.
+fx.netherMist=true
+fx.netherMistDensity=1.0
+
+# Glowing embers float up and hot ash drifts down, coloured by the biome.
+fx.netherDust=true
+fx.netherDustAmount=1.0
+
+# Now and then a fire-dust storm sweeps through: a thick glowing haze,
+# streaking embers and a howling wind. Rate 0 means never, 3 means often.
+fx.netherStorms=false
+fx.netherStormRate=1.0
+
+# Lava gets glowing crust plates that drift with the flow, break up and
+# re-form between bright breathing cracks.
+fx.lavaCrust=true
+fx.lavaCrustAmount=1.0
+
+# How hard the Nether storm hits: fog closeness and how much dust it
+# carries.
+fx.netherStormStrength=1.0
+
+# Hand-drawn lava pops, splats, orbs, ripples and wisps replace the vanilla
+# lava particles.
+fx.lavaParticles=false
+fx.lavaParticlesAmount=1.0
+
+# Now and then a lava pool near you bursts and throws glowing blobs that
+# arc, trail embers and splat back.
+fx.lavaEruptions=true
+
+# Lit Nether portals glow violet and swirl like a pixel whirlpool, with
+# motes spiralling in.
+fx.netherPortalFx=true
+
+# Twigs, pebbles, petals, clover and tiny flowers on the ground, and leaves
+# drifting down from trees.
+fx.groundLitter=true
+fx.groundLitterAmount=0.5
+fx.fallingLeaves=true
+fx.fallingLeavesAmount=0.5
+
+# Kicked sticks, pebbles and leaves make a very faint, re-pitched rustle or
+# clack.
+fx.litterSounds=true
+
+# Tumbleweeds roll across dry, warm land with the wind, and by the dozen in
+# sandstorms.
+fx.tumbleweeds=false
+
+# Grass, flowers, crops and leaves move with the wind.
+fx.windSway=true
+
+# Coloured ore specks glow softly in the dark.
+fx.oreGlow=true
+fx.oreGlowStrength=1.0
+
+# Veins on crimson and warped stems, wart blocks and shroomlight pulse
+# slowly like breathing.
+fx.stemPulse=true
+
+# Thin grass blades on grass blocks near you, swaying in the wind and
+# bending as you walk through.
+fx.grassBlades=true
+
+# Grass blade look: 0 short tufts, 1 tall meadow ribbons.
+fx.grassBladesStyle=0
+
+# Turquoise shallows and lapping foam where water meets the shore.
+
+# Spread the effect updates (shore foam, puddles, litter, lava, birds and
+# the rest) over the frames between game ticks instead of running them all
+# in the tick frame.
+fx.spreadFxTicks=true
+fx.shoreFoam=true
+fx.shoreFoamStrength=0.6
+
+# Faint foam streaks drift along rivers and flowing water.
+fx.riverFoam=true
+
+# Foam rings trail behind swimmers, mobs and boats moving across water.
+fx.waterWake=true
+fx.waterWakeStrength=1.0
+
+# Rings spread on the water where rain lands and where things splash, in
+# blocky pixel steps.
+fx.ripples=true
+fx.ripplesAmount=1.0
+
+# Small pixel rings pop up where raindrops land on open water, across all
+# the water you can see.
+fx.rainRings=true
+fx.rainRingsAmount=1.0
+
+# Waterfalls churn white foam where they land, throw spray and drift soft
+# mist.
+fx.waterfallFoam=true
+fx.waterfallFoamAmount=1.0
+
+# Pixel sparkles twinkle on moonlit water at night, thickest on the path
+# toward the moon.
+fx.waterSparkles=false
+fx.waterSparklesAmount=1.0
+
+# Water picks up the sky's colour, more strongly the flatter you look
+# across it.
+fx.skyReflection=true
+fx.skyReflectionStrength=1.0
+
+# Calm water mirrors the trees, hills and sky around it.
+fx.waterReflections=true
+fx.waterReflectionStrength=0.8
+
+# Fish now and then leap out of lakes and oceans with a splash.
+fx.fishJumps=true
+fx.fishJumpsAmount=1.0
+
+# Climbing out of water leaves you dripping for a few seconds: drops run
+# down your screen in first person and fall off your body in third person
+# and on other players.
+fx.wetPlayer=true
+
+# Blinking fireflies drift over grass on warm, clear nights.
+fx.fireflies=true
+fx.firefliesAmount=1.0
+
+# Breath clouds in the cold, and dust, snow or splashes kicked up by
+# footsteps.
+fx.breathPuffs=true
+fx.footstepPuffs=true
+fx.footstepPuffsAmount=1.0
+
+# Butterflies flutter around flowers on clear days.
+fx.butterflies=true
+fx.butterfliesAmount=1.0
+
+# Faint pastel wisps of mist float in the open air around you and drift
+# with the wind.
+fx.airMist=true
+fx.airMistAmount=1.0
+
+# Flocks of birds cross the sky by day, and songbirds burst out of trees as
+# you walk past.
+fx.birds=false
+fx.birdsAmount=1.0
+
+# Now and then at dusk a cave mouth near you pours out a swarm of bats that
+# scatter into the sky.
+fx.batSwarm=true
+fx.grassBladesDensity=1.0
+
+# A bold sky that follows the sun: deep blue over a cyan horizon by day,
+# magenta over orange at sunrise and sunset.
+fx.vividSky=true
+
+# Soft sky colours: keeps the biome's own sky by day, violet over a peach
+# horizon at sunrise and sunset.
+fx.vividSkySoft=false
+
+# Clear air: pushes daytime fog out to the edge of your render distance.
+fx.fogClarity=0.0
+
+# Depth haze: daytime fog starts close and fades on past your render
+# distance, so far land turns pale and soft instead of cutting off.
+fx.depthHaze=0.0
+
+# A pixel starburst around the sun.
+fx.sunBurst=false
+fx.sunBurstStrength=1.0
+
+# Pixel star sky: crisp twinkling stars in several sizes and colours, a
+# soft moon halo, and an optional Milky Way band.
+fx.starSky=false
+fx.milkyWay=true
+
+# End sky: a drifting violet nebula full of twinkling stars replaces the
+# flat End sky, and the End's fog takes on its colour.
+fx.endSky=true
+
+# Glowing motes drifting through the air in the End.
+fx.endDust=true
+fx.endDustAmount=1.0
+fx.endMist=true
+fx.endMistAmount=1.0
+fx.endShadows=true
+fx.endShadowAmount=1.0
+
+# End portals: light rising from an open portal, fireflies round the frame,
+# and a flash and burst of sparks when an eye goes in.
+fx.portalGlow=true
+
+# End fog: a lilac haze that thickens with distance, so far islands fade
+# into purple.
+fx.endFog=true
+fx.endFogDensity=1.0
+
+# End portal air: soft star motes rise over an open portal inside a faint
+# teal-violet light column, and a small sparkle goes up when an eye is
+# placed.
+fx.endPortalFx=true
+
+# Underwater bubbles: streams of bubbles rise from the seabed, kelp,
+# seagrass, magma and soul sand, wobbling as they climb and popping at the
+# surface.
+fx.underwaterBubbles=true
+fx.underwaterBubblesAmount=1.0
+
+# Deep water: the further below the surface you are, the darker and closer
+# the water fog gets, and sun rays, caustics and silt fade out by about 24
+# blocks down.
+fx.deepWater=true
+fx.deepWaterDarkness=1.0
+
+# Marine snow: slow pale specks sinking through the water around you, more
+# of them the deeper you go.
+fx.marineSnow=true
+fx.marineSnowAmount=1.0
+
+# Deep sounds: every minute or two, a low distant groan or rumble when you
+# are more than 20 blocks under water.
+fx.deepSounds=true
+fx.deepSoundsVolume=1.0
+
+# Deep dark haze: a cold dark-teal fog in the deep dark and near sculk,
+# with slow teal motes, and a gentle pulse when a sculk sensor or shrieker
+# goes off nearby.
+fx.deepDarkHaze=true
+fx.vividSkyStrength=0.85
+fx.windSwayStrength=1.0
+
+# Living wind
+
+# Living wind: calm, breezy and windy days, gust clusters and a rising wind
+# before a storm.
+fx.livingWind=true
+
+# Pre-storm front: in single player the wind builds before rain arrives.
+fx.windFront=true
+
+# Altitude: wind is stronger the higher you climb.
+fx.windAltitude=true
+
+# Shelter: plants and sounds feel less wind indoors, in caves and in the
+# lee of walls.
+fx.windShelter=true
+
+# Particle wind: smoke, dust, ash and spores from vanilla get pushed along.
+# Filter 0 is smoke and dust only, 1 adds most others, 2 is everything dry.
+fx.windParticles=true
+fx.windParticleStrength=1.0
+fx.windParticleFilter=2
+
+# Wind bits: tiny flecks, leaf and grass scraps torn from foliage in strong
+# wind.
+fx.windBits=false
+fx.windBitsAmount=1.0
+
+# Wind streaks: faint lines that sweep past during gusts.
+fx.windStreaks=false
+
+# Wind sounds: a soft re-pitched vanilla wind bed that follows strength,
+# place and shelter.
+fx.windSounds=false
+fx.windSoundVolume=1.0
+
+# Rustle: walking through plants and leaves makes a soft rustle.
+fx.rustleSounds=true
+
+# Storms
+
+# Custom rain: angled streaks that stop at roofs, drip through leaves and
+# splash where they land.
+fx.stormRain=false
+
+# Distant storms: heavy rain, sandstorms and blizzards also fill the middle
+# and far distance with fewer, larger, softer particles and drifting cards,
+# and the storm fog reaches further.
+fx.stormRange=false
+fx.stormRainAmount=1.0
+
+# Raindrops land on the screen when you look up into the rain.
+fx.lensDrops=false
+fx.lensDropsAmount=1.0
+
+# Storm sky: a dark rolling cloud deck slides in with the rain, lit from
+# inside by lightning, with flickers and far rumbles inside the clouds
+# during thunderstorms.
+fx.stormClouds=false
+fx.stormCloudsStrength=1.0
+
+# Bright bolts: lightning draws as a glowing white bolt with forks that
+# pulses with each flash.
+fx.stormBolts=false
+
+# Wet surfaces: open ground and walls darken and pick up a soft sheen while
+# it rains, drying out over a few minutes after.
+fx.wetSurfaces=false
+fx.wetSurfacesStrength=1.0
+
+# Storm wind: thunderstorms blow harder, so rain slants further and more
+# leaves tear loose and tumble past.
+fx.stormWind=false
+
+# Blizzard: in a snowy biome a thunderstorm becomes a whiteout, with dense
+# small flakes driven sideways by the wind, a pale fog closing in and a
+# quiet howl.
+fx.blizzard=false
+fx.blizzardStrength=1.0
+
+# Frost: pixel ice crystals creep in from the screen corners as you freeze
+# in powder snow (replacing the flat vanilla overlay) and lightly in a
+# blizzard, melting away slowly.
+fx.screenFrost=true
+
+# Sandstorm: when it rains over a warm biome with no precipitation, thick
+# beige fog, streams of sand, drifting dust clouds and a dry wind roll in.
+fx.sandstorm=false
+fx.sandstormStrength=1.0
+
+# Tuning aids
+
+# Shows the biome you are standing in, and whether it has settings.
+fx.biomeOverlay=false
+
+# Prints one line per visual subsystem saying whether it drew this frame,
+# skipped itself, or was never reached at all.
+fx.debugOverlay=false
+
+# Story clouds
+
+# Replaces the flat cloud sheet with blocky drifting cloud banks, shaped
+# from noise rather than from a texture.
+clouds.storyClouds=false
+
+# Size of one cloud block across, and how tall it stands.
+clouds.cellSize=24.0
+clouds.thickness=14.0
+
+# Height above or below the usual cloud layer.
+clouds.heightOffset=0.0
+
+# Share of the sky the banks fill, and how fast they drift.
+clouds.coverage=0.45
+clouds.speed=1.0
+
+# Stretch across and along the wind. Above 1 makes longer banks.
+clouds.widthScale=1.0
+clouds.lengthScale=1.0
+
+# Body opacity, then how far the bottom and top faces fade out.
+clouds.alpha=0.85
+clouds.bottomFade=0.25
+clouds.topFade=0.0
+
+# A second bank at its own height and coverage.
+clouds.secondLayer=false
+clouds.secondOffset=28.0
+clouds.secondCoverage=0.3
+
+# Face shading.
+clouds.shading=true
+
+# Soft lighting: darker cores and brighter, feathered edges underneath,
+# sunlit sides and warm sunsets.
+clouds.lighting=true
+
+# Cloud colour.
+clouds.tintHex=auto
+clouds.tintStrength=1.0
+
+# How much distant clouds take on the fog colour as they fade out at the
+# edge of the cloud range. 0 keeps their own colour all the way out.
+clouds.fogFade=1.0
+
+# How much the bank height varies from cell to cell, and how ragged the
+# edges are.
+clouds.heightVariation=0.35
+clouds.detail=0.35
+
+# Pastel look: see-through cartoon clouds that take on the sky's colour,
+# with soft fading sides.
+clouds.pastel=false
+
+# Blurs cloud outlines like a camera focused on the ground. 0 keeps them
+# sharp.
+clouds.softEdges=0.0

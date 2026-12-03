@@ -16,6 +16,27 @@ out vec4 fragColor;
 in vec3 zta_kjPos;
 in vec3 zta_kjBase;
 in float zta_kjLm;
+in vec2 zta_kjSkyBlock;
+// SCAVENGER (zta 1.0.31): sun shadows on plants, from the terrain's shadow map (two-sided: no facing term)
+uniform mat4 u_ZtaShadowMat;
+uniform vec4 u_ZtaShadow;          // on, strength, 1/resolution, horizon fade
+uniform vec3 u_ZtaShadowOffset;    // camera now - camera when the map was drawn
+uniform sampler2DShadow u_ZtaShadowTex;
+uniform vec3 u_ZtaSunDir;
+float zta_plantShadow(vec3 pos, float sky, float block) {
+    if (u_ZtaShadow.x < 0.5) return 1.0;
+    float skyv = smoothstep(0.55, 0.95, sky);
+    if (skyv <= 0.0) return 1.0;
+    vec4 sp = u_ZtaShadowMat * vec4(pos + u_ZtaShadowOffset + u_ZtaSunDir * 0.15, 1.0);
+    vec3 p = sp.xyz * 0.5 + 0.5;
+    float edge = max(abs(sp.x), abs(sp.y));
+    if (edge >= 1.0 || p.z >= 1.0 || p.z <= 0.0) return 1.0;
+    float lit = texture(u_ZtaShadowTex, vec3(p.xy, p.z - 0.0008));
+    lit = mix(lit, 1.0, smoothstep(0.80, 1.0, edge));
+    float dark = (1.0 - lit) * u_ZtaShadow.y * u_ZtaShadow.w * skyv * (1.0 - 0.75 * smoothstep(0.25, 1.0, block));
+    return 1.0 - dark;
+}
+
 in vec4 vertexColor;
 uniform vec4 u_ZtaLampSelf;
 uniform vec3 u_ZtaLampLook;
@@ -23,15 +44,15 @@ uniform vec4 u_ZtaLampCfg;
 uniform int u_ZtaLampCount;
 uniform vec4 u_ZtaLampP[8];
 uniform vec4 u_ZtaLampD[8];
-float zta_spotK(vec3 toFrag, vec3 look) {
+float zta_spotK(vec3 toFrag, vec3 look, float ang) {
     float range = u_ZtaLampCfg.x;
     float d2 = dot(toFrag, toFrag);
     float d = sqrt(d2);
     if (d > range || d < 1e-3) return 0.0;
     float c = dot(toFrag / d, look);
-    float outer = cos(radians(u_ZtaLampCfg.y));
-    float inner = cos(radians(u_ZtaLampCfg.y * 0.45));
-    float spill = cos(radians(min(u_ZtaLampCfg.y * 2.2, 89.0)));
+    float outer = cos(radians(ang));
+    float inner = cos(radians(ang * 0.45));
+    float spill = cos(radians(min(ang * 2.2, 89.0)));
     float cone = smoothstep(outer, inner, c);
     cone += u_ZtaLampCfg.z * smoothstep(spill, outer, c) * (1.0 - cone);
     if (cone <= 0.0) return 0.0;
@@ -42,7 +63,7 @@ float zta_spotK(vec3 toFrag, vec3 look) {
 }
 float zta_kjLamps() {
     float t = 0.0;
-    if (u_ZtaLampSelf.w > 0.0) t += zta_spotK(zta_kjPos - u_ZtaLampSelf.xyz, u_ZtaLampLook) * u_ZtaLampSelf.w;
+    if (u_ZtaLampSelf.w > 0.0) t += zta_spotK(zta_kjPos - u_ZtaLampSelf.xyz, u_ZtaLampLook, u_ZtaLampCfg.y) * u_ZtaLampSelf.w;
     for (int i = 0; i < 8; i++) {
         if (i >= u_ZtaLampCount) break;
         vec4 lp = u_ZtaLampP[i], ld = u_ZtaLampD[i];
@@ -50,7 +71,7 @@ float zta_kjLamps() {
         vec3 tf = zta_kjPos - lp.xyz;
         float along = dot(tf, ld.xyz);
         if (along > ld.w) continue;
-        t += zta_spotK(tf, ld.xyz) * lp.w * (1.0 - smoothstep(ld.w - 1.5, ld.w, along));
+        t += zta_spotK(tf, ld.xyz, u_ZtaLampCfg.y * 0.8) * lp.w * (1.0 - smoothstep(ld.w - 1.5, ld.w, along));
     }
     return t * u_ZtaLampCfg.w;
 }
@@ -93,8 +114,10 @@ void main() {
         }
     }
 
+    vec3 zta_base = col;
+    col *= zta_plantShadow(zta_kjPos, zta_kjSkyBlock.x, zta_kjSkyBlock.y);   // SCAVENGER 1.0.31 (the lamp still lights shade fully)
     if (u_ZtaLampSelf.w > 0.0 || u_ZtaLampCount > 0) {
-        vec3 zta_tex = col / max(vertexColor.rgb, vec3(1e-4));
+        vec3 zta_tex = zta_base / max(vertexColor.rgb, vec3(1e-4));
         col += zta_kjBase * zta_tex * vec3(0.92, 0.96, 1.0) * zta_kjLamps() * (1.0 - 0.85 * zta_kjLm);
     }
     vec4 color = vec4(col, 1.0) * ColorModulator;

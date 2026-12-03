@@ -1,0 +1,234 @@
+configVersion = 2
+
+[general]
+
+# Toggles all of the mod's features.
+# Default: true
+enabled = true
+
+# Disable this to make the mod's effects exclusive to first-person view.
+# Default: true
+enableInThirdPerson = true
+
+# How smooth should transitions between contextual profiles such as walking and swimming be.
+# Default: 0.1
+contextTransitionSmoothing = 0.1
+
+# Caps how much velocity can push camera pitch & roll, so high speed (elytra, knockback, etc.) doesn't fling the camera.
+# Default: 1.2
+maxEffectiveSpeed = 1.2
+
+# Sensitivity of the camera roll rotation caused by turning around horizontally.
+# Default: 1.0
+turningRollAccumulation = 1.0
+
+# Maximum strength of the camera roll rotation caused by turning around horizontally.
+# Default: 0.875
+turningRollIntensity = 0.875
+
+# Smoothness of the decay of the camera roll rotation caused by turning around horizontally.
+# Default: 1.0
+turningRollSmoothing = 1.0
+
+# Strength of smooth random sway that kicks in when the player idles for enough time.
+# Default: 0.42
+cameraSwayIntensity = 0.42
+
+# Frequency of smooth random sway that kicks in when the player idles for enough time.
+# Default: 0.16
+cameraSwayFrequency = 0.16
+
+# Amount of time that the player must idle for before smooth random sway starts to fade-in.
+# Default: 0.15
+cameraSwayFadeInDelay = 0.15
+
+# Amount of time it takes for smooth random sway to fade-in after the player idles for enough time.
+# Default: 5.0
+cameraSwayFadeInLength = 5.0
+
+# Amount of time it takes for smooth random sway to fade-out when the player starts moving after idling.
+# Default: 0.75
+cameraSwayFadeOutLength = 0.75
+
+# Maximum strength of all screen shaking effects.
+# Default: 1.75
+screenShakesMaxIntensity = 1.75
+
+# Speed at which screen shaking rotations change direction or oscillate.
+# Default: 6.0
+screenShakesMaxFrequency = 6.0
+
+# A [0..1] value linked to the strength of screen shaking caused by explosions.
+# Default: 1.0
+explosionTrauma = 1.0
+
+# A [0..1] value linked to the strength of screen shaking caused by lightning bolt-tied thunder.
+# Default: 0.05
+thunderTrauma = 0.05
+
+# A [0..1] value linked to the strength of screen shaking caused by any actions that swing the player's arm. Best kept very low.
+# Default: 0.03
+handSwingTrauma = 0.03
+
+
+[walking]
+
+# Strength of the camera roll rotation caused by strafing, or sideway horizontal velocity.
+# Default: 7.0
+strafingRollFactor = 7.0
+
+# Strength of camera pitch rotations caused by moving forward or backwards.
+# Default: 4.9
+forwardVelocityPitchFactor = 4.9
+
+# Strength of camera pitch rotations caused by vertical velocity.
+# Default: 1.75
+verticalVelocityPitchFactor = 1.75
+
+# Smoothness of camera pitch & roll rotations caused by moving horizontally.
+# Default: 1.0
+horizontalVelocitySmoothingFactor = 1.0
+
+# Smoothness of camera pitch rotations caused by moving vertically.
+# Default: 1.0
+verticalVelocitySmoothingFactor = 1.0
+
+# Controls global interpolation of the camera's pitch & yaw. Does not affect gameplay (aim).
+# Default: 0.0
+cameraSmoothing = 0.0
+
+
+[sprinting]
+
+# Strength of the camera roll rotation caused by strafing, or sideway horizontal velocity.
+# Default: 8.75
+strafingRollFactor = 8.75
+
+# Strength of camera pitch rotations caused by moving forward or backwards.
+# Default: 6.65
+forwardVelocityPitchFactor = 6.65
+
+# Strength of camera pitch rotations caused by vertical velocity.
+# Default: 1.75
+verticalVelocityPitchFactor = 1.75
+
+# Smoothness of camera pitch & roll rotations caused by moving horizontally.
+# Default: 1.0
+horizontalVelocitySmoothingFactor = 1.0
+
+# Smoothness of camera pitch rotations caused by moving vertically.
+# Default: 1.0
+verticalVelocitySmoothingFactor = 1.0
+
+# Controls global interpolation of the camera's pitch & yaw. Does not affect gameplay (aim).
+# Default: 0.42
+cameraSmoothing = 0.42
+
+
+[swimming]
+
+# Strength of the camera roll rotation caused by strafing, or sideway horizontal velocity.
+# Default: -21.0
+strafingRollFactor = -21.0
+
+# Strength of camera pitch rotations caused by moving forward or backwards.
+# Default: 14.700000000000001
+forwardVelocityPitchFactor = 14.700000000000001
+
+# Strength of camera pitch rotations caused by vertical velocity.
+# Default: 5.25
+verticalVelocityPitchFactor = 5.25
+
+# Smoothness of camera pitch & roll rotations caused by moving horizontally.
+# Default: 1.0
+horizontalVelocitySmoothingFactor = 1.0
+
+# Smoothness of camera pitch rotations caused by moving vertically.
+# Default: 1.0
+verticalVelocitySmoothingFactor = 1.0
+
+# Controls global interpolation of the camera's pitch & yaw. Does not affect gameplay (aim).
+# Default: 1.05
+cameraSmoothing = 1.05
+
+
+[flying]
+
+# Strength of the camera roll rotation caused by strafing, or sideway horizontal velocity.
+# Default: -7.0
+strafingRollFactor = -7.0
+
+# Strength of camera pitch rotations caused by moving forward or backwards.
+# Default: 4.9
+forwardVelocityPitchFactor = 4.9
+
+# Strength of camera pitch rotations caused by vertical velocity.
+# Default: 1.75
+verticalVelocityPitchFactor = 1.75
+
+# Smoothness of camera pitch & roll rotations caused by moving horizontally.
+# Default: 1.0
+horizontalVelocitySmoothingFactor = 1.0
+
+# Smoothness of camera pitch rotations caused by moving vertically.
+# Default: 1.0
+verticalVelocitySmoothingFactor = 1.0
+
+# Controls global interpolation of the camera's pitch & yaw. Does not affect gameplay (aim).
+# Default: 0.7
+cameraSmoothing = 0.7
+
+
+[mounts]
+
+# Strength of the camera roll rotation caused by strafing, or sideway horizontal velocity.
+# Default: 14.0
+strafingRollFactor = 14.0
+
+# Strength of camera pitch rotations caused by moving forward or backwards.
+# Default: 2.45
+forwardVelocityPitchFactor = 2.45
+
+# Strength of camera pitch rotations caused by vertical velocity.
+# Default: 1.75
+verticalVelocityPitchFactor = 1.75
+
+# Smoothness of camera pitch & roll rotations caused by moving horizontally.
+# Default: 1.0
+horizontalVelocitySmoothingFactor = 1.0
+
+# Smoothness of camera pitch rotations caused by moving vertically.
+# Default: 1.0
+verticalVelocitySmoothingFactor = 1.0
+
+# Controls global interpolation of the camera's pitch & yaw. Does not affect gameplay (aim).
+# Default: 0.7
+cameraSmoothing = 0.7
+
+
+[vehicles]
+
+# Strength of the camera roll rotation caused by strafing, or sideway horizontal velocity.
+# Default: 3.5
+strafingRollFactor = 3.5
+
+# Strength of camera pitch rotations caused by moving forward or backwards.
+# Default: 2.45
+forwardVelocityPitchFactor = 2.45
+
+# Strength of camera pitch rotations caused by vertical velocity.
+# Default: 3.5
+verticalVelocityPitchFactor = 3.5
+
+# Smoothness of camera pitch & roll rotations caused by moving horizontally.
+# Default: 1.0
+horizontalVelocitySmoothingFactor = 1.0
+
+# Smoothness of camera pitch rotations caused by moving vertically.
+# Default: 1.0
+verticalVelocitySmoothingFactor = 1.0
+
+# Controls global interpolation of the camera's pitch & yaw. Does not affect gameplay (aim).
+# Default: 0.0
+cameraSmoothing = 0.0
+

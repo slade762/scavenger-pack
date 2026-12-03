@@ -31,6 +31,7 @@ out float vertexDistance;
 out vec3 zta_kjPos;
 out vec3 zta_kjBase;
 out float zta_kjLm;
+out vec2 zta_kjSkyBlock;   // SCAVENGER 1.0.31: sky / block light 0..1 (sun shadows)
 out vec4 vertexColor;
 out vec2 texUV;               // tuft texture coordinate (x < 0 = this vertex has no texture)
 
@@ -668,6 +669,7 @@ void main() {
     zta_kjPos = transpose(mat3(ModelViewMat)) * zta_view.xyz;
     zta_kjBase = baseCol;
     zta_kjLm = dot(light.rgb, vec3(0.299, 0.587, 0.114));
+    zta_kjSkyBlock = vec2(float(UV2.y & 255), float(UV2.x & 255)) / 240.0;
     gl_Position = ProjMat * ModelViewMat * vec4(p, 1.0);
     vertexDistance = fogDistance((ModelViewMat * vec4(p, 1.0)).xyz, FogShape);
 }
