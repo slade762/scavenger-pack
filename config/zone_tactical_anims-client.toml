@@ -837,14 +837,14 @@
 	sunShadows = true
 	#How far around you shadows reach, in blocks (half the width of the shadow area).
 	#Range: 16.0 ~ 128.0
-	shadowDistance = 48.0
+	shadowDistance = 80.0
 	#Shadow map size: 512, 1024, 2048 or 4096. Bigger = sharper but slower. With shadowDistance 48,
 	#1024 gives about 10 texels per block (crisp, slightly pixel-edged).
 	#Range: 512 ~ 4096
 	shadowResolution = 2048
 	#How dark shadows are. 0.45 = shaded side is 45% darker in full sun.
 	#Range: 0.0 ~ 0.9
-	shadowStrength = 0.45
+	shadowStrength = 0.85
 	#Tilts the sun's path north/south in degrees so midday shadows aren't straight down (like shader packs' sun path rotation).
 	#Range: -45.0 ~ 45.0
 	sunPathTilt = 25.0
@@ -870,7 +870,7 @@
 	clouds = 0.5
 	#Distance haze on nearby terrain, in the sky's colour. 1 = light haze (about a third at the edge of your render distance), 0 = none.
 	#Range: 0.0 ~ 3.0
-	haze = 1.5
+	haze = 0.35
 	#Warm sunlight / cool shade on terrain in daytime. 0 = off, 1 = default.
 	#Range: 0.0 ~ 2.0
 	sunTint = 1.0
@@ -888,7 +888,7 @@
 	headlampBeamHaze = 0.015
 	#Light rays (sun shafts) through trees, windows and gaps, strongest looking toward the sun. Needs sunShadows. 0 = off.
 	#Range: 0.0 ~ 3.0
-	sunRays = 1.0
+	sunRays = 1.5
 	#Players, NPCs and mobs near you cast sun shadows (and block light rays).
 	entityShadows = true
 	#How far from you entities cast shadows, in blocks.
@@ -904,7 +904,7 @@
 	leafGlow = 1.75
 	#Distant terrain gets softer the deeper it is in the haze. 0 = off.
 	#Range: 0.0 ~ 2.0
-	fogBlur = 1.0
+	fogBlur = 0.6
 	#How tightly the leaf glow hugs the sun's direction: small = glows over a wide area, big = only right around the sun.
 	#Range: 0.5 ~ 8.0
 	leafGlowFocus = 2.0
@@ -924,7 +924,7 @@
 	steadyDistance = 0.6
 	#Soft bloom: bright things (sun, sky gaps, lamps, fire) bleed a soft glow. 0 = off.
 	#Range: 0.0 ~ 2.0
-	bloom = 1.0
+	bloom = 0.3
 	#How bright something must be to glow (lower = more things glow).
 	#Range: 0.3 ~ 0.95
 	bloomThreshold = 0.9
@@ -959,19 +959,43 @@
 	headlampBeamHazeOthers = 0.025
 	#1.0.27: ground mist: drifting banks lying in low ground, heavy at night and dawn, thin at midday, thicker in rain. 0 = off.
 	#Range: 0.0 ~ 3.0
-	mist = 1.0
+	mist = 0.7
 	#World height (Y) the mist lies at; ground below it fills up, ground above it pokes out.
 	#Range: 0.0 ~ 200.0
 	mistLevel = 70.0
 	#How quickly the mist thins out above mistLevel (blocks). Bigger = taller, softer mist.
 	#Range: 1.0 ~ 40.0
-	mistThickness = 7.0
+	mistThickness = 5.0
 	#0 = an even layer, 1 = drifting banks with clear gaps between them.
 	#Range: 0.0 ~ 1.0
 	mistPatches = 0.8
 	#Mist quality (samples per pixel). Fewer = faster.
 	#Range: 2 ~ 16
 	mistQuality = 8
+	#Distance (blocks) where the distance blur starts.
+	#Range: 0.0 ~ 1024.0
+	fogBlurStart = 120.0
+	#Distance (blocks) where the distance blur is at full strength.
+	#Range: 8.0 ~ 4096.0
+	fogBlurFull = 500.0
+	#1.0.60: mist at dawn (sunrise to about 8am), as a multiple of the mist setting. It burns off to mistDay by about 11am.
+	#Range: 0.0 ~ 3.0
+	mistDawn = 0.5
+	#1.0.60: mist through the day (about 11am to 5pm).
+	#Range: 0.0 ~ 3.0
+	mistDay = 0.1
+	#1.0.60: mist at night (from about 7:30pm), easing to mistDawn before sunrise.
+	#Range: 0.0 ~ 3.0
+	mistNight = 1.0
+	#1.0.61: extra haze on far terrain (past about 150 blocks, e.g. a distant city). 0 = only the normal haze, 1 = far terrain melts into the sky.
+	#Range: 0.0 ~ 1.0
+	hazeFar = 0.3
+	#1.0.62: how wide the glow around the sun is in our sky. 1 = wide soft glow (the old look), 0 = a small bright sun with a tight halo.
+	#Range: 0.0 ~ 1.5
+	sunGlow = 0.35
+	#1.0.63: extra light-catching air near the ground (around mistLevel and a few blocks above), for the light rays only. Makes sun shafts stand out without thickening the visible mist. 0 = off.
+	#Range: 0.0 ~ 10.0
+	rayMist = 3.0
 
 [dialogue]
 	#0.94.0: STALKER 2-style talk screen for Custom NPCs (compact option bars in the NPC's faction colour,

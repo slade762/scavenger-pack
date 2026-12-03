@@ -33,7 +33,7 @@ float zta_plantShadow(vec3 pos, float sky, float block) {
     if (edge >= 1.0 || p.z >= 1.0 || p.z <= 0.0) return 1.0;
     float lit = texture(u_ZtaShadowTex, vec3(p.xy, p.z - 0.0008));
     lit = mix(lit, 1.0, smoothstep(0.80, 1.0, edge));
-    float dark = (1.0 - lit) * u_ZtaShadow.y * u_ZtaShadow.w * skyv * (1.0 - 0.75 * smoothstep(0.25, 1.0, block));
+    float dark = (1.0 - lit) * u_ZtaShadow.y * u_ZtaShadow.w * skyv * (1.0 - 0.75 * smoothstep(0.25, 1.0, block)) * 0.60;
     return 1.0 - dark;
 }
 

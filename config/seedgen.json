@@ -8,7 +8,7 @@
   "extendedDistance": false,
   "realTerrainRadiusChunks": 64,
   "shareSeedWithClients": true,
-  "serverGeneration": true,
+  "serverGeneration": false,
   "serverSeeds": {},
   "realTerrain": false,
   "defaultsFrom": 8

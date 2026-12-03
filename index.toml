@@ -90,7 +90,7 @@ hash = "b47d3a0493ed9054fb9d845749b737047375f3ee064bf22ddff2eadb4bcd43ba"
 
 [[files]]
 file = "config/betterfpsdist.json"
-hash = "70ce6022a1eb5346b7acc595e3f00f9773f10c91f4d4280a2ce9843477114f91"
+hash = "be450dc075ea054c73e4d04dd5e8ebb4950ca4862e02fd808d636f9ed68ccd89"
 
 [[files]]
 file = "config/biggerstacks-client.toml"
@@ -162,7 +162,7 @@ hash = "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "21586d7a9bd89e1a7b3e69f7f40df447548b5fb8a7c0109b0ecd75c67bb59528"
+hash = "06f36444bed6e2928c5446eedc38236eee2187ae666a6737e46443426d0308e5"
 
 [[files]]
 file = "config/cinematic-client.toml"
@@ -250,11 +250,19 @@ hash = "556eb7b8706d92662bababd89e7ade09b19625efe6e3ea25900084aee83195c8"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "0e6a5397f7509a5640f0e106948c9ef4efeecde35ba70e53bef09d2914c644dd"
+hash = "72e178fda870ae8b6f7417e63b6539d6b9bf9fb3ad6407877a61f7660ade8eff"
+
+[[files]]
+file = "config/DistantHorizons.toml.bak-before-nodhfog"
+hash = "efb99287bd2ae7e55fdda89f291f61db06bf3f99f1abfd72249d2096ee99755c"
 
 [[files]]
 file = "config/DistantHorizons.toml.bak-before-nodither"
 hash = "61b74eaeaa2bdb40e96ccc6685295e76b6505780412ee57b1e55886ed260bccf"
+
+[[files]]
+file = "config/DistantHorizons.toml.bak-before-singlepass"
+hash = "0e6a5397f7509a5640f0e106948c9ef4efeecde35ba70e53bef09d2914c644dd"
 
 [[files]]
 file = "config/DistantHorizons.toml.bak-before-vanillafog"
@@ -366,7 +374,7 @@ hash = "13aee892d000bdd43d88178fbcaa96549f28ae4ae528e1f1eacaf791742f9ec6"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "200c5aa76793b72eff37bfd6a72ebe7dac8fb1523d749725357b0e4423840d96"
+hash = "d7c84b23f95aa4e0742c913bf1151a66ade56b6bf72bf3380e074d735cc0d09e"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -562,7 +570,7 @@ hash = "6a455b11a74f6dfe1a41e8aff866bde270aca2a34ba752f350c1ba9daf5adb89"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "ac3611b81189eaed1ecc177cbc81a1102700986409d7a58d2aa4566c3b128870"
+hash = "5e9af2535c97699de86178204e46ede313ab07bab75412c1bdd4e861af80885b"
 
 [[files]]
 file = "config/handson_delight-book.properties"
@@ -1094,7 +1102,7 @@ hash = "a2305340aa4d2630ee65c1976746c5cb176fd7ab2de7a3f9e8388b0fef1448e1"
 
 [[files]]
 file = "config/inventory-particles/cache/concord_deco/atlas.png"
-hash = "9dbc61be730006ac826f79c6ce80d3a1947fd50eb53d7a633aed1d69296c32fd"
+hash = "4a98e81af4b986c558b50809585ccd76924c50abf6caa15b9cfff325f30908dc"
 
 [[files]]
 file = "config/inventory-particles/cache/concord_deco/regions.txt"
@@ -1154,7 +1162,7 @@ hash = "c96592ab01e0df59d1f16077ba85967feb848fe18bf48a6491f96c395116163c"
 
 [[files]]
 file = "config/inventory-particles/cache/esap/atlas.png"
-hash = "bfa29860ff08559b2e38ee995032186cc82c44f91de636c2142e043dc6abf382"
+hash = "db584d59edc717e5c484dd365a8c1c1b1964242a1f8cbf31828fa46820d98e65"
 
 [[files]]
 file = "config/inventory-particles/cache/esap/regions.txt"
@@ -1166,7 +1174,7 @@ hash = "5f8954dc61b48a4a6b0d0804e880aed266015f97363e17009e7a9b8e930e17a4"
 
 [[files]]
 file = "config/inventory-particles/cache/extinction/atlas.png"
-hash = "5c7d41f6b5ab4e742832c19af705e49ab8ce97b2d280ca49f37f91542a057308"
+hash = "818291d02bff353f003760873e17237208838ca9e5bbe7a03622c52df9dee03d"
 
 [[files]]
 file = "config/inventory-particles/cache/extinction/regions.txt"
@@ -1178,7 +1186,7 @@ hash = "f4a35deda357b65a9945fe5a9544b1c04e8f80853ae3334e4d1d335bc6b1a0cd"
 
 [[files]]
 file = "config/inventory-particles/cache/farmersdelight/atlas.png"
-hash = "1e2c1503bb93d1284921b922f655f7bf013460caf59d5b46d149a708ffa6f33d"
+hash = "a52a00ae16a7cda5a01607cac5c644288865b8fbf903e9cea403dd7cb4d75e6a"
 
 [[files]]
 file = "config/inventory-particles/cache/farmersdelight/regions.txt"
@@ -1202,7 +1210,7 @@ hash = "dbfa0fc8d05de6208ed29bd14af651df138c385568ac5a7e026bea21f9ceb325"
 
 [[files]]
 file = "config/inventory-particles/cache/fracturepoint/atlas.png"
-hash = "87f6da24b37eba206f0f590ee085fea4d69e46e8c9e2dc8eefab41578d6a5ece"
+hash = "3c77dc39eeda0be62d7e0bb55822771d51155c7b5e7039d82af66483d11ebc7b"
 
 [[files]]
 file = "config/inventory-particles/cache/fracturepoint/regions.txt"
@@ -1238,7 +1246,7 @@ hash = "1af87d261fcc9e9e782eb95c4dadcd8019d7292824828d0c0189e219e5f432cf"
 
 [[files]]
 file = "config/inventory-particles/cache/herbalists_delight/atlas.png"
-hash = "1f4be3ecde7da80600bb56bd75190b42b08d34bc67d7c754cbdd14812ec34cc2"
+hash = "2a8a91ba2d07fe883e81738c850b842911912aebf3cb2138a7b76b89f0b62539"
 
 [[files]]
 file = "config/inventory-particles/cache/herbalists_delight/regions.txt"
@@ -1250,7 +1258,7 @@ hash = "9e00d00f959607f82c194e49001b406ee1b05ba26f45c1c9923886bf13a81f99"
 
 [[files]]
 file = "config/inventory-particles/cache/immersive_aircraft/atlas.png"
-hash = "9c5d6633c1e7a57f53ba04a821800e8b22d6a7681d7b569eec3842ff71a6cdbd"
+hash = "9404400700675e2b5575dc851b327aff4e95760b324c5000d6c7bb85f734991b"
 
 [[files]]
 file = "config/inventory-particles/cache/immersive_aircraft/regions.txt"
@@ -1286,7 +1294,7 @@ hash = "689357dbbae9fa203269a8e5b8d1af698faa9626f341e82bbd16bf97b885f649"
 
 [[files]]
 file = "config/inventory-particles/cache/immersive_weathering/atlas.png"
-hash = "dd5994e01acab0d8aac18f59548481e406792808a44fcf536f1cded2cc11ba16"
+hash = "fb8eee7501106e4f3ac3b80170435bfd3c4454dda9e3d455846b13a1f0abc42c"
 
 [[files]]
 file = "config/inventory-particles/cache/immersive_weathering/regions.txt"
@@ -1298,7 +1306,7 @@ hash = "cb41fb764e56cade1caef79d67d82b38c7679d247ea3bb5a608d9b7b6ee050d5"
 
 [[files]]
 file = "config/inventory-particles/cache/items_displayed/atlas.png"
-hash = "e5d1391d63779d621be28b773b4b1d4102af3c57c7ba2d54320bd914b1076eff"
+hash = "2aab3fd6f11424339cddc08fcfdbe22e88e111b9d57ceb27ad7becfd39656fae"
 
 [[files]]
 file = "config/inventory-particles/cache/items_displayed/regions.txt"
@@ -1358,7 +1366,7 @@ hash = "09c43d7eb9bd38b3f47239eb62e7984ba04e2f39c5c85471130cae3de6746e22"
 
 [[files]]
 file = "config/inventory-particles/cache/lrarmor/atlas.png"
-hash = "2b4d98024faa6d4bb020830ff6e06aceb5e3a0204ec855541c16f7d0c24d04a6"
+hash = "13cfe0c5eff39fed3b517018c6860f3e12d2a26d4ed4be0c57d152f2d5425165"
 
 [[files]]
 file = "config/inventory-particles/cache/lrarmor/regions.txt"
@@ -1394,7 +1402,7 @@ hash = "6de6d5d81f5e365a06e4fdd43cb84734fddaf3d14bcc699ecaac5987bbd4f629"
 
 [[files]]
 file = "config/inventory-particles/cache/mcwlights/atlas.png"
-hash = "a409bdf73169cec64dcf20afc077e5ee08a416343223a61cf432e592810e31e6"
+hash = "a48523b7fc867310b0fdb21345a4889a10f91778b3355a8c9f8eeb951e6d61cc"
 
 [[files]]
 file = "config/inventory-particles/cache/mcwlights/regions.txt"
@@ -1502,7 +1510,7 @@ hash = "1ca0333fa89f31c0e394f8da7f60121675a8b1e0e2dcc56aedb59b68375d5653"
 
 [[files]]
 file = "config/inventory-particles/cache/perfectbirbs/atlas.png"
-hash = "8ee788a8342efe3608ac02299210cb4c337e6b7628c20e62359c4329f1260d35"
+hash = "aff7b485af1d1ea68cb7522cddd6f9796beae90ceb0bbaf00a1a31b6a0424d4a"
 
 [[files]]
 file = "config/inventory-particles/cache/perfectbirbs/regions.txt"
@@ -1514,7 +1522,7 @@ hash = "89df6780d19f05f22ed0b8f0ee404cec169f77f0eedb6eb95a7494ba7d90d409"
 
 [[files]]
 file = "config/inventory-particles/cache/plushies/atlas.png"
-hash = "373c355674dcef94b04217bfbcfb50ac582e7a0e3b7c6c8ed5c5f6dd0620e0f4"
+hash = "78d8f283747b5075363bff35abffc1425474423fe8627f349794c39e27428bca"
 
 [[files]]
 file = "config/inventory-particles/cache/plushies/regions.txt"
@@ -1562,7 +1570,7 @@ hash = "6077eeb96f50467fba1ff47e5a1244046fa2c8ab7898812d7e7d90bc15a27a2a"
 
 [[files]]
 file = "config/inventory-particles/cache/projectarmor_/atlas.png"
-hash = "f25cc5961c4d1a10540082237a37cc981043ab5bf9d2fb6a8d332484273d38f7"
+hash = "f803db3c50dd6f32af2988344853b038b3f2d5147d0197d849ca07c1b530c116"
 
 [[files]]
 file = "config/inventory-particles/cache/projectarmor_/regions.txt"
@@ -1598,7 +1606,7 @@ hash = "ba4fbd9f80ba92da377df609f7debc220fff5c89e6eede4c1086b8149d3e3276"
 
 [[files]]
 file = "config/inventory-particles/cache/refurbished_furniture/atlas.png"
-hash = "33b91b3b872aa18b9baa70eface7bc29b26842cc0899e526b73d95ef8da6d818"
+hash = "621a5a0700cde8277057c7be3e4a381d8610d0e3cbbabadb8f379b60a46290ac"
 
 [[files]]
 file = "config/inventory-particles/cache/refurbished_furniture/regions.txt"
@@ -1658,7 +1666,7 @@ hash = "f535da4388a5d6fc99fefd667204371bd83a9baf6f0ebbf7569301e0057e51f5"
 
 [[files]]
 file = "config/inventory-particles/cache/sophisticatedbackpacks/atlas.png"
-hash = "5864ee6e6ae8df4a636be46f859228ac2e9581d62de891405e5420e111bd6e7a"
+hash = "d00e92f3937739fe08d49e500a3acd19f40ca4ba23b96d7e227cace365130d97"
 
 [[files]]
 file = "config/inventory-particles/cache/sophisticatedbackpacks/regions.txt"
@@ -1694,7 +1702,7 @@ hash = "ac7a79370fd93a4d877c5387f3defa2b9ff6f0e78d7ce6b4a3866adebc7a4a3f"
 
 [[files]]
 file = "config/inventory-particles/cache/survival_essentials/atlas.png"
-hash = "9c38be7e54d1783ed99d9b391a2e687c1808ec91b7e0d84ca4c28a256de719cb"
+hash = "c49ad0a6427a0d5bea29d7df993ecb740c0593e1f201f838f1f22dd0308716bf"
 
 [[files]]
 file = "config/inventory-particles/cache/survival_essentials/regions.txt"
@@ -1730,7 +1738,7 @@ hash = "f46e0d14836e98ace3cf2b7240ccd595eeeb8f4967447838bbaf00a8a1c06e1c"
 
 [[files]]
 file = "config/inventory-particles/cache/tarkovdayz/atlas.png"
-hash = "65e87424fc1b9d3f5b2177b510b304e8794bcf5fbc45f09f65e87569910d7169"
+hash = "3f6cc4ea6a224edad322f790ffee8fd7e2b4aa702f9a75eed5a29a4cbb11d8c4"
 
 [[files]]
 file = "config/inventory-particles/cache/tarkovdayz/regions.txt"
@@ -1742,7 +1750,7 @@ hash = "9dfc1f1c14d63fb46800d2b5f7c76f3b89a679a16adbec3a992fc00e808dee31"
 
 [[files]]
 file = "config/inventory-particles/cache/tidal/atlas.png"
-hash = "d2a2afd7e672aad94619b1718565d3f2f3b6c3b575cf28224fd89d304680d23e"
+hash = "75fc5ab3ec275c9f1adb77b6f4befe7b11e5e7873083453311006b1ce5a350bf"
 
 [[files]]
 file = "config/inventory-particles/cache/tidal/regions.txt"
@@ -1754,7 +1762,7 @@ hash = "e3e7b6e07c0077dbadad30df7e80721211345e2285eda25f4efcad56411a7a7d"
 
 [[files]]
 file = "config/inventory-particles/cache/titancombat/atlas.png"
-hash = "8c990ec4c41ff3a9ed273ab469865f5f6ad43bbf3aaf388630478f379a54df0c"
+hash = "37e1788da87339d4a170d04c986ebcb385b54bfb653b3a87abfb98cbff19fcf1"
 
 [[files]]
 file = "config/inventory-particles/cache/titancombat/regions.txt"
@@ -1766,7 +1774,7 @@ hash = "6138192dd56983849c1229e0fcae365f058aa24133c7f5217119912b6a04c3db"
 
 [[files]]
 file = "config/inventory-particles/cache/toughasnails/atlas.png"
-hash = "97511807376549c0bd35c77e156b9484b90cf93b0d8820af5cff4c2de409c7ce"
+hash = "67780d209006abae9edd86a2614c0439796b1d67675880581ac23853b222b190"
 
 [[files]]
 file = "config/inventory-particles/cache/toughasnails/regions.txt"
@@ -1802,7 +1810,7 @@ hash = "855a26878fb2a4da05ee2658c44256366583abbc138edb9dc0b776e21f55ef37"
 
 [[files]]
 file = "config/inventory-particles/cache/vectorbots/atlas.png"
-hash = "8bbbeb7dce5bcb0f0e0bc00ef293c793163c6f052b9706b16488a1f289934351"
+hash = "b49f85cefc8ea98ed98e60ec373c31bc7f2470e47405df1e594a9ab6011aeb72"
 
 [[files]]
 file = "config/inventory-particles/cache/vectorbots/regions.txt"
@@ -1962,7 +1970,7 @@ hash = "adb256c3faff52a7515f91ebf0c8604a111891ec5441d17ca9babf805da85c8f"
 
 [[files]]
 file = "config/kjgrass.json"
-hash = "a678eba048023d50270940449f638f157987a9d43d95038001d4669a4beef8ff"
+hash = "8115017b247b8bfe73ddf2ff32e0d7e2141960d2dfd3c75d7433eb461f1a3031"
 
 [[files]]
 file = "config/konkrete/locals/de_de.local"
@@ -2026,7 +2034,7 @@ hash = "3c38a288df02d636a98536537babfe578755d57fdf9aa09ef0fc850709e00d32"
 
 [[files]]
 file = "config/let_there_be_atmosphere/settings.properties"
-hash = "473ed7bdb170de12dd5fb2452b0fa895c5f2a0a730df91498d0741c2f3ea0c2a"
+hash = "bbbdb8d9e16fa1f3be551249873604d9f73d1a50cb446a33c2b28782785cdb65"
 
 [[files]]
 file = "config/let_there_be_atmosphere/settings.properties.bak-before-scav"
@@ -2234,11 +2242,11 @@ hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "f33ac2d43d455d0b850d4db6703915d2ab26479dff515722bfd21e5b1f77cdf3"
+hash = "327bda0239759880b4b9a49b423ff392b9d12be2fd3d5158ef66c2b99f568568"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "61f769e5f2307a4a0ca27f76c2d09271c9d487fa6b00e4ce728a269783d10174"
+hash = "a1dcce836dd38cbbecc05b6dace879928f5e3d07a6a1c00b6c520db41fb111a5"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -2350,7 +2358,7 @@ hash = "bec3e789c252e9274cf28030922b4109ba0cf5cca83035e04d0741e45979331c"
 
 [[files]]
 file = "config/renderscale.json5"
-hash = "20ccc090e08fdfd1b3686ee56befc87158e0a318d41c775fb4572bc244c823e9"
+hash = "b655118683b6ade8cc6d4e0187d81725c1fa64a97e01fab89ab863ad43bbabf4"
 
 [[files]]
 file = "config/roadweaver/presets/aged_stone.json"
@@ -2618,7 +2626,7 @@ hash = "aece173354d55b705bf6d9f8f1320e68f4eb0d4259325f7c663c47fed4f677ae"
 
 [[files]]
 file = "config/seedgen.json"
-hash = "7558692eff4cc4e15f8ce853d2ee557443d90b32a6680b25b7e1a9ca7ba77346"
+hash = "363a902dd0c6cf2308914c4333d1d4e9b6c5f41f9688fdf1a6ba8111a2dc5f83"
 
 [[files]]
 file = "config/sereneseasons/fertility.toml"
@@ -2910,7 +2918,7 @@ hash = "d5ef728215fc01d936bfb43ed68a1aa06cbb884497511ef0285662deb6c69781"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "820a5f53ebcc38e6c7bf3b80fb0c8e2db55a2a4967833f781562f88c6350819c"
+hash = "b86bc2b8875cafc41f1c51d60c76614b8417dffb42e5ae60fca2a0a3aa425500"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -3490,11 +3498,11 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "51e826639400a5f60ecc0a2a0b0146477f321a4012cd030756104910bbfe3c14"
+hash = "585b889701065c5d3a07683e9e061d3aa030536854f393891feb8feb10178127"
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "a4c13e76500473fe8d555225022542d0ef89708c3d885e233dca15f91e437774"
+hash = "b8ddf54611a9ab8c53177fc0d062321e9e731192b65b9e50d0fcb38a86a91696"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -3558,7 +3566,19 @@ hash = "1f8670911537dcb8d8b67e51203f3095b27057ebe398ac3df9301ddd088abfbe"
 
 [[files]]
 file = "config/zone_tactical_anims-client.toml"
-hash = "ad2a639272bb116b8c43f583a6e2583e5b5d58f42896d9047eefc377612fcb8d"
+hash = "f0589fa8bf0b5ab23356ecdf67137c2b04ef3f71120e23016e68100c5614b98d"
+
+[[files]]
+file = "config/zone_tactical_anims-client.toml.bak-before-allfogoff"
+hash = "2544f084adfd9a62b46d5a4db18907ac2c9f13de45c37e0f72457f294c650654"
+
+[[files]]
+file = "config/zone_tactical_anims-client.toml.bak-before-fogoff"
+hash = "08df1d4b76125f1f7197e246d7aff07534f02d9a614c8e27c05f5c4cce34cf2f"
+
+[[files]]
+file = "config/zone_tactical_anims-client.toml.bak-before-photontune"
+hash = "ccd6164b42555eb1c8ab1ffb752ebfcfe678e53a0263000d37a341bea4de312e"
 
 [[files]]
 file = "config/zone_tactical_anims-client.toml.bak-before-reflect0"
@@ -3574,7 +3594,7 @@ hash = "ed1ab87af9204c24f613b4e8a17bceaa1ce2545eee34b32bf75d3e8a0af73ecd"
 
 [[files]]
 file = "config/zone_tactical_anims-dialog-seen.txt"
-hash = "698f27de287691fdb0f41188c83669db6abd19ec78789dbe96ac734f9f1e82e9"
+hash = "dc59e2d210d2c2b138e9f2c53634e2ff711dcdcb756b59a8c9c9479d2105b862"
 
 [[files]]
 file = "config/zone_tactical_anims-keys.done"
@@ -4662,6 +4682,10 @@ hash = "04654d7afd7bbb284586f75710b98d3ef8b361ada08cab7f8610b3cb749efee6"
 
 [[files]]
 file = "kubejs/assets/kjgrass/shaders/core/kj_grass.fsh"
+hash = "b8104aaffaeba5eb8d19f3a3407e0859b24ce1ce25c86e2f5a79db07259f64c1"
+
+[[files]]
+file = "kubejs/assets/kjgrass/shaders/core/kj_grass.fsh.bak-before-fill"
 hash = "d9500d124a75fcb188fb7ef03d16a5fabffeddbc15491afd81daf3148c81a592"
 
 [[files]]
@@ -7101,11 +7125,11 @@ hash = "d6364e3b3ffea4b912889d3dcd3e2acebf7d663b22b96402402fbd383eefa460"
 
 [[files]]
 file = "mods/zone_tactical_anims-0.1.0.jar"
-hash = "2ba2f0afe2bfcd1fce7e3e619d067660a4cb017b3cc966bebc475b5996e19cac"
+hash = "d73deb804eb53e4dcf93c62c5e8ec0626ae56b28dbc8dd7bfd5e6c3d2aecf669"
 
 [[files]]
 file = "options.txt"
-hash = "39a1fdad1944264f631b4579e05f0c28042e8b865a950274878d3ac68ccfa12e"
+hash = "d8a0b903fd516c3cf44b553182724d61a3afa8416fe1399a6d111b4af36aaeee"
 preserve = true
 
 [[files]]
@@ -7160,7 +7184,7 @@ hash = "bd7d2d83aba8117ee00e8b5b04eb3cc55fcac8def45e11484861d02e0a797850"
 
 [[files]]
 file = "shaderpacks/SCAVENGER-Shader-2.0.zip.txt"
-hash = "acff6873f15837d709f2ac7da449f7149349e59887a3f49ab0ac7a03578d91e1"
+hash = "894e4b3946726a082b0fee0f92434bbba9b27d0c40b028b183b3b51ab0846d17"
 
 [[files]]
 file = "tacz/.export-state.json"
