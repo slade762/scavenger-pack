@@ -1,0 +1,5 @@
+# zta borrowed frame guns: extra rotation on top of the automatic placement, degrees (x y z, gun's own frame).
+# WEAPON = every frame, frame:WEAPON = that frame only (wins). From /zta gun add + /zta gun save [all].
+# 12/03: Ward's two hand-tuned guns (gunfix.txt) converted to extras on top of the automatic placement.
+monarch:LEADWALL 2.2 -6.4 -12.6
+monarch:PREDATOR_CANNON 17.6 -3.7 0.2
