@@ -712,16 +712,16 @@
 
 [helmetOnBack]
 	#0.86.1: OFF by default (players did not like it). 0.84: a helmet taken off with the hide key hangs on your back / backpack (third person, other players) instead of vanishing.
-	enabled = false
+	enabled = true
 	#Down from the shoulders, in blocks (the helmet's neck opening; with pitch 90 that is the helmet's middle).
 	#Range: -1.0 ~ 2.0
-	y = 0.3
+	y = 0.27
 	#Out from the spine with no backpack.
 	#Range: -1.0 ~ 2.0
 	z = 0.16
 	#Out from the spine with a backpack worn.
 	#Range: -1.0 ~ 2.0
-	zWithBackpack = 0.4
+	zWithBackpack = 0.36
 	#Range: 0.2 ~ 2.0
 	scale = 0.85
 	#180 = the helmet faces backwards.
@@ -729,10 +729,10 @@
 	yaw = 180.0
 	#Tilt, degrees. 90 = the front of the helmet points down, the top points away from your back.
 	#Range: -180.0 ~ 180.0
-	pitch = 90.0
+	pitch = 30.0
 	#0.86: out from the spine with the Survival Essentials backpack worn (its outer pocket ends about 0.60 out).
 	#Range: -1.0 ~ 2.0
-	zWithZoneBackpack = 0.62
+	zWithZoneBackpack = 0.57
 
 [cameraInertia]
 	#0.89.3: Camera Inertia (tilt/sway/shake) pauses while a Cinematic Interactions station scene runs (workbench, furnace, campfire...)
@@ -924,16 +924,16 @@
 	steadyDistance = 0.6
 	#Soft bloom: bright things (sun, sky gaps, lamps, fire) bleed a soft glow. 0 = off.
 	#Range: 0.0 ~ 2.0
-	bloom = 0.3
+	bloom = 1.5
 	#How bright something must be to glow (lower = more things glow).
 	#Range: 0.3 ~ 0.95
-	bloomThreshold = 0.9
+	bloomThreshold = 0.85
 	#Light sources (end rods, torches, lanterns, glowstone...) shine brighter than anything they light, so they really glow. 0 = off, 1.5 = default, 3 = blinding.
 	#Range: 0.0 ~ 3.0
-	emissive = 1.5
+	emissive = 3.0
 	#At night the bloom kicks in on dimmer lights and gets stronger (0 = same as day, 1 = default).
 	#Range: 0.0 ~ 2.0
-	bloomNight = 1.0
+	bloomNight = 1.5
 	#Light ray colour by day: 0 = pale gold, 1 = orange.
 	#Range: 0.0 ~ 1.5
 	sunRaysWarmth = 0.6
