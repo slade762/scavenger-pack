@@ -1,0 +1,3 @@
+# zta borrowed titan guns: host:WEAPON pitch yaw roll (degrees), from /zta gun save
+monarch:LEADWALL -84.1 -13.0 122.9
+monarch:PREDATOR_CANNON 107.9 174.8 211.2

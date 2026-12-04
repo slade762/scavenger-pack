@@ -10,5 +10,5 @@
   "leftSide": true,
   "clinks": true,
   "clinkVolume": 100,
-  "slotHintShown": false
+  "slotHintShown": true
 }
