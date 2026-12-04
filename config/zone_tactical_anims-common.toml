@@ -233,3 +233,8 @@
 	#1.0.24: titans aren't slowed by berry bushes, cobwebs, powder snow, soul sand or honey.
 	ignoreSlowTerrain = true
 
+[ostaps_wings]
+	#1.0.93 (Ward 12/04): Ostap's Wings fuel use as a share of Player Jetpack's own (thrust and boost). 1 = same as the jetpack, 0.05 = 5%.
+	#Range: 0.0 ~ 2.0
+	fuelUse = 0.05
+

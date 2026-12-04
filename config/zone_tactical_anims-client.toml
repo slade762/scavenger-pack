@@ -996,6 +996,12 @@
 	#1.0.63: extra light-catching air near the ground (around mistLevel and a few blocks above), for the light rays only. Makes sun shafts stand out without thickening the visible mist. 0 = off.
 	#Range: 0.0 ~ 10.0
 	rayMist = 3.0
+	#1.0.92 (Ward 12/04: lights make little difference): lamp light reaches further and the pool is brighter (light levels and mob spawning unchanged). 0 = vanilla, 1 = strong.
+	#Range: 0.0 ~ 1.0
+	blockLightReach = 0.55
+	#1.0.92: underground (no sky light where you stand) the distance haze turns near-black instead of sky grey, and daytime auto exposure stops brightening caves. 0 = old behaviour, 1 = full.
+	#Range: 0.0 ~ 1.0
+	caveDarkness = 1.0
 
 [dialogue]
 	#0.94.0: STALKER 2-style talk screen for Custom NPCs (compact option bars in the NPC's faction colour,
