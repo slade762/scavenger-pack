@@ -136,7 +136,7 @@
 	headlampCone = true
 	#Headlamp cone length in blocks.
 	#Range: 1.0 ~ 12.0
-	headlampConeLength = 2.5
+	headlampConeLength = 1.0
 	#Headlamp cone strength at the lamp (fades to 0 at the end).
 	#Range: 0.0 ~ 1.0
 	headlampConeAlpha = 0.22
@@ -831,7 +831,7 @@
 	#0.93.9: with NO shader pack on (plain Embeddium), draw the SCAVENGER colour grade (F7 presets) and the
 	#Zone FX (radiation grain, psi fringe, emission pulse, low health, lens rain, visor dirt, vignette) in one cheap
 	#full-screen pass. Does nothing while a shader pack is on.
-	enabled = false
+	enabled = true
 	#Sun shadows without a shader pack: terrain near you is drawn again from the sun into a small
 	#depth map, and blocks the sun can't see get darker. Terrain only for now (players and mobs don't cast or get them).
 	sunShadows = true
@@ -1019,6 +1019,10 @@
 	tracers = true
 	#1.0.25: the cockpit HUD shows the titan under your crosshair: name, class, distance, shield and hull.
 	targetReadout = true
+	#1.0.75: third person: the titan's left hand is pulled onto the gun (zta). Turn off to see the stock arms.
+	gripLeftHand = true
+	#1.0.75: Ion/Monarch/Northstar/Scorch/Tone hold their own ready pose when the weapon is lowered (zta). Turn off to see the stock lowered arms.
+	readyPose = true
 
 [partyHud]
 	#1.0.26: your party members (Zone names, distance, health) in the top right corner.
