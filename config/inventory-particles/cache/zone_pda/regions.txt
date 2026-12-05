@@ -1,0 +1,6 @@
+zone_pda:pda	inventory_particles:pda/fallback/standard_0	0	0	8	8
+zone_pda:pda	inventory_particles:pda/fallback/standard_1	8	0	8	8
+zone_pda:pda	inventory_particles:pda/fallback/standard_2	16	0	8	8
+zone_pda:pda	inventory_particles:pda/fallback/standard_3	24	0	8	8
+zone_pda:pda	inventory_particles:pda/fallback/standard_4	32	0	8	8
+zone_pda:pda	inventory_particles:pda/fallback/standard_5	40	0	8	8
