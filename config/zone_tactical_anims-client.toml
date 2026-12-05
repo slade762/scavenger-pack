@@ -666,6 +666,9 @@
 	#1.0 = same colour, so near fog and far LOD fog blend seamlessly. 0 = Elaris' own sky-lit fog colour.
 	#Range: 0.0 ~ 1.0
 	elarisFogMatch = 1.0
+	#1.0.97 (Ward 12/04: a little more contrast): extra contrast on top of the preset's own. 0 = the preset as it was. Takes effect live.
+	#Range: -0.3 ~ 0.6
+	extraContrast = 0.1
 
 [zone_fx]
 	#Zone FX (with Elaris): screen effects drawn in Elaris' final pass. false = all off.
