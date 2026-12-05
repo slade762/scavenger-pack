@@ -7365,16 +7365,6 @@ hash = "8ccf7320293a993c717c6894348e07ba3507f3d467521ef9cb605d31ac3536d3"
 metafile = true
 
 [[files]]
-file = "mods/xaerominimap-forge-1-20-1-26-6-0.pw.toml"
-hash = "d36f054794a0a39a65527fb92111573f675caa0f2b9c16805e7054e2a6ad848a"
-metafile = true
-
-[[files]]
-file = "mods/xaeroworldmap-forge-1-20-1-1-47-0.pw.toml"
-hash = "c4a80bec89c54cac61c8d13e8eeb84d5305d89342713b765ab85c45b9cd4a404"
-metafile = true
-
-[[files]]
 file = "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar"
 hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
