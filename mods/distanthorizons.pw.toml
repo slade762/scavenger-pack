@@ -1,0 +1,19 @@
+filename = 'DistantHorizons-3.4.0-1.20.1-fabric-forge.jar'
+name = 'Distant Horizons'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.4.0-1.20.1'
+
+[download]
+hash = '489a73250d7ba9b9db51dd2b50c17554d45a34c132dd752d7607533c3148f662c04f62e2639542fa64d7db4beb5f45b8c8e15a1b0db508d2643dff057a7f78d5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/uCdwusMi/versions/2Y2KXD2Z/DistantHorizons-3.4.0-1.20.1-fabric-forge.jar'
+
+[update.modrinth]
+mod-id = 'uCdwusMi'
+version = '2Y2KXD2Z'
