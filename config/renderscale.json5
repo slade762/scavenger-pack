@@ -1,9 +1,9 @@
 {
-	"scale": 0.6700000166893005,
+	"scale": 1.0,
 	"targetFrameRate": 0,
 	"aggressionLevel": "NORMAL",
 	"minimumScale": 0.10000000149011612,
-	"fsr": true,
+	"fsr": false,
 	"irisScale": -1.0,
 	"forceBilinear": false,
 	"downscaleFilter": "AUTO",
