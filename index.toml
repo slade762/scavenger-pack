@@ -162,7 +162,7 @@ hash = "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "299456d181badb4be6526665c6486ef3131df2652e6413c90402a0ef87f11590"
+hash = "cbd7abdd9038e50c7e54fc091ba47ab29db3239152dc6d478bc7e60065aea849"
 
 [[files]]
 file = "config/cinematic-client.toml"
@@ -374,7 +374,7 @@ hash = "13aee892d000bdd43d88178fbcaa96549f28ae4ae528e1f1eacaf791742f9ec6"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9c83bf1a03ba82f772ab36c722476ea6536c02800e5b7d396ff83577ebafa357"
+hash = "da35227e3511e25688a1713c13fec1bad887aca9d6409546fb06e448d4d2d53e"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -578,7 +578,7 @@ hash = "6a455b11a74f6dfe1a41e8aff866bde270aca2a34ba752f350c1ba9daf5adb89"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "f835b8fb068a55467adaa2be1e84f890ef6fec7516e649b5597db3a7e5679e60"
+hash = "0de121530c1c1b56aba5a4f2ad711de705926eb3316e9135de27d714fe96f672"
 
 [[files]]
 file = "config/handson_delight-book.properties"
@@ -2286,11 +2286,11 @@ hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "e12ade1e48db856d5c61520dd1d89078987277c9653dc5843f4682df46dddc27"
+hash = "5cc9545431081cc82647ae3e6a7671af932f7c22fcf9823c8a75148d6953c89c"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "4771fff372e06df58a291a3ce85173117fe0dcc2c215c15908c79c09a8396632"
+hash = "093235ca533af0d06a9fe7eaa3188a726bf86cb5001f6e10e2b33798ca433bf3"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -3878,7 +3878,7 @@ hash = "4a3a320cda13467f0571fbe538190e8203852eded033a6780b6f9041d3e76dc4"
 
 [[files]]
 file = "config/zone_tactical_anims-client.toml"
-hash = "5be57d6c4fe7c33eef6d9b076f96be7170881ea99890f8a6d2a15a2d3ff16f4c"
+hash = "eda59b85b478e0965d1caf432b5bd78601fe8eb076edbb7a1d3d17a136250e35"
 
 [[files]]
 file = "config/zone_tactical_anims-client.toml.bak-before-allfogoff"
@@ -7622,7 +7622,7 @@ hash = "4b2de3f08ba0692594980d18f98616a05be7343977f0898324358c5c2765d944"
 
 [[files]]
 file = "mods/zone_tactical_anims-0.1.0.jar"
-hash = "62454a7c0f87bc98c6063780a4de7b14cf1edf29e8fa0a763463cb4def6efc96"
+hash = "79525e3bd25aee4dc3d6756aa70e6580be08f5e7335cc320612211addf210edb"
 
 [[files]]
 file = "options.txt"

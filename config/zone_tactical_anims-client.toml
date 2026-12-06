@@ -1005,6 +1005,10 @@
 	#1.0.92: underground (no sky light where you stand) the distance haze turns near-black instead of sky grey, and daytime auto exposure stops brightening caves. 0 = old behaviour, 1 = full.
 	#Range: 0.0 ~ 1.0
 	caveDarkness = 1.0
+	#1.0.100: performance mode for slower PCs. Keeps the headlamps (lit ground, walls, plants, players and mobs,
+	#the visible beam), darker nights, the colour grade and the Zone FX. Turns off the costly parts: sun shadows
+	#(and light rays, entity shadows), haze, ground mist, bloom, reflections, steadyDistance, anti-aliasing, fog blur.
+	performanceMode = false
 
 [dialogue]
 	#0.94.0: STALKER 2-style talk screen for Custom NPCs (compact option bars in the NPC's faction colour,
