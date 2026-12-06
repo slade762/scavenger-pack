@@ -1,6 +1,6 @@
 filename = 'DistantHorizons-3.4.0-1.20.1-fabric-forge.jar'
 name = 'Distant Horizons'
-side = ''
+side = "both"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge', 'fabric' ]
 x-prismlauncher-lock-update = false
