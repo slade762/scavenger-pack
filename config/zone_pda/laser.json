@@ -1,0 +1,13 @@
+{
+  "beamDay": 0.45,
+  "beamNight": 0.85,
+  "dotDay": 1.0,
+  "dotNight": 1.0,
+  "width": 0.01,
+  "widthPerBlock": 0.0016,
+  "glow": 3.5,
+  "glowBright": 1.0,
+  "coreWhite": 0.45,
+  "dotSize": 1.3,
+  "fade": 0.6
+}
