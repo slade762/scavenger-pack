@@ -658,7 +658,7 @@
 	#Options: stalker (muted, green shadows, warm grey highlights), tarkov (cold blue-grey, contrasty),
 	#vanilla_plus (light touch, close to normal colors), off.
 	#Cycle presets in game with the color grade key (F7 by default, Controls > Zone Tactical).
-	preset = "tarkov"
+	preset = "stalker"
 	#How strong the grade is. 1.0 = full, 0.5 = half way between Elaris' look and the grade.
 	#Range: 0.0 ~ 1.0
 	strength = 1.0
@@ -834,7 +834,7 @@
 	#0.93.9: with NO shader pack on (plain Embeddium), draw the SCAVENGER colour grade (F7 presets) and the
 	#Zone FX (radiation grain, psi fringe, emission pulse, low health, lens rain, visor dirt, vignette) in one cheap
 	#full-screen pass. Does nothing while a shader pack is on.
-	enabled = true
+	enabled = false
 	#Sun shadows without a shader pack: terrain near you is drawn again from the sun into a small
 	#depth map, and blocks the sun can't see get darker. Terrain only for now (players and mobs don't cast or get them).
 	sunShadows = true
@@ -1011,7 +1011,7 @@
 	performanceMode = false
 	#1.0.106: keep your hand and gun as the native look drew them, even when another mod (Let There Be Atmosphere's
 	#colour grade, bloom, outlines) paints over the finished frame afterwards. The world keeps those effects.
-	#1.0.109: the native look takes your hand/gun from the copy made right after the hand pass. Off by default while it is tested.
+	#1.0.109: the native look takes your hand/gun from the copy made right after the hand pass. On by default (Ward confirmed 12/06 15:46).
 	protectHand = true
 
 [dialogue]
