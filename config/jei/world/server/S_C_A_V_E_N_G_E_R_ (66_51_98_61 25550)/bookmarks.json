@@ -3,5 +3,6 @@
   {"type":"item_stack","value":"{Count:1b,id:\"minecraft:dirt\"}"},
   {"type":"item_stack","value":"{Count:1b,id:\"brimm:sobr_kit_b\",tag:{Damage:13,itemModifier:\"modifiers:violent\"}}"},
   {"type":"item_stack","value":"{Count:1b,id:\"minecraft:bone_meal\"}"},
-  {"type":"item_stack","value":"{Count:1b,id:\"mcwstairs:birch_balcony\"}"}
+  {"type":"item_stack","value":"{Count:1b,id:\"mcwstairs:birch_balcony\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"itz:vodka\"}"}
 ]
