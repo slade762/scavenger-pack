@@ -162,7 +162,7 @@ hash = "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "eed09490660d775fcff80d13addbe57df47f7ba4dc104af8a14aca3f860a0d1f"
+hash = "fb223a90098e252e9d8416ce5f09e4cc1f39df9d1f17bb51877254470028e3c9"
 
 [[files]]
 file = "config/cinematic-client.toml"
@@ -374,7 +374,7 @@ hash = "13aee892d000bdd43d88178fbcaa96549f28ae4ae528e1f1eacaf791742f9ec6"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e65ef83eaeb1a433b9f11db8f124f4d66b33a9d5eba3ffea575429fd261a4417"
+hash = "c98d96a49bf0ea0f88e120c08915046df44b9a2f0ae0ca55b0bc7a097981668c"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -578,7 +578,7 @@ hash = "6a455b11a74f6dfe1a41e8aff866bde270aca2a34ba752f350c1ba9daf5adb89"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "a5b867b0bb7715c69f83c5b297bc94758599a02cacab524502535a0184d00fb9"
+hash = "6287dabb381370f62ac97ccfd4e38dae6b620964328afa192af87e13fab4b6ee"
 
 [[files]]
 file = "config/handson_delight-book.properties"
@@ -2286,11 +2286,11 @@ hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "ac3f0b7debee8e7d497cd0e42cb05d4f2b900e6afe8ab549a5f9953711c12cca"
+hash = "dc24257d6faa8573bb8651e8fce17a9ff360ce26a820ee27bc325f014b28e212"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "ab99b657c290189d371458af582e7680de668b901ae2dbb5ed9d0b41480f013d"
+hash = "481c395344472f393abf197c5010e8b2e8856218459fcb557c699c900eef52c0"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -7843,7 +7843,7 @@ hash = "4b2de3f08ba0692594980d18f98616a05be7343977f0898324358c5c2765d944"
 
 [[files]]
 file = "mods/zone_tactical_anims-0.1.0.jar"
-hash = "aec00c135399fcbcb28cc438d1de52683440a7424aa2652e70a6cf135992e85c"
+hash = "0701edc55f8297b1569358d3e49feb56a7bffe9a7cff7fbdaf5394d77dcb1310"
 
 [[files]]
 file = "options.txt"
