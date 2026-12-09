@@ -1,13 +1,4 @@
 {
   "xaeroImported": true,
-  "points": [
-    {
-      "name": "Waypoint 1",
-      "x": -273,
-      "y": 63,
-      "z": 330,
-      "colour": -2056128,
-      "world": true
-    }
-  ]
+  "points": []
 }
