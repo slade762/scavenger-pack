@@ -1055,3 +1055,21 @@
 	#Range: 0 ~ 400
 	offsetY = 0
 
+[sidestep]
+	#1.0.145: weapon raised + moving sideways = our own planted-feet side-step (no foot sliding).
+	enabled = true
+	#How far (blocks) a foot gets dragged from under the hip before it steps.
+	#Range: 0.08 ~ 0.5
+	reach = 0.22
+	#How high (pixels) the stepping foot lifts.
+	#Range: 0.0 ~ 4.0
+	lift = 1.6
+
+[lean]
+	#Degrees the first-person camera tilts at full lean (negative flips it). Your eye still moves sideways at 0.
+	#Range: -30.0 ~ 30.0
+	cameraRoll = 9.0
+	#Degrees the third-person upper body leans over at the hips (negative flips it).
+	#Range: -40.0 ~ 40.0
+	bodyRoll = 20.0
+
