@@ -927,7 +927,7 @@
 	steadyDistance = 0.6
 	#Soft bloom: bright things (sun, sky gaps, lamps, fire) bleed a soft glow. 0 = off.
 	#Range: 0.0 ~ 2.0
-	bloom = 1.5
+	bloom = 1.1
 	#How bright something must be to glow (lower = more things glow).
 	#Range: 0.3 ~ 0.95
 	bloomThreshold = 0.85
@@ -936,7 +936,7 @@
 	emissive = 2.0
 	#At night the bloom kicks in on dimmer lights and gets stronger (0 = same as day, 1 = default).
 	#Range: 0.0 ~ 2.0
-	bloomNight = 1.5
+	bloomNight = 0.75
 	#Light ray colour by day: 0 = pale gold, 1 = orange.
 	#Range: 0.0 ~ 1.5
 	sunRaysWarmth = 0.6
