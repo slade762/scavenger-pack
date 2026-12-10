@@ -302,6 +302,26 @@
 	#Height below which undergroundAmbienceVolume applies (the Deep starts around y 0).
 	#Range: -64 ~ 320
 	undergroundAmbienceY = 20
+	#1.0.162: supersonic crack (Ward's snaps) layered on top of the pass-by whiz.
+	bulletSnap = true
+	#Loudness of the bullet snap.
+	#Range: 0.0 ~ 2.0
+	bulletSnapVolume = 1.0
+	#1.0.162: far-off gunshots (not your own) fade from the gun's own sound into Ward's distant gunshot.
+	#Per gun type: add a sound event zone_tactical_anims:shot.distant.<type> (pistol, smg, rifle, sniper, shotgun, mg, rpg) and it is used for that type.
+	distantShots = true
+	#Distance (blocks) where the distant sound starts to take over.
+	#Range: 0.0 ~ 1000.0
+	distantStart = 70.0
+	#Distance (blocks) from which only the distant sound plays.
+	#Range: 1.0 ~ 1000.0
+	distantFull = 130.0
+	#Loudness of the distant gunshot.
+	#Range: 0.0 ~ 1.0
+	distantVolume = 0.9
+	#How much of the outdoor echo tail is added to the distant gunshot (your files already have their own tail). 0 = none.
+	#Range: 0.0 ~ 1.0
+	distantEcho = 0.35
 
 [ui]
 	#Paint over Inventory Free's locked slots in modded screens (backpacks etc.).
@@ -1106,9 +1126,6 @@
 	#Figure-8 sway while walking (tied to your steps).
 	#Range: 0.0 ~ 3.0
 	walkBob = 1.0
-	#Swing in step with the stride while sprinting.
-	#Range: 0.0 ~ 3.0
-	sprintSwing = 1.0
 	#Sprint pose: muzzle down/across the body and canted (adds to the gun pack's run animation).
 	#Range: 0.0 ~ 2.0
 	sprintPose = 1.0
@@ -1153,9 +1170,6 @@
 	items = true
 	#Items that never get it (e.g. the PDA, so the map doesn't swim while you read it).
 	itemExclude = ["zone_pda:pda", "minecraft:filled_map"]
-	#1.0.157: up/down bounce of the sprint swing (and the muzzle bob with it). 1 = the 1.0.156 amount.
-	#Range: 0.0 ~ 3.0
-	sprintBounce = 0.65
 	#Share of all of this kept while aiming down sights (1.0.155 default 0.6; 0.15 = the old near-steady aim).
 	#Range: 0.0 ~ 1.0
 	adsScale_v3 = 0.4
@@ -1168,6 +1182,12 @@
 	#1.0.156: multiplies every gun's weight feel (1.2 = 20% heavier than 1.0.155).
 	#Range: 0.5 ~ 2.0
 	weightScale = 1.2
+	#Swing in step with the stride while sprinting.
+	#Range: 0.0 ~ 3.0
+	sprintSwing_v2 = 0.5
+	#1.0.157: up/down bounce of the sprint swing (and the muzzle bob with it). 1 = the 1.0.156 amount.
+	#Range: 0.0 ~ 3.0
+	sprintBounce_v2 = 0.4
 
 [headBob]
 	#1.0.158: bouncy camera head bob in first person, in step with your feet (on top of vanilla view bobbing).
@@ -1178,10 +1198,17 @@
 	#Side-to-side roll with each step.
 	#Range: 0.0 ~ 3.0
 	roll = 1.0
-	#Bounce: lower = more bounce after each step (springier), 1 = no bounce.
-	#Range: 0.05 ~ 1.5
-	damping = 0.3
 	#Share kept while aiming down sights.
 	#Range: 0.0 ~ 1.0
 	adsScale = 0.25
+	#Bounce: lower = more bounce after each step (springier), 1 = no bounce.
+	#Range: 0.05 ~ 1.5
+	damping_v2 = 0.2
+	#1.0.160: how quick each bounce is (Hz). Lower = calmer, floatier.
+	#Range: 0.5 ~ 6.0
+	speed = 2.0
+
+[gunMod]
+	#1.0.161: the attachment key opens our Tarkov-style weapon modding screen. false = TaCZ's own refit screen.
+	enabled = true
 
