@@ -1008,7 +1008,7 @@
 	#1.0.100: performance mode for slower PCs. Keeps the headlamps (lit ground, walls, plants, players and mobs,
 	#the visible beam), darker nights, the colour grade and the Zone FX. Turns off the costly parts: sun shadows
 	#(and light rays, entity shadows), haze, ground mist, bloom, reflections, steadyDistance, anti-aliasing, fog blur.
-	performanceMode = true
+	performanceMode = false
 	#1.0.106: keep your hand and gun as the native look drew them, even when another mod (Let There Be Atmosphere's
 	#colour grade, bloom, outlines) paints over the finished frame afterwards. The world keeps those effects.
 	#1.0.109: the native look takes your hand/gun from the copy made right after the hand pass. On by default (Ward confirmed 12/06 15:46).
@@ -1146,17 +1146,42 @@
 	#1.0.154: seconds to raise / lower the weapon (first and third person; eases in and out). Was ~0.25 s.
 	#Range: 0.05 ~ 3.0
 	raiseLowerTime = 0.6
-	#Share of all of this kept while aiming down sights (1.0.155 default 0.6; 0.15 = the old near-steady aim).
-	#Range: 0.0 ~ 1.0
-	adsScale_v2 = 0.6
 	#1.0.155: while aiming, how far the swing point moves to your eye (1 = rear sight stays put, front sight drifts; 0 = the whole gun swings, both sights drift).
 	#Range: 0.0 ~ 1.0
 	adsEyePivot = 0.65
 	#1.0.155: also apply it to normal items and empty hands (lighter; vanilla already bobs them while walking).
 	items = true
-	#Weight factor for normal items / hands (1 = like a normal rifle; lower = snappier).
-	#Range: 0.5 ~ 2.2
-	itemWeight = 0.75
 	#Items that never get it (e.g. the PDA, so the map doesn't swim while you read it).
 	itemExclude = ["zone_pda:pda", "minecraft:filled_map"]
+	#1.0.157: up/down bounce of the sprint swing (and the muzzle bob with it). 1 = the 1.0.156 amount.
+	#Range: 0.0 ~ 3.0
+	sprintBounce = 0.65
+	#Share of all of this kept while aiming down sights (1.0.155 default 0.6; 0.15 = the old near-steady aim).
+	#Range: 0.0 ~ 1.0
+	adsScale_v3 = 0.4
+	#1.0.159: while aiming, the gun catches up this many times faster (and builds up less lag). 1 = same as hip fire.
+	#Range: 1.0 ~ 4.0
+	adsStiffness = 1.8
+	#Weight factor for normal items / hands (1 = like a normal rifle; lower = snappier). 1.0.156: 0.75 -> 1.05 (+40%).
+	#Range: 0.5 ~ 2.6
+	itemWeight_v2 = 1.05
+	#1.0.156: multiplies every gun's weight feel (1.2 = 20% heavier than 1.0.155).
+	#Range: 0.5 ~ 2.0
+	weightScale = 1.2
+
+[headBob]
+	#1.0.158: bouncy camera head bob in first person, in step with your feet (on top of vanilla view bobbing).
+	enabled = true
+	#How hard each footfall dips the view (1 = default; sprinting dips more).
+	#Range: 0.0 ~ 3.0
+	amount = 1.0
+	#Side-to-side roll with each step.
+	#Range: 0.0 ~ 3.0
+	roll = 1.0
+	#Bounce: lower = more bounce after each step (springier), 1 = no bounce.
+	#Range: 0.05 ~ 1.5
+	damping = 0.3
+	#Share kept while aiming down sights.
+	#Range: 0.0 ~ 1.0
+	adsScale = 0.25
 
