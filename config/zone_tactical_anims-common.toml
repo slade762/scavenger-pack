@@ -160,6 +160,10 @@
 	#Minutes of flight on a full charge (any upgrade level). Ward: 2 hours.
 	#Range: 1 ~ 1440
 	flightMinutes = 120
+	#1.0.150 (Ward 12/09): Shift/glide mode speed x2. Multiplier on Player Jetpack's glide speed (and how fast it gets there).
+	#1.0 = the jetpack mod's own glide. Read on the client (the glide is client-side movement).
+	#Range: 0.5 ~ 4.0
+	glideSpeed = 2.0
 
 [az_prices]
 	#Anomaly Zone trader prices (what players PAY; selling to them is unchanged). Both client and server read these,
@@ -237,4 +241,48 @@
 	#1.0.93 (Ward 12/04): Ostap's Wings fuel use as a share of Player Jetpack's own (thrust and boost). 1 = same as the jetpack, 0.05 = 5%.
 	#Range: 0.0 ~ 2.0
 	fuelUse = 0.05
+
+[npcAi]
+	#1.0.151 (Ward 12/09): human gun NPCs (TaCZ NPCs: bandits, military, guards, fake players) fight smarter:
+	#they take cover at corners, lean out to fire short bursts, lean back in, hold position instead of rushing,
+	#and fall back when badly hurt. false = the TaCZ NPCs mod's own behaviour (walk up to ~8 blocks, shoot in the open).
+	enabled = true
+	#How far (blocks) an NPC looks for a corner to take cover behind.
+	#Range: 3 ~ 24
+	coverRadius = 12
+	#Cover spots closer than this to the enemy are ignored.
+	#Range: 2 ~ 20
+	minCoverDistToTarget = 5
+	#Ticks an NPC stays behind cover between peeks (minimum; 20 ticks = 1 s).
+	#Range: 5 ~ 400
+	hideTicksMin = 40
+	#Ticks an NPC stays behind cover between peeks (maximum).
+	#Range: 5 ~ 600
+	hideTicksMax = 90
+	#Longest a peek lasts (ticks). Ends sooner once a burst has been fired.
+	#Range: 20 ~ 400
+	peekTicksMax = 80
+	#Reaction pause (ticks) when an NPC first gets a target, before it moves (minimum).
+	#Range: 0 ~ 100
+	reactTicksMin = 6
+	#Reaction pause (ticks), maximum.
+	#Range: 0 ~ 200
+	reactTicksMax = 18
+	#Peeks from the same corner before the NPC looks for a new one (0 = only when flanked or the enemy moves away).
+	#Range: 0 ~ 50
+	peeksBeforeMoving = 5
+	#Peeking NPCs lean out (zta lean pose, seen by all players) and back in.
+	lean = true
+	#NPCs sometimes crouch while waiting behind cover.
+	crouchInCover = true
+	#With no cover nearby, an NPC that can see its target holds its ground and shoots instead of walking up to it.
+	holdInsteadOfRush = true
+	#Below this share of max health an NPC falls back to cover further from the enemy.
+	#Range: 0.0 ~ 1.0
+	retreatHealth = 0.35
+	#Server load guard: cover searches allowed per server tick (all NPCs together).
+	#Range: 1 ~ 20
+	coverSearchesPerTick = 2
+	#NPCs with any of these tags keep their scripted / stock behaviour (snipers on perches, posted guards, escorts).
+	excludeTags = ["zqb", "zone_knight", "zone_no_tactics", "zone_escort", "zone_keeper_captain"]
 
