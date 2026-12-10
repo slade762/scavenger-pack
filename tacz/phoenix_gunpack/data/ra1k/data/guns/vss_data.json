@@ -49,7 +49,7 @@
   "ammo_amount": 10,
   "extended_mag_ammo_amount": [
     20,
-    20,
+    40,
     60
   ],
   "fire_sound": {
