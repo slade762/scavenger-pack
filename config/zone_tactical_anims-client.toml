@@ -658,7 +658,7 @@
 	#Options: stalker (muted, green shadows, warm grey highlights), tarkov (cold blue-grey, contrasty),
 	#vanilla_plus (light touch, close to normal colors), off.
 	#Cycle presets in game with the color grade key (F7 by default, Controls > Zone Tactical).
-	preset = "stalker"
+	preset = "tarkov"
 	#How strong the grade is. 1.0 = full, 0.5 = half way between Elaris' look and the grade.
 	#Range: 0.0 ~ 1.0
 	strength = 1.0
@@ -1078,4 +1078,85 @@
 	#1.0.149: how far (view units) the first-person weapon slides toward the lean side at full lean. Hip fire only; 0 while aiming.
 	#Range: -0.3 ~ 0.3
 	weaponShift = 0.03
+
+[gunInertia]
+	#1.0.153: first-person weapon inertia for TaCZ guns (turn lag, sway, sprint swing, landing dip). Tarkov-heavy defaults.
+	enabled = true
+	#Master multiplier for everything below (0 = off, 1 = default, 1.5 = heavier).
+	#Range: 0.0 ~ 3.0
+	strength = 1.0
+	#How much the gun stays behind when you turn (share of the turn, before the spring pulls it back).
+	#Range: 0.0 ~ 1.5
+	turnLag = 0.38
+	#Max degrees the gun can trail your view.
+	#Range: 0.0 ~ 40.0
+	turnMax = 11.0
+	#How fast the gun catches up (Hz). Lower = heavier, slower. Divided by sqrt(gun weight factor).
+	#Range: 0.3 ~ 12.0
+	turnSpring = 2.6
+	#Damping of the catch-up (1 = no overshoot, lower = it swings past and settles).
+	#Range: 0.1 ~ 2.0
+	turnDamping = 0.55
+	#Degrees the gun cants into a turn per degree of lag.
+	#Range: -3.0 ~ 3.0
+	turnRoll = 0.7
+	#How much the gun trails your movement (strafe slide + cant, push back when you set off).
+	#Range: 0.0 ~ 2.0
+	moveLag = 0.35
+	#Figure-8 sway while walking (tied to your steps).
+	#Range: 0.0 ~ 3.0
+	walkBob = 1.0
+	#Swing in step with the stride while sprinting.
+	#Range: 0.0 ~ 3.0
+	sprintSwing = 1.0
+	#Sprint pose: muzzle down/across the body and canted (adds to the gun pack's run animation).
+	#Range: 0.0 ~ 2.0
+	sprintPose = 1.0
+	#Dip when you land (scales with the fall) and lag when you jump.
+	#Range: 0.0 ~ 3.0
+	landDip = 1.0
+	#Dip and settle when you crouch / stand up.
+	#Range: 0.0 ~ 3.0
+	crouchDip = 1.0
+	#The lean cant lags and settles instead of snapping.
+	#Range: 0.0 ~ 3.0
+	leanSettle = 1.0
+	#Slow breathing sway while standing still.
+	#Range: 0.0 ~ 3.0
+	idleSway = 1.0
+	#How much the gun's TaCZ weight matters (0 = every gun the same, 1 = default, 2 = big differences).
+	#Range: 0.0 ~ 3.0
+	weightEffect = 1.0
+	#TaCZ weight that counts as 'normal' (lighter guns are snappier, heavier ones lag more).
+	#Range: 0.1 ~ 30.0
+	referenceWeight = 3.5
+	#Point the gun swings around, camera space in blocks (x right, y up, z = - forward). Near the grip/shoulder.
+	#Range: -1.0 ~ 1.0
+	pivotX = 0.05
+	#Range: -1.0 ~ 1.0
+	pivotY = -0.12
+	#Range: -2.0 ~ 1.0
+	pivotZ = -0.25
+	#1.0.154: how fast the movement lag follows a change (Hz). Lower = longer, smoother transitions (strafe left to right, start/stop).
+	#Range: 0.3 ~ 8.0
+	moveSpring = 1.5
+	#1.0.154: how fast the gun eases into / out of the sprint pose (Hz). Lower = longer.
+	#Range: 0.3 ~ 8.0
+	sprintSpring = 1.5
+	#1.0.154: seconds to raise / lower the weapon (first and third person; eases in and out). Was ~0.25 s.
+	#Range: 0.05 ~ 3.0
+	raiseLowerTime = 0.6
+	#Share of all of this kept while aiming down sights (1.0.155 default 0.6; 0.15 = the old near-steady aim).
+	#Range: 0.0 ~ 1.0
+	adsScale_v2 = 0.6
+	#1.0.155: while aiming, how far the swing point moves to your eye (1 = rear sight stays put, front sight drifts; 0 = the whole gun swings, both sights drift).
+	#Range: 0.0 ~ 1.0
+	adsEyePivot = 0.65
+	#1.0.155: also apply it to normal items and empty hands (lighter; vanilla already bobs them while walking).
+	items = true
+	#Weight factor for normal items / hands (1 = like a normal rifle; lower = snappier).
+	#Range: 0.5 ~ 2.2
+	itemWeight = 0.75
+	#Items that never get it (e.g. the PDA, so the map doesn't swim while you read it).
+	itemExclude = ["zone_pda:pda", "minecraft:filled_map"]
 

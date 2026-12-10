@@ -2,6 +2,9 @@
 inventoryButton = true
 #Hide the outline on the block you're aiming at (1.4.0). Still shown in creative and spectator.
 hideBlockOutline = true
+#1.12.0: the inventory key opens the Curios inventory instead of the vanilla one (creative keeps its own).
+#Curios' own button on that screen still switches to the vanilla inventory.
+curiosInventory = true
 
 #Worn sleeping bag / tent roll, same units (centre of the roll). y: - = higher, above the shoulders
 [wornBedroll]
