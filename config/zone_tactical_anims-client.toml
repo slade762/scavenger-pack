@@ -398,7 +398,7 @@
 	dynamicHeadlampLights = false
 
 [holster]
-	#Gun in hotbar slot 1 is slung on your back when not held. 1 draws it, 1 again (or H) slings it.
+	#Gun in hotbar slot 1 is slung on your back when not held. 1 draws it, 1 again slings it (also the Sling / draw weapon key, if bound).
 	enabled = true
 	#Back position, in blocks, relative to the torso (x = sideways, y = down, z = out from the back).
 	#Range: -1.0 ~ 1.0
@@ -1066,10 +1066,16 @@
 	lift = 1.6
 
 [lean]
-	#Degrees the first-person camera tilts at full lean (negative flips it). Your eye still moves sideways at 0.
-	#Range: -30.0 ~ 30.0
-	cameraRoll = 9.0
 	#Degrees the third-person upper body leans over at the hips (negative flips it).
 	#Range: -40.0 ~ 40.0
 	bodyRoll = 20.0
+	#Degrees the first-person camera tilts at full lean (negative flips it). 0 = level camera (1.0.149 default; the weapon cants instead). Your eye still moves sideways.
+	#Range: -30.0 ~ 30.0
+	cameraTilt = 0.0
+	#1.0.149: degrees the first-person weapon / hands cant toward the lean at full lean (negative flips it). Rolls around the line of sight, so a sight stays on the crosshair.
+	#Range: -45.0 ~ 45.0
+	weaponRoll = 25.0
+	#1.0.149: how far (view units) the first-person weapon slides toward the lean side at full lean. Hip fire only; 0 while aiming.
+	#Range: -0.3 ~ 0.3
+	weaponShift = 0.03
 
