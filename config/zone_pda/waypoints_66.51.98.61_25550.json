@@ -8,6 +8,14 @@
       "z": -336,
       "colour": -2056128,
       "world": true
+    },
+    {
+      "name": "Raven",
+      "x": -1468,
+      "y": 122,
+      "z": 351,
+      "colour": -2594198,
+      "world": true
     }
   ]
 }
