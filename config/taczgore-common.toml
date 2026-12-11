@@ -25,7 +25,7 @@
 		#Gib chunks tumble in the air and stop spinning once they land.
 		spin = true
 		#Play a wet squish when a gib chunk bounces off a surface.
-		bounceSounds = true
+		bounceSounds = false
 		#Gib chunks paint a blood smear down the wall and drip dust while sliding.
 		slideBloodTrails = true
 		#How fast gibs slide down walls (1.0 = free fall, 0.15 = snappy, 0.05 = very slow).
@@ -58,7 +58,7 @@
 		#Range: 4 ~ 32
 		globalPerTick = 12
 		#Bloody footprints when stepping on blood pools.
-		footprintsEnabled = true
+		footprintsEnabled = false
 
 	[gore.splats]
 		#Paint blood-splat decals where gib chunks collide (floors, walls, ceilings).

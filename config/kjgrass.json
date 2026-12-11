@@ -23,7 +23,7 @@
   "ambient": false,
   "trample": false,
   "recoverSeconds": 6.0,
-  "renderChunks": 16,
+  "renderChunks": 12,
   "renderDistance": 128,
   "nearDistance": 32,
   "shaderPackFallback": true

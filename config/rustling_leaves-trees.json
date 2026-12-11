@@ -1,0 +1,27 @@
+{
+  "_help": [
+    "Settings of single trees for Rustling Leaves. The easiest way to change them is the editor in game:",
+    "the mod's config button, or the command /rustlingleaves trees (looking at a tree opens that tree).",
+    "Keys: a leaves block id (minecraft:oak_leaves), every tree of a mod (biomesoplenty:*), a block tag",
+    "(#minecraft:leaves) or every tree (*); a block id beats a mod, a mod beats a tag, a tag beats *.",
+    "Every value is optional; what is missing follows the mod's options:",
+    "  enabled: false = this mod leaves the tree alone (no falling leaves, no carpet, no burst when broken)",
+    "  carpet: false = no natural leaf carpet under the tree (leaves still fall and stay where they land)",
+    "  texture: leaf, petal, needle, maple, oak, ginkgo, willow, old_leaf, old_round, old_needle, old_petal,",
+    "           or block texture ids of a resource pack, e.g. [\"mypack:block/leaf/a\", \"mypack:block/leaf/b\"]",
+    "           (greyscale sprites are tinted with the leaf colours, coloured ones keep their colours under white)",
+    "  colors: [\"#E8B64A\", \"#C8552E\"] = each leaf takes one of these instead of the tree colour",
+    "  autumn: share of leaves in autumn colours, 0 to 1 (dead needles for conifers)",
+    "  autumnColors: the colours those leaves turn to",
+    "  fallRate: how often the tree sheds (1 = like an oak, 1.5 birch, 0.15 spruce)",
+    "  weight: 0.2 to 5, heavier leaves fall faster and drift less",
+    "  glide: 0 to 4, how much leaves sway and glide (0 drops them straight)",
+    "  size: 0.2 to 4, leaf size",
+    "  lifetime: in-game days the fallen leaves lie before they rot (0 = until something moves them)"
+  ],
+  "trees": {
+    "*": {
+      "lifetime": 5.98
+    }
+  }
+}

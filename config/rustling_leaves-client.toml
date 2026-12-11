@@ -3,7 +3,7 @@
 	#Maximum number of moving leaves simulated at once (0 disables the mod). Leaves lying on the ground
 	#are not counted: they are stored as leaf litter and cost almost nothing.
 	#Range: 0 ~ 40000
-	maxLeaves = 8000
+	maxLeaves = 3000
 	#How often leaves fall from trees (multiplier, 0 disables falling leaves).
 	#Range: 0.0 ~ 10.0
 	fallRate = 1.0
@@ -37,14 +37,14 @@
 	#Pixel shadows: falling leaves cast a crisp shadow on the ground under them, leaves on piles cast
 	#one on the leaves below, and piles shade the ground around their foot. With a shader pack only the
 	#shadows inside piles are drawn: the pack casts its own.
-	shadows = true
+	shadows = false
 	#Share of leaves that fall in autumn colors (yellow, orange, red, brown) instead of the tree's color.
 	#Range: 0.0 ~ 1.0
 	autumnColors = 0.35
 	#How far away lying leaves are shown, in blocks (also limited by the render distance).
 	#Beyond about 70 blocks they are drawn as a cheap simplified layer.
 	#Range: 48 ~ 256
-	litterDistance = 128
+	litterDistance = 64
 	#With Immersive Weathering installed, its leaf piles are drawn as leaf litter of this mod: they look like
 	#its leaf piles and the leaves on top react to wind and footsteps (the pile itself stays as long as the block).
 	#Off: the piles keep their own look and falling leaves land on top of them.
