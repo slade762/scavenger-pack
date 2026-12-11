@@ -306,7 +306,7 @@
 	bulletSnap = true
 	#Loudness of the bullet snap.
 	#Range: 0.0 ~ 2.0
-	bulletSnapVolume = 1.0
+	bulletSnapVolume = 1.2
 	#1.0.162: far-off gunshots (not your own) fade from the gun's own sound into Ward's distant gunshot.
 	#Per gun type: add a sound event zone_tactical_anims:shot.distant.<type> (pistol, smg, rifle, sniper, shotgun, mg, rpg) and it is used for that type.
 	distantShots = true
@@ -854,7 +854,7 @@
 	#0.93.9: with NO shader pack on (plain Embeddium), draw the SCAVENGER colour grade (F7 presets) and the
 	#Zone FX (radiation grain, psi fringe, emission pulse, low health, lens rain, visor dirt, vignette) in one cheap
 	#full-screen pass. Does nothing while a shader pack is on.
-	enabled = true
+	enabled = false
 	#Sun shadows without a shader pack: terrain near you is drawn again from the sun into a small
 	#depth map, and blocks the sun can't see get darker. Terrain only for now (players and mobs don't cast or get them).
 	sunShadows = true
@@ -1028,7 +1028,7 @@
 	#1.0.100: performance mode for slower PCs. Keeps the headlamps (lit ground, walls, plants, players and mobs,
 	#the visible beam), darker nights, the colour grade and the Zone FX. Turns off the costly parts: sun shadows
 	#(and light rays, entity shadows), haze, ground mist, bloom, reflections, steadyDistance, anti-aliasing, fog blur.
-	performanceMode = false
+	performanceMode = true
 	#1.0.106: keep your hand and gun as the native look drew them, even when another mod (Let There Be Atmosphere's
 	#colour grade, bloom, outlines) paints over the finished frame afterwards. The world keeps those effects.
 	#1.0.109: the native look takes your hand/gun from the copy made right after the hand pass. On by default (Ward confirmed 12/06 15:46).
@@ -1182,12 +1182,15 @@
 	#1.0.156: multiplies every gun's weight feel (1.2 = 20% heavier than 1.0.155).
 	#Range: 0.5 ~ 2.0
 	weightScale = 1.2
+	#1.0.168: the gun pack's own (TaCZ) run animation while sprinting.
+	#off = none, only our sprint pose and motion (Ward 12/10); walk = the pack's calmer walk animation; tacz = the pack's run animation.
+	taczRunAnimation = "off"
 	#Swing in step with the stride while sprinting.
 	#Range: 0.0 ~ 3.0
-	sprintSwing_v2 = 0.5
+	sprintSwing_v4 = 1.0
 	#1.0.157: up/down bounce of the sprint swing (and the muzzle bob with it). 1 = the 1.0.156 amount.
 	#Range: 0.0 ~ 3.0
-	sprintBounce_v2 = 0.4
+	sprintBounce_v4 = 1.0
 
 [headBob]
 	#1.0.158: bouncy camera head bob in first person, in step with your feet (on top of vanilla view bobbing).
@@ -1211,4 +1214,19 @@
 [gunMod]
 	#1.0.161: the attachment key opens our Tarkov-style weapon modding screen. false = TaCZ's own refit screen.
 	enabled = true
+
+[charms]
+	#1.0.166: draw weapon charms hanging from guns (yours and other players').
+	enabled = true
+	#Charms swing with real physics (turning, strafing, recoil, landing). false = they hang still.
+	physics = true
+	#How strongly gravity pulls the charm (higher = faster, snappier swing).
+	#Range: 0.2 ~ 3.0
+	gravity = 1.0
+	#How quickly a swing dies down (per second).
+	#Range: 0.2 ~ 10.0
+	damping = 2.2
+	#Other players' charms are drawn up to this many blocks away.
+	#Range: 4.0 ~ 128.0
+	range = 32.0
 
