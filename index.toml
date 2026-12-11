@@ -162,7 +162,7 @@ hash = "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "9642868074b221f76d64ede696afddcc3913e58f313952ae6e1d155111fa3e60"
+hash = "5e052af426faba80a2ab384c0970cd9a92218edf74565624aa3e34836693e867"
 
 [[files]]
 file = "config/cinematic-client.toml"
@@ -374,7 +374,7 @@ hash = "13aee892d000bdd43d88178fbcaa96549f28ae4ae528e1f1eacaf791742f9ec6"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "452b943cb794767ed5658567f9e93873539bf90167cacf07da4ccc4fa242f469"
+hash = "083345144438f06c1c33445878d2d15cbd6667c5ddae9bccfa64070b3d4249bf"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -578,7 +578,7 @@ hash = "6a455b11a74f6dfe1a41e8aff866bde270aca2a34ba752f350c1ba9daf5adb89"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "991ec59d9f2d768d8dbbb5a416adeeff7f184a1e7ffc0021541334899d0a6611"
+hash = "657f04c00bea03d4a1f8cf1707adb7c2b3a79df4623c99cf67d68e3d4fc1b5f5"
 
 [[files]]
 file = "config/handson_delight-book.properties"
@@ -2298,11 +2298,11 @@ hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "0df01662e1bfb9d73772dc1a290e01d2f3ee4c772d4c91dcb120b12c48d73dbe"
+hash = "671014758f7e167902108e13117e37b0381911712c7530b05ddef78829c4233f"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "d71b464d3b046732da117ba1263c5c8aa8112f65d57be451660cc64f369b36d4"
+hash = "a983d61267e39df1e9f03d3214c8a86cedc6c7e4719271297a243df5316e8157"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -2346,7 +2346,7 @@ hash = "701a467ae08eb51a2430011322651d58c6537e8fd09f67cf96eae9105ed2836f"
 
 [[files]]
 file = "config/profet_settings/bug_report.json"
-hash = "abb61344bb7a7ee475a605dc00c3437151b36c433fd1fd8546a9dfb39a54276b"
+hash = "1cc61a6991278413f0421c545f83c3329e3d6d2a7e1539cbed9c1cb247329f73"
 
 [[files]]
 file = "config/puddleflood.json"
@@ -2971,6 +2971,10 @@ hash = "cd78989d2b2dc2603920ec05b18c166a0b3d83737107a4853b467f33faddbb31"
 [[files]]
 file = "config/vectorbots-exo.json"
 hash = "38f698168ac64b4f4da3712714e2dc9e09b7b8d8643de98b4574a286ce8da2c1"
+
+[[files]]
+file = "config/viewmodel.json"
+hash = "91b1b846a846c07f2c5e8b472c61025465a0469c74fe6c79fbef76271c8fa055"
 
 [[files]]
 file = "config/visualoverhaul.json"
@@ -7880,6 +7884,10 @@ file = "mods/vector-bots-0.8.5-forge-1.20.1.jar"
 hash = "1c607fb52b91b2fbd4642ea13230d1d1aa49cf4026c3b7ee6980bce7d7fb4738"
 
 [[files]]
+file = "mods/viewmodel_tuner-forge-1.20.1-1.1.1.jar"
+hash = "5207734162fb37a68f4db913c0abd3483b9892f610ff1155f01a5abcf2f9c301"
+
+[[files]]
 file = "mods/voicechat-forge-1-20-1-2-6-22.pw.toml"
 hash = "1f3466d3327330f5c78c5fb648c4f4803a01302cd3cf87c2d807f9753d70d771"
 metafile = true
@@ -7926,12 +7934,40 @@ hash = "1f55b48cf047790b7313a87347fa8dd695a61f8ec348b65f46a0e7015331515e"
 
 [[files]]
 file = "mods/zone_tactical_anims-0.1.0.jar"
-hash = "9f44b6e908541c670cb9af1d016c9bfeb6ad2a5cd675988105bb938f4070e644"
+hash = "ca7dbb6513b0fe0c39b550b8ff03cbca3b5e62a3271793e35beba3eeb2d66f71"
 
 [[files]]
 file = "options.txt"
-hash = "fc7f72f3b21d73ddbed04a88c794d99acdc03c920137edcacc34df788efc488e"
+hash = "0a8956ceb214cd053dfc35ca00f2dc1f70def5fd71b0ad2a808f65b40c93ff1b"
 preserve = true
+
+[[files]]
+file = "resourcepacks/§e§lAllure 3D Plants§r§0.zip"
+hash = "b2a0d752bb6af5cb24e163b3805b65fc8518d5abe0fd8d3467bf824e847c0856"
+
+[[files]]
+file = "resourcepacks/Alternative Rain Sounds 26.1-26.2.zip"
+hash = "f6b2ed234820fbbceab9e25ac79210369ba2a8e17e8fe749d7422fa26144ae06"
+
+[[files]]
+file = "resourcepacks/Ashen_16x.zip"
+hash = "6f01c16cf8d24b894850d4e3151f3f2d0823d9c42cdeafcf742bae49b0afd5c0"
+
+[[files]]
+file = "resourcepacks/Ashen_Appleskin_Support_1.1.zip"
+hash = "1d9a88a4cc489251f78d38caccdcb517377bc24eaa69d13268ce5eafc90a6b16"
+
+[[files]]
+file = "resourcepacks/Ashen_Emissive_Ores.zip"
+hash = "d342710747a0da6285680734c4e65a535e3dea3684d50267ad4cb56e07ba14ff"
+
+[[files]]
+file = "resourcepacks/Ashen_Falling_Leaves_Support_1.1.zip"
+hash = "b8122f3b571d85d6418370e1eb1c2dcf08db8c36f8631bfa878e0629c649e56d"
+
+[[files]]
+file = "resourcepacks/Ashen_Simple_Glass.zip"
+hash = "5d625360ac5afdc04d7bdee01fb572c7e1551435b8bdf4d09f9039e09f7421cf"
 
 [[files]]
 file = "resourcepacks/AshenApple.zip"
