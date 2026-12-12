@@ -285,4 +285,6 @@
 	coverSearchesPerTick = 2
 	#NPCs with any of these tags keep their scripted / stock behaviour (snipers on perches, posted guards, escorts).
 	excludeTags = ["zqb", "zone_knight", "zone_no_tactics", "zone_escort", "zone_keeper_captain"]
+	#1.0.202: gun NPCs face their target while moving (strafe / backpedal) and fake players face where they look, instead of always turning toward where they walk.
+	strafe = true
 

@@ -1,4 +1,8 @@
 [
   "ra1k:drum_mag",
-  "ra1k:xmag"
+  "ra1k:xmag",
+  "#ra1k:handguard_green",
+  "#ra1k:handguard_grey",
+  "#ra1k:handguard_red",
+  "#tacz:grip"
 ]

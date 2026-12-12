@@ -9,7 +9,10 @@
     "create:hose_pulley",
     "betterend:eternal_pedestal",
     "botania:magic_missile",
-    "botania:falling_star"
+    "botania:falling_star",
+    "extinction:military_humvee",
+    "extinction:pickup_truck",
+    "extinction:police_car"
   ],
   "entityWhitelist": [
     "botania:mana_burst",

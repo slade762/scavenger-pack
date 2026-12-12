@@ -1,4 +1,13 @@
 {
   "xaeroImported": true,
-  "points": []
+  "points": [
+    {
+      "name": "The Old Mine",
+      "x": -1518,
+      "y": 82,
+      "z": 413,
+      "colour": -2056128,
+      "world": false
+    }
+  ]
 }
