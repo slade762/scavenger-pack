@@ -318,7 +318,7 @@
 	distantFull = 130.0
 	#Loudness of the distant gunshot.
 	#Range: 0.0 ~ 1.0
-	distantVolume = 0.9
+	distantVolume = 1.0
 	#How much of the outdoor echo tail is added to the distant gunshot (your files already have their own tail). 0 = none.
 	#Range: 0.0 ~ 1.0
 	distantEcho = 0.35
