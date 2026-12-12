@@ -1,0 +1,127 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "builtin/entity",
+    "textures": {
+      "particle": "anomalyzone:item/mariyas_heart"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          1,
+          1
+        ],
+        "scale": [
+          0.3722,
+          0.3722,
+          0.3722
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          1,
+          1
+        ],
+        "scale": [
+          0.3722,
+          0.3722,
+          0.3722
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          -10,
+          -20,
+          0
+        ],
+        "translation": [
+          1.5,
+          1.5,
+          0
+        ],
+        "scale": [
+          0.5751,
+          0.5751,
+          0.5751
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          -10,
+          20,
+          0
+        ],
+        "translation": [
+          -1.5,
+          1.5,
+          0
+        ],
+        "scale": [
+          0.5751,
+          0.5751,
+          0.5751
+        ]
+      },
+      "ground": {
+        "translation": [
+          0,
+          3,
+          0
+        ],
+        "scale": [
+          0.5751,
+          0.5751,
+          0.5751
+        ]
+      },
+      "gui": {
+        "rotation": [
+          8,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.8123,
+          0.8123,
+          0.8123
+        ]
+      },
+      "fixed": {
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.6429,
+          0.6429,
+          0.6429
+        ]
+      }
+    },
+    "gui_light": "front"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "anomalyzone:item/mariyas_heart_gui"
+    }
+  }
+}

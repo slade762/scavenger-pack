@@ -1,0 +1,41 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "icon": "anomalyzone:item/mariyas_heart_icon",
+    "particle": "anomalyzone:item/mariyas_heart_icon"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        8
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#icon"
+        },
+        "north": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#icon"
+        }
+      }
+    }
+  ]
+}

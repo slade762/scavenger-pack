@@ -857,7 +857,7 @@
 	#0.93.9: with NO shader pack on (plain Embeddium), draw the SCAVENGER colour grade (F7 presets) and the
 	#Zone FX (radiation grain, psi fringe, emission pulse, low health, lens rain, visor dirt, vignette) in one cheap
 	#full-screen pass. Does nothing while a shader pack is on.
-	enabled = false
+	enabled = true
 	#Sun shadows without a shader pack: terrain near you is drawn again from the sun into a small
 	#depth map, and blocks the sun can't see get darker. Terrain only for now (players and mobs don't cast or get them).
 	sunShadows = true
@@ -1031,7 +1031,7 @@
 	#1.0.100: performance mode for slower PCs. Keeps the headlamps (lit ground, walls, plants, players and mobs,
 	#the visible beam), darker nights, the colour grade and the Zone FX. Turns off the costly parts: sun shadows
 	#(and light rays, entity shadows), haze, ground mist, bloom, reflections, steadyDistance, anti-aliasing, fog blur.
-	performanceMode = true
+	performanceMode = false
 	#1.0.106: keep your hand and gun as the native look drew them, even when another mod (Let There Be Atmosphere's
 	#colour grade, bloom, outlines) paints over the finished frame afterwards. The world keeps those effects.
 	#1.0.109: the native look takes your hand/gun from the copy made right after the hand pass. On by default (Ward confirmed 12/06 15:46).

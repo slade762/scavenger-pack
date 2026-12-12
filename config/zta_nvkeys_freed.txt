@@ -1,0 +1,1 @@
+zone_tactical_anims: freed 0 key(s) from the night vision goggles key
