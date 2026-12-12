@@ -2,5 +2,10 @@
   "pack.zone.scavenger_guns.name": "SCAVENGER Guns",
   "pack.zone.scavenger_guns.desc": "SCAVENGER's own gun variants.",
   "zone.gun.m107_raven.name": "Raven Black",
-  "zone.gun.m107_raven.desc": "Voron's fifty. Black as his mask."
+  "zone.gun.m107_raven.desc": "Voron's fifty. Black as his mask.",
+  "zone.attachment.armoury_light": "Armoury AL-1 Weapon Light",
+  "zone.attachment.armoury_light.desc": "Armoury-issue light. Shines where the gun points.",
+  "zone.attachment.handguard_green_light": "§aCustom green handguard with AL-1 light",
+  "zone.attachment.handguard_grey_light": "§7Custom tactical handguard with AL-1 light",
+  "zone.attachment.handguard_red_light": "§cCustom red handguard with AL-1 light"
 }

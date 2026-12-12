@@ -1,0 +1,7 @@
+{
+  "name": "zone.attachment.armoury_light",
+  "display": "zone:armoury_light_display",
+  "data": "zone:armoury_light_data",
+  "type": "laser",
+  "sort": 11
+}

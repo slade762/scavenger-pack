@@ -18,6 +18,9 @@ local VALID_HANDGUARDS = {
 	["ra1k:handguard_sand_laser"]  = true,
 	["ra1k:handguard_grey"]  = true,
 	["ra1k:handguard_grey_laser"]  = true,
+    ["zone:handguard_green_light"] = true,   -- SCAVENGER: AL-1 light handguards
+    ["zone:handguard_grey_light"] = true,   -- SCAVENGER: AL-1 light handguards
+    ["zone:handguard_red_light"] = true,   -- SCAVENGER: AL-1 light handguards
     -- ["ra1k:handguard_black"] = true, -- пример для будущего
 }
 
