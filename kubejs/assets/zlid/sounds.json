@@ -1,0 +1,5 @@
+{
+  "theme": { "sounds": [ { "name": "zlid:light_in_the_dark", "stream": true } ] },
+  "theme_play": { "sounds": [ { "name": "zlid:light_in_the_dark", "stream": true } ] },
+  "theme_fade": { "sounds": [ { "name": "zlid:silence" } ] }
+}
