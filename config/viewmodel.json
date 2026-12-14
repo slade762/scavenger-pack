@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "affectVanillaItems": true,
-  "positionMainX": -0.135,
+  "positionMainX": -0.104,
   "positionMainY": -0.118,
   "positionMainZ": -0.146,
   "rotationMainX": 0.0,
@@ -13,7 +13,7 @@
   "adsTransitionSpeed": 2.5,
   "nohands": false,
   "hand1f": true,
-  "nearPlane": 0.008,
+  "nearPlane": 0.05,
   "hideSkinHatInTab": false,
   "hideTaczHeadHitbox": false
 }
