@@ -107,3 +107,29 @@ curiosInventory = true
 	#Range: 0.1 ~ 2.0
 	scale = 0.55
 
+#1.14.0 courier frame (Backpack Accessory slot) and the Carry On load strapped to it. Blocks from the top of the body:
+#x: + = to the player's left, y: + = down (where the frame's bottom shelf sits), z: + = further behind the back
+[cargoFrame]
+	#Range: -1.0 ~ 1.0
+	x = 0.0
+	#Height of the frame's bottom (0.75 = waist)
+	#Range: -1.0 ~ 2.0
+	y = 0.8
+	#Distance of the frame's back from the body with no backpack on
+	#Range: -1.0 ~ 2.0
+	z = 0.13
+	#...and while a backpack is worn (the frame goes over the pack)
+	#Range: -1.0 ~ 2.0
+	zWithBackpack = 0.45
+	#Range: 0.1 ~ 2.0
+	scale = 1.0
+	#Size of a carried block on the frame (1.0 = a full block; 0.625 = 10 px, fits the shelf)
+	#Range: 0.1 ~ 2.0
+	blockScale = 0.625
+	#Carried block / entity raised above the shelf, pixels
+	#Range: -16.0 ~ 16.0
+	lift = 0.0
+	#Size of a carried creature / person on the frame
+	#Range: 0.1 ~ 2.0
+	entityScale = 0.55
+
