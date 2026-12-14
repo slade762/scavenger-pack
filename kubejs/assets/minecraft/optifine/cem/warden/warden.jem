@@ -1,0 +1,619 @@
+{
+ "credit": "SCAVENGER Darklurker (hollow mother) by Slade + Claude; OptiFine warden names (torso = vanilla body)",
+ "textureSize": [
+  128,
+  128
+ ],
+ "models": [
+  {
+   "part": "torso",
+   "id": "torso",
+   "invertAxis": "xy",
+   "translate": [
+    0,
+    -21,
+    0
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      -6,
+      7,
+      -3.5,
+      12,
+      14,
+      8
+     ],
+     "textureOffset": [
+      0,
+      0
+     ]
+    },
+    {
+     "coordinates": [
+      -6,
+      3,
+      -3.5,
+      4,
+      4,
+      8
+     ],
+     "textureOffset": [
+      0,
+      37
+     ]
+    },
+    {
+     "coordinates": [
+      1,
+      4,
+      -3.5,
+      5,
+      3,
+      8
+     ],
+     "textureOffset": [
+      54,
+      37
+     ]
+    },
+    {
+     "coordinates": [
+      -2,
+      5,
+      2.5,
+      4,
+      2,
+      2
+     ],
+     "textureOffset": [
+      22,
+      58
+     ]
+    },
+    {
+     "coordinates": [
+      -4.5,
+      21,
+      -2.5,
+      9,
+      7,
+      5
+     ],
+     "textureOffset": [
+      78,
+      22
+     ]
+    },
+    {
+     "coordinates": [
+      -5,
+      28,
+      -4,
+      10,
+      6,
+      5
+     ],
+     "textureOffset": [
+      24,
+      37
+     ]
+    },
+    {
+     "coordinates": [
+      -6.5,
+      34,
+      -5.5,
+      13,
+      4,
+      5
+     ],
+     "textureOffset": [
+      0,
+      49
+     ]
+    },
+    {
+     "coordinates": [
+      -2.5,
+      26,
+      -4.6,
+      5,
+      7,
+      1
+     ],
+     "textureOffset": [
+      78,
+      49
+     ]
+    },
+    {
+     "coordinates": [
+      -1.5,
+      37,
+      -6.5,
+      3,
+      3,
+      3
+     ],
+     "textureOffset": [
+      6,
+      58
+     ]
+    },
+    {
+     "coordinates": [
+      -4,
+      24,
+      2.5,
+      7,
+      12,
+      2
+     ],
+     "textureOffset": [
+      28,
+      22
+     ]
+    },
+    {
+     "coordinates": [
+      2.5,
+      33,
+      -1,
+      5,
+      6,
+      4
+     ],
+     "textureOffset": [
+      94,
+      37
+     ]
+    },
+    {
+     "coordinates": [
+      -6.5,
+      15,
+      0,
+      3,
+      7,
+      4
+     ],
+     "textureOffset": [
+      80,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "part": "head",
+   "id": "head",
+   "invertAxis": "xy",
+   "translate": [
+    0,
+    -34,
+    0
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      -3.5,
+      38,
+      -11,
+      7,
+      8,
+      7
+     ],
+     "textureOffset": [
+      0,
+      22
+     ]
+    },
+    {
+     "coordinates": [
+      -4.5,
+      42,
+      -10.5,
+      9,
+      6,
+      7
+     ],
+     "textureOffset": [
+      46,
+      22
+     ]
+    },
+    {
+     "coordinates": [
+      -4,
+      36,
+      -5,
+      8,
+      7,
+      2
+     ],
+     "textureOffset": [
+      36,
+      49
+     ]
+    },
+    {
+     "coordinates": [
+      -4.5,
+      38,
+      -10,
+      2,
+      4,
+      4
+     ],
+     "textureOffset": [
+      90,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "part": "right_tendril",
+   "id": "right_tendril",
+   "invertAxis": "xy",
+   "translate": [
+    -8,
+    -46,
+    0
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      2,
+      38,
+      -4,
+      2,
+      8,
+      1
+     ],
+     "textureOffset": [
+      56,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "part": "left_tendril",
+   "id": "left_tendril",
+   "invertAxis": "xy",
+   "translate": [
+    8,
+    -46,
+    0
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      -4,
+      40,
+      -4,
+      2,
+      6,
+      1
+     ],
+     "textureOffset": [
+      0,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "part": "right_arm",
+   "id": "right_arm",
+   "invertAxis": "xy",
+   "translate": [
+    -13,
+    -34,
+    -1
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      6.5,
+      23,
+      -4,
+      3,
+      14,
+      3
+     ],
+     "textureOffset": [
+      40,
+      0
+     ]
+    },
+    {
+     "coordinates": [
+      6.5,
+      10,
+      -4.5,
+      3,
+      13,
+      3
+     ],
+     "textureOffset": [
+      88,
+      0
+     ]
+    },
+    {
+     "coordinates": [
+      6.5,
+      5,
+      -5,
+      3,
+      5,
+      2
+     ],
+     "textureOffset": [
+      114,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "part": "left_arm",
+   "id": "left_arm",
+   "invertAxis": "xy",
+   "translate": [
+    13,
+    -34,
+    -1
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      -9.5,
+      23,
+      -4,
+      3,
+      14,
+      3
+     ],
+     "textureOffset": [
+      52,
+      0
+     ]
+    },
+    {
+     "coordinates": [
+      -9.5,
+      10,
+      -4.5,
+      3,
+      13,
+      3
+     ],
+     "textureOffset": [
+      100,
+      0
+     ]
+    },
+    {
+     "coordinates": [
+      -10,
+      7,
+      -5.5,
+      4,
+      4,
+      4
+     ],
+     "textureOffset": [
+      62,
+      49
+     ]
+    },
+    {
+     "coordinates": [
+      -9,
+      6,
+      -7,
+      2,
+      2,
+      1
+     ],
+     "textureOffset": [
+      66,
+      58
+     ]
+    },
+    {
+     "coordinates": [
+      -11.5,
+      6,
+      -7,
+      2,
+      3,
+      1
+     ],
+     "textureOffset": [
+      34,
+      58
+     ]
+    },
+    {
+     "coordinates": [
+      -7,
+      6,
+      -7,
+      2,
+      3,
+      1
+     ],
+     "textureOffset": [
+      40,
+      58
+     ]
+    },
+    {
+     "coordinates": [
+      -8.5,
+      2,
+      -6.5,
+      1,
+      4,
+      1
+     ],
+     "textureOffset": [
+      18,
+      58
+     ]
+    },
+    {
+     "coordinates": [
+      -10,
+      26,
+      -1.5,
+      4,
+      6,
+      2
+     ],
+     "textureOffset": [
+      102,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "part": "right_ribcage",
+   "id": "right_ribcage",
+   "invertAxis": "xy",
+   "translate": [
+    -7,
+    -23,
+    4
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      2.5,
+      25,
+      -6,
+      3,
+      9,
+      1
+     ],
+     "textureOffset": [
+      112,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "part": "left_ribcage",
+   "id": "left_ribcage",
+   "invertAxis": "xy",
+   "translate": [
+    7,
+    -23,
+    4
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      -5.5,
+      25,
+      -6,
+      3,
+      9,
+      1
+     ],
+     "textureOffset": [
+      120,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "part": "right_leg",
+   "id": "right_leg",
+   "invertAxis": "xy",
+   "translate": [
+    -5.9,
+    -13,
+    0
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      2.5,
+      0,
+      -1.5,
+      3,
+      13,
+      3
+     ],
+     "textureOffset": [
+      64,
+      0
+     ]
+    },
+    {
+     "coordinates": [
+      2.5,
+      0,
+      -3,
+      3,
+      1,
+      2
+     ],
+     "textureOffset": [
+      46,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "part": "left_leg",
+   "id": "left_leg",
+   "invertAxis": "xy",
+   "translate": [
+    5.9,
+    -13,
+    0
+   ],
+   "boxes": [
+    {
+     "coordinates": [
+      -5.5,
+      0,
+      -1.5,
+      3,
+      13,
+      3
+     ],
+     "textureOffset": [
+      76,
+      0
+     ]
+    },
+    {
+     "coordinates": [
+      -5.5,
+      0,
+      -3,
+      3,
+      1,
+      2
+     ],
+     "textureOffset": [
+      56,
+      58
+     ]
+    }
+   ]
+  }
+ ]
+}

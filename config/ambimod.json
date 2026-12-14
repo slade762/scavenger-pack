@@ -27,7 +27,7 @@
   "oceanEnabled": true,
   "oceanVolume": 0.65,
   "caveEnabled": true,
-  "caveVolume": 0.55,
+  "caveVolume": 0.35,
   "villageEnabled": true,
   "villageVolume": 0.72
 }

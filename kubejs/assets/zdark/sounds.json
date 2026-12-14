@@ -1,0 +1,59 @@
+{
+ "darklurker.vox": {
+  "subtitle": "subtitles.zdark.darklurker.vox",
+  "sounds": [
+   {
+    "name": "zdark:darklurker/vox/katya",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "zdark:darklurker/vox/vera",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "zdark:darklurker/vox/yuri",
+    "attenuation_distance": 32
+   },
+   {
+    "name": "zdark:darklurker/vox/wherearethey",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "darklurker.vox.katya": {
+  "subtitle": "subtitles.zdark.darklurker.vox.katya",
+  "sounds": [
+   {
+    "name": "zdark:darklurker/vox/katya",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "darklurker.vox.vera": {
+  "subtitle": "subtitles.zdark.darklurker.vox.vera",
+  "sounds": [
+   {
+    "name": "zdark:darklurker/vox/vera",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "darklurker.vox.yuri": {
+  "subtitle": "subtitles.zdark.darklurker.vox.yuri",
+  "sounds": [
+   {
+    "name": "zdark:darklurker/vox/yuri",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "darklurker.vox.wherearethey": {
+  "subtitle": "subtitles.zdark.darklurker.vox.wherearethey",
+  "sounds": [
+   {
+    "name": "zdark:darklurker/vox/wherearethey",
+    "attenuation_distance": 32
+   }
+  ]
+ }
+}
