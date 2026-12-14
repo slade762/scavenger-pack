@@ -21,6 +21,7 @@
   ],
   "trees": {
     "*": {
+      "enabled": false,
       "lifetime": 5.98
     }
   }
