@@ -1,9 +1,9 @@
 {
   "enabled": true,
   "affectVanillaItems": true,
-  "positionMainX": -0.042,
-  "positionMainY": -0.033,
-  "positionMainZ": -0.239,
+  "positionMainX": -0.135,
+  "positionMainY": -0.118,
+  "positionMainZ": -0.146,
   "rotationMainX": 0.0,
   "rotationMainY": 0.0,
   "rotationMainZ": 5.862403,
