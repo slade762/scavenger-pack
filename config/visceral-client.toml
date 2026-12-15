@@ -43,7 +43,7 @@
 	#Range: 0.0 ~ 1.5
 	hitReactionStrength = 0.6
 	#Living mobs carry weight: the head trails on turns, arms swing with speed changes, landings jolt.
-	livingMotion = true
+	livingMotion = false
 	#Very heavy bodies (a horse, an iron golem, a ravager, a big modded beast) lying or knocked down puff up the
 	#ground's own dust where a part of them lands hard, more the faster and heavier.
 	heavyDust = true
@@ -208,7 +208,7 @@
 	#The death camera circles your body slowly (it always eases out from your eyes). Never with Reduced motion.
 	deathCameraOrbit = true
 	#Holding a body, both arms reach for the grip (first and third person), sway with its pull and tremble with a heavy one.
-	grabArmPose = true
+	grabArmPose = false
 	#With Punchy: while Visceral's own first-person arms show (holding a body with both hands, crawling) and
 	#while you lie knocked down or dying, Punchy stands down; its punches and arms come back when they end.
 	#Off: Punchy keeps the first-person arms all the time, and Visceral draws none of its own.

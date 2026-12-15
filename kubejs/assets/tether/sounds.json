@@ -1,0 +1,112 @@
+{
+ "ui.open": {
+  "sounds": [
+   {
+    "name": "tether:ui_open"
+   }
+  ]
+ },
+ "ui.nav": {
+  "sounds": [
+   {
+    "name": "tether:ui_nav"
+   }
+  ]
+ },
+ "ui.confirm": {
+  "sounds": [
+   {
+    "name": "tether:ui_confirm"
+   }
+  ]
+ },
+ "ui.lost": {
+  "sounds": [
+   {
+    "name": "tether:ui_lost"
+   }
+  ]
+ },
+ "ui.delivered": {
+  "sounds": [
+   {
+    "name": "tether:ui_delivered"
+   }
+  ]
+ },
+ "voice.thankyou": {
+  "sounds": [
+   {
+    "name": "tether:v_thankyou"
+   }
+  ]
+ },
+ "voice.waiting": {
+  "sounds": [
+   {
+    "name": "tether:v_waiting"
+   }
+  ]
+ },
+ "voice.collected": {
+  "sounds": [
+   {
+    "name": "tether:v_collected"
+   }
+  ]
+ },
+ "voice.lost": {
+  "sounds": [
+   {
+    "name": "tether:v_lost"
+   }
+  ]
+ },
+ "voice.delivered": {
+  "sounds": [
+   {
+    "name": "tether:v_delivered1"
+   },
+   {
+    "name": "tether:v_delivered2"
+   }
+  ]
+ },
+ "voice.zonetakes": {
+  "sounds": [
+   {
+    "name": "tether:v_zonetakes"
+   }
+  ]
+ },
+ "voice.comeshome": {
+  "sounds": [
+   {
+    "name": "tether:v_comeshome"
+   }
+  ]
+ },
+ "voice.sacred": {
+  "sounds": [
+   {
+    "name": "tether:v_sacred"
+   }
+  ]
+ },
+ "voice.flavor": {
+  "sounds": [
+   {
+    "name": "tether:v_couriers1"
+   },
+   {
+    "name": "tether:v_couriers2"
+   },
+   {
+    "name": "tether:v_comeshome"
+   },
+   {
+    "name": "tether:v_zonetakes"
+   }
+  ]
+ }
+}
