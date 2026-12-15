@@ -136,7 +136,7 @@
 	zombieToughness = 1.25
 	#Worn armour turns bullets and blows it is strong enough for (sparks, a bruise), and breaks under blows
 	#far beyond its strength. Netherite never wears out or breaks.
-	armourDeflects = true
+	armourDeflects = false
 	#A shield in hand (the game's or any mod's) stops an arrow, a blade or a blow that strikes it where it is
 	#drawn, raised or not: it wears as blocking wears it and shows dents and holes. A hard round can go through a
 	#wooden one. Off: only a raised shield blocks, as in the game.

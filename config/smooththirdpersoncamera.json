@@ -1,6 +1,6 @@
 {
-  "enabled": true,
+  "enabled": false,
   "limitBreakMode": false,
-  "smoothness": 0.3,
-  "maxDistance": 20.0
+  "smoothness": 0.1,
+  "maxDistance": 6.0
 }
