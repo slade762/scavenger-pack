@@ -83,7 +83,7 @@
 [cargoFrame]
 	#1.14.1: only carried blocks whose data contains one of these (comma separated) go onto a courier frame;
 	#everything else stays in your hands. Empty = any carried block. Default = SCAVENGER courier cargo only.
-	frameOnly = "zcourJob,zcour_job_"
+	frameOnly = "zcourJob,zcour_job_,zironCrate"
 	#Loads on the frame slow you down: Slowness level = loads - this + 1 (2 = first load free, second = Slowness I). 0 = never
 	#Range: 0 ~ 8
 	slownessFromLoad = 2
