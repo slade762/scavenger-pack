@@ -8062,10 +8062,6 @@ file = "mods/roadweaver-forge-2.1.1-1.20.1.jar"
 hash = "8c28831d0a18f7c7366737fb14cd987af7e34b660ad3a175550775f060fe2eb2"
 
 [[files]]
-file = "mods/rustling_leaves-forge-1.20.1-2.9.0.jar"
-hash = "dd34786e84674e1169e3021080e89ef8e4ac55501300ea09b432554aaf12ccc9"
-
-[[files]]
 file = "mods/scav_flcache-2.0.1.jar"
 hash = "3d36007d7cfa01fec1af1b4048bd41ecd110e3011883b7a173bd39707a80b0a7"
 
@@ -8130,10 +8126,6 @@ hash = "8c3d56636c45aa46bfcc317338bcf374ea1079dc81e93f7b0f8053c51ca31bf6"
 file = "mods/smartbrainlib.pw.toml"
 hash = "3445c76534774af74ef1fceafa8570ced43d83c903aa4c3c8c716ab2439e8a34"
 metafile = true
-
-[[files]]
-file = "mods/smooth_steps-forge-1.1.0.jar"
-hash = "8ccbe19802d599a616635bd7ebdccef20b0f9b9b772533579cd0ff99a58316fc"
 
 [[files]]
 file = "mods/smoothgui-forge-2.1.0+mc1.20.1.jar"
