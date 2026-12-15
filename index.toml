@@ -8141,6 +8141,11 @@ hash = "09407f05c9c7875fa1a41f4b9371e40d874c7f0b7bdfb5d77016f9dad88397da"
 metafile = true
 
 [[files]]
+file = "mods/smooth-third-person-camera.pw.toml"
+hash = "daa133a6d6d5c9712ee9bd6642ba351d76e91a09e2ab9e65dd862378ef5d18d5"
+metafile = true
+
+[[files]]
 file = "mods/sodiumdynamiclights-forge-1-0-10-1-20-1.pw.toml"
 hash = "4c1699a58833ce17e109bf1f20ffd9157f228a597124b18a4c32f944c80f516f"
 metafile = true
