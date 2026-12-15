@@ -1,0 +1,276 @@
+
+[ragdoll]
+	#Replace vanilla deaths with physics ragdolls.
+	enabled = true
+	#Ragdoll players too (off at first where a grave or corpse mod is installed: it makes a body of its own).
+	playerRagdolls = false
+	#Ragdolls simulated at once; extra ones are frozen in place.
+	#Range: 1 ~ 1024
+	maxActiveRagdolls = 32
+	#Corpses kept in the world; the oldest despawn first. Up to a few thousand for big battles: bodies at rest
+	#and far away cost next to nothing (online, raise the server's maxBodies too).
+	#Range: 1 ~ 5000
+	maxCorpses = 64
+	#Corpses drawn at most each frame, the nearest first (bodies lying alive are always drawn). Drawing is
+	#what a big battle's bodies cost most: lower it if the frame rate drops with thousands of them about.
+	#Range: 16 ~ 5000
+	maxDrawnCorpses = 512
+	#Corpses farther than this (blocks) are frozen; half this distance runs at half rate.
+	#Range: 8 ~ 512
+	simulationDistance = 96
+	#Physics time budget per frame. Over budget, the farthest ragdolls wait.
+	#Range: 0.5 ~ 50.0
+	frameBudgetMs = 4.0
+	#New bodies (a death, a mob knocked down) made at most each game tick. Making one reads the mob's pose from
+	#its renderer and builds its skeleton: a blast that kills a crowd made them all in one frame (a freeze). The rest
+	#are made in the next ticks, a few each.
+	#Range: 1 ~ 64
+	maxNewBodiesPerTick = 4
+	#Detail distance (blocks). Bodies farther than this are drawn without voxel wounds, decals and
+	#stuck arrows, and their physics steps every second frame; past twice this they also drop held items and gibs.
+	#Range: 8 ~ 256
+	lodDistance = 24
+	#Sand Serum: round 38: no longer used (eaten sand is real grains of his, pulled by his power); kept so
+	#older config files load.
+	#Range: 1.0 ~ 60.0
+	sandGrainFlowSpeed = 10.0
+
+[reactions]
+	#A living mob shows a blow: the part hit is knocked and recovers while the mob keeps walking (visual only).
+	hitReactions = true
+	#How strongly a living mob reacts to a hit (its torso and head rock back, the part hit swings a
+	#little, then it recovers). 1 = 100%; the default is subtle. Scaled by the damage and the mob's size too.
+	#Range: 0.0 ~ 1.5
+	hitReactionStrength = 0.6
+	#Living mobs carry weight: the head trails on turns, arms swing with speed changes, landings jolt.
+	livingMotion = true
+	#Very heavy bodies (a horse, an iron golem, a ravager, a big modded beast) lying or knocked down puff up the
+	#ground's own dust where a part of them lands hard, more the faster and heavier.
+	heavyDust = true
+	#From how heavy a body leaves dust as it lands, in zombies (a horse is about 4, an iron golem 7, a ravager 12).
+	#Range: 0.5 ~ 100.0
+	heavyDustWeight = 3.0
+	#Burning mobs char, and the scorch smoulders and fades slowly (faster while healing).
+	burnMarks = true
+	#Corpses turn grey-green and draw flies as they near the end of their lifetime.
+	corpseRot = true
+	#A corpse that keeps burning loses its flesh down to the skeleton: skull, spine, ribs and bones.
+	burnToBone = true
+	#Walking through blood leaves bloody footprints; crawling mobs leave a smear.
+	footprints = true
+	#Hold use with an empty hand on a corpse to drag it; let go to drop or throw it.
+	corpseDragging = true
+	#Thuds, bone cracks and wet cuts for hits, falling bodies and breaking parts.
+	impactSounds = true
+	#Volume of Visceral's own sounds (wounds, bones, bodies landing, armour, grabs, syringes), on top of
+	#the game's sliders. 1 = full, 0 = silent.
+	#Range: 0.0 ~ 1.0
+	goreSoundVolume = 1.0
+	#The kill moment and a hard knock on the head briefly muffle the game's sound.
+	soundDips = true
+	#Bodies get up in different ways by how they lie (rolling onto the knees, pushing up, sitting up),
+	#with the leading leg and the timing varied. Off: every body gets up the same way.
+	getUpStyles = true
+	#Throwing a held body: hold attack to wind up (40% to 100% over 0.6 s), let go to throw.
+	#Off: a click throws at full strength at once.
+	throwCharging = true
+	#Your headshot kills, and kills that cut a body in half or take a limb off, slow the ragdolls for a
+	#second, letterbox the screen and dip the sound.
+	killMoment = false
+	#Hit feel: heavy hits you land or take freeze the bodies for a couple of
+	#frames and kick the camera toward the blow. 0 turns it off, 2 is twice as strong.
+	#Range: 0.0 ~ 2.0
+	hitFeelStrength = 1.0
+	#Cut flinch, with Half ragdoll on hits on: a strong cut throws the upper body limp for a moment (0.35-0.6 s) and
+	#it catches itself on its feet. How long, as a share: 1 = as tuned, 2 = twice as long, 0 = off.
+	#Range: 0.0 ~ 3.0
+	partialRagdollFlinch = 1.0
+
+[gore]
+	#OFF: no blood. LOW: particles only. FULL: decals, wounds and dismemberment.
+	#Allowed Values: OFF, LOW, FULL
+	level = "FULL"
+	#Living mobs keep visible wounds where they were hit and drip a blood trail when badly hurt.
+	lastingWounds = true
+	#Very big bodies (a giant, a dragon, a mob grown by a syringe) have voxels as big as their texture's pixels
+	#drawn that big. With this on, their voxels split finer where they are hit, so cuts, holes and blood edges
+	#stay as sharp as on a normal mob. Only near the wound, and only on this screen: what the server keeps is the same.
+	fineWounds = true
+	#Fine wounds: voxels bigger than this (blocks, as drawn) split where hit. A normal mob's are 1/16 (0.0625).
+	#Range: 0.04 ~ 1.0
+	fineWoundsAbove = 0.08333333333333333
+	#Experimental: torsos opened by cuts, holes, halving or gibbing show organs inside (spine and ribs, lungs,
+	#heart, liver, stomach, guts), heads a brain, in any red-blooded mob with a skeleton, modded ones too.
+	#Big wounds, cuts in two, torn limbs and gibbing let organs out: they hang on their cords, swing, tear
+	#free and lie about bleeding (drawn only, never drops). The undead's are rotten. Applies to wounds made
+	#after it is turned on.
+	innerOrgans = false
+	#Close-range gore briefly splatters blood on your screen.
+	screenSplatter = true
+	#Round 76: a gun's bullet wound, on a living mob or a body, streams blood out of the hole for a few seconds
+	#(bigger rounds and closer shots longer and harder). Needs gore level FULL.
+	woundStreams = true
+	#Multiplies how much blood every hit throws.
+	#Range: 0.1 ~ 4.0
+	bloodAmount = 0.6
+	#Blood detail. LOW: fewer drops, no extras (for weak computers). MEDIUM: fewer drops, no ceiling drips,
+	#rain runoff or clouds in bloody water. HIGH: all of it. ULTRA: more drops still.
+	#Allowed Values: LOW, MEDIUM, HIGH, ULTRA
+	bloodQuality = "HIGH"
+	#Blood flies as hard as the hit: a punch drips close, a rifle round throws fast streaks and mist
+	#across the room, with a little back-spatter at the entry. Off = the classic spray.
+	forceSpray = false
+	#Stains show how each drop flew: a glancing drop leaves a slightly longer mark with a small tail.
+	spatterShapes = true
+	#Blood on ceilings and overhangs drips down now and then.
+	ceilingDrips = true
+	#Close kills spatter blood on the attacker and nearby mobs; water and rain wash it off.
+	bodySpatter = true
+	#Rain thins fresh blood pink and runs it off ledges and into water.
+	rainRunoff = true
+	#Replace blood with neutral grey dust and disable dismemberment.
+	streamerSafe = false
+	#Force one blood colour for every mob, as #RRGGBB. Empty = per-mob colours.
+	bloodColorOverride = ""
+	#Visceral's blood, all of it, on or off (the first switch under Blood on the Gore page, also on Overview and
+	#Accessibility). On: sprays, drips, pools, stains, smears and footprints; blood on mobs, players and bodies, on
+	#weapons, items, armour and Create machines; drops falling from ceilings, wounds and swung blades; blood in water;
+	#the blood gun; blood on your screen. Off: none of it is drawn, for another blood mod (Cruor, Hematic) to do or for
+	#none at all. Wounds, cuts, lost limbs, organs and bones stay, and bleeding still hurts. What the server keeps (blood
+	#on mobs, gear and water) is kept and shows again when this is turned back on. (Streamer safe is another thing: grey
+	#dust, nothing torn off.)
+	blood = true
+	#The colour of your own blood, as #RRGGBB, for roleplay: in your wounds, sprays and body, as every
+	#player with Visceral sees it on a server with it. Empty = red. (Blood colour above, theirs, wins on their screen.)
+	ownBloodColor = ""
+	#Blood decals kept on blocks at once.
+	#Range: 0 ~ 32768
+	maxDecals = 512
+	#Blood splats painted on blocks at most each game tick. More wait a tick or two (a few hundred at most);
+	#past that they are left out. A blast on a crowd threw thousands at once.
+	#Range: 1 ~ 4096
+	maxStainsPerTick = 48
+	#Seconds before a blood decal fades away.
+	#Range: 5 ~ 14400
+	decalLifetimeSeconds = 120
+	#A freshly bloodied blade drips for a few seconds, and feet soaked in blood leave red footprints.
+	bloodDrips = true
+	#Under water in a cloud of blood the water around you turns red and murky (see bloodyWater).
+	bloodyWaterFog = true
+	#Debug: say in the log (lines starting "Visceral blood:") and in the top left corner what blood this game is
+	#told of on mobs, armour and items, and how much of it is painted where. Off in play.
+	bloodDebug = false
+	#Blood colour, A or B, for all blood at once (sprays, pools, stains, blood on mobs, weapons, water, the
+	#screen). CLASSIC (A): as it always was. DRAG (B): the look of a dragged body's smear: an even mid tone, never
+	#soaked near black, not darkened by dirt or grass. Each mob's own colour (a creeper's green) keeps its hue.
+	#DRAG is the default since Tomer chose it (2026-11-15).
+	#Allowed Values: CLASSIC, DRAG
+	bloodStyle = "DRAG"
+
+[fade]
+	#How a dead body goes at the end of its time. SINK: it sinks into the ground. DUST: it turns to ash and crumbles
+	#away a texel at a time, each flake blowing off on the wind and fading to nothing (as in Avengers: Endgame).
+	#Allowed Values: SINK, DUST
+	fadeStyle = "SINK"
+	#DUST: seconds a body takes to crumble away (big mobs take a little longer, up to twice this).
+	#Range: 1.0 ~ 60.0
+	dustSeconds = 6.0
+	#DUST: where it starts to crumble. RANDOM_LIMB: from the end of a limb (a hand, a foot, a tail), inward.
+	#FEET_UP: from the feet up. HEAD_DOWN: from the head down.
+	#Allowed Values: RANDOM_LIMB, FEET_UP, HEAD_DOWN
+	dustStart = "RANDOM_LIMB"
+	#DUST: the way the wind blows the ash, in degrees: 0 north, 90 east, 180 south, 270 west.
+	#Range: 0 ~ 359
+	dustWindDirection = 90
+	#DUST: how hard the wind blows the ash (blocks per second). 0: it rises and curls where it is.
+	#Range: 0.0 ~ 4.0
+	dustWind = 0.6
+	#DUST: the ash's colour, as #RRGGBB (each texel's own lightness shows through it). Empty: ash grey.
+	dustColour = ""
+
+[camera]
+	#When you die, the camera follows your own ragdoll.
+	deathCamera = true
+	#Knocked down or getting up, your eyelids droop and blink slowly over the view. Asleep or knocked out they are shut:
+	#hold use to lift them.
+	eyeLids = true
+	#When you die, you see through your dying body's eyes as they close; then on black the respawn
+	#options fade in (no red death screen). Off: the death screen as before (and the death camera if on).
+	deathEyesClose = true
+	#Head impact shake: in first person, your head striking something (your ragdoll's head hitting the
+	#ground or a wall, knocked down or dying; your head hitting a ceiling, a hard landing) jolts the view, dims it a
+	#moment and thuds, by how hard. 0 is off.
+	#Range: 0.0 ~ 2.0
+	headImpactShake = 1.0
+	#Carnivore bite kick: in first person, your own Carnivore bite jolts the view as the jaws shut (a quick nod
+	#down, a little roll, a short zoom in) and crunches when it takes flesh. Off: only the bite's own sounds.
+	carnivoreBiteKick = true
+	#The death camera circles your body slowly (it always eases out from your eyes). Never with Reduced motion.
+	deathCameraOrbit = true
+	#Holding a body, both arms reach for the grip (first and third person), sway with its pull and tremble with a heavy one.
+	grabArmPose = true
+	#With Punchy: while Visceral's own first-person arms show (holding a body with both hands, crawling) and
+	#while you lie knocked down or dying, Punchy stands down; its punches and arms come back when they end.
+	#Off: Punchy keeps the first-person arms all the time, and Visceral draws none of its own.
+	punchyYields = true
+
+[hud]
+	#Show your body on screen: each part green to red as it is hurt, black when lost, blinking when it bleeds.
+	#It fades away after 5 seconds at full health and comes back when you are hurt.
+	bodyPanel = true
+	#Which corner of the screen the body panel sits in.
+	#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	bodyPanelCorner = "TOP_LEFT"
+	#How far in from the side of its corner the body panel sits (GUI pixels). It always stays on screen.
+	#Range: 0 ~ 1000
+	bodyPanelX = 4
+	#How far in from the top or bottom of its corner the body panel sits (GUI pixels). It always stays on screen.
+	#Range: 0 ~ 1000
+	bodyPanelY = 4
+	#How big the body panel is drawn: 1 = one GUI pixel per panel pixel (two at GUI scale 1), 2 = twice that.
+	#Range: 1 ~ 4
+	bodyPanelScale = 1
+	#Internal: the one-time welcome line in chat was shown. Set it to false to see it again.
+	welcomeShown = true
+	#Internal: how many more times the hint by the crosshair says how to use a body (search, drag). 0: never.
+	#Range: 0 ~ 100
+	bodyHints = 5
+	#Internal: how many more times the hint by the crosshair says how to open your eyes and struggle, lying down. 0: never.
+	#Range: 0 ~ 100
+	downHints = 3
+	#Internal: the year the Halloween tip on how to turn Pinata mode on was last shown.
+	#Range: 0 ~ 9999
+	pinataTipYear = 0
+	#Body panel colours anyone can tell apart: blue (unhurt) through yellow to orange (badly hurt), with
+	#badly hurt parts dotted as well, instead of green to red.
+	colourBlindPanel = false
+	#Under the crosshair: an open hand when you can grab a body, a closed one while you hold it, and a
+	#bar for how heavy it is (red: too heavy to lift, it only drags).
+	gripIndicator = true
+	#Lying knocked down, knocked out or asleep: a small bar under the crosshair shows how long is left.
+	downBar = true
+
+[accessibility]
+	#Less motion on screen: no head-impact jolt or shake, no hit-feel camera kick, no crawling head bob and
+	#a level death camera. Even without it, these follow the game's own View Bobbing, Damage Tilt and Distortion Effects.
+	reducedMotion = false
+
+[debug]
+	#Draw physics bodies, joints and hit impulses.
+	debugRender = false
+	#Show ragdoll stats on the F3 screen.
+	debugOverlay = false
+	#The /ragdoll commands (spawn, impulse, slowmo, clear, debug, stats), for testing and filming.
+	#Takes effect on joining a world. The Try it buttons in the Visceral menu work without them.
+	debugCommands = false
+	#Online: draw the pose this client streams for a body it owns as a see-through second body, where the
+	#other players see it (a tenth of a second behind). For testing the streaming.
+	ghostStream = false
+	#A draw that failed part way (Visceral's, or any mod's that another catches) can leave the world's pose
+	#stack pushed, and the game then stops with "Pose stack not empty". On, Visceral puts it right before the game checks,
+	#and says so once in the log. Off only to find which mod leaves it.
+	repairPoseStack = true
+	#Internal: lets updates adjust default tuning. Do not edit.
+	#Range: > 0
+	tuningVersion = 4
+
