@@ -8,6 +8,14 @@
       "z": 413,
       "colour": -2056128,
       "world": false
+    },
+    {
+      "name": "Waypoint 2",
+      "x": -669,
+      "y": 65,
+      "z": -543,
+      "colour": -2594198,
+      "world": true
     }
   ]
 }
