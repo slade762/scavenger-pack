@@ -84,7 +84,11 @@
 	#1.14.1: only carried blocks whose data contains one of these (comma separated) go onto a courier frame;
 	#everything else stays in your hands. Empty = any carried block. Default = SCAVENGER courier cargo only.
 	frameOnly = "zcourJob,zcour_job_,zironCrate"
-	#Loads on the frame slow you down: Slowness level = loads - this + 1 (2 = first load free, second = Slowness I). 0 = never
+	#Old (1.14.x) frame slowness, replaced by slownessByPackages in 1.15.0. Leave at 0.
 	#Range: 0 ~ 8
-	slownessFromLoad = 2
+	oldSlownessFromLoad = 0
+	#1.15.0: Slowness level by how many courier packages you carry (on the frame + in your hands), comma separated
+	#for 1, 2, 3, ... packages (0 = none; the last number counts for more). Default: 1 = none, 2 = Slowness II, 3 = Slowness III.
+	#Only applies while a courier frame is worn; without a frame Carry On's own slowness is unchanged.
+	slownessByPackages = "0,2,3"
 
