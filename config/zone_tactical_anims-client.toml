@@ -950,7 +950,7 @@
 	steadyDistance = 0.6
 	#Soft bloom: bright things (sun, sky gaps, lamps, fire) bleed a soft glow. 0 = off.
 	#Range: 0.0 ~ 2.0
-	bloom = 1.7
+	bloom = 1.35
 	#How bright something must be to glow (lower = more things glow).
 	#Range: 0.3 ~ 0.95
 	bloomThreshold = 0.85
@@ -1031,7 +1031,7 @@
 	#1.0.100: performance mode for slower PCs. Keeps the headlamps (lit ground, walls, plants, players and mobs,
 	#the visible beam), darker nights, the colour grade and the Zone FX. Turns off the costly parts: sun shadows
 	#(and light rays, entity shadows), haze, ground mist, bloom, reflections, steadyDistance, anti-aliasing, fog blur.
-	performanceMode = true
+	performanceMode = false
 	#1.0.106: keep your hand and gun as the native look drew them, even when another mod (Let There Be Atmosphere's
 	#colour grade, bloom, outlines) paints over the finished frame afterwards. The world keeps those effects.
 	#1.0.109: the native look takes your hand/gun from the copy made right after the hand pass. On by default (Ward confirmed 12/06 15:46).
