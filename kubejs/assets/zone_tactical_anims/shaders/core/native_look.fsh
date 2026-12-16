@@ -106,6 +106,13 @@ float zta_beamOther(vec3 p, vec4 lp, vec4 ld) {
     return zta_cone(tp, ld.xyz, LampCfg.y * 0.8) * lp.w;
 }
 bool g_hand = false;   // 0.93.9ao: worked out once per pixel in main()
+// 12/15 override (Ward: really harsh indoor daytime light): how indoors you are by day, from the sky light at your eye
+// (0 = open sky or night, 1 = well inside). Tames the window bloom, the light-ray glow and the eye-adaptation glare
+// indoors. Lamps at night are untouched. Tune live here + F3+T.
+const float ZX_IN_BLOOM = 0.65;   // bloom taken away indoors by day (0 = off)
+const float ZX_IN_RAYS  = 0.50;   // light-ray glow taken away indoors by day
+const float ZX_IN_GLARE = 1.00;   // eye-adaptation glare taken away indoors by day
+float g_indoor = 0.0;
 float g_fogT = 1.0;    // 1.0.116: how much of this pixel still shows through haze + mist (1 = clear), for the bloom
 vec3 zta_beams(vec3 c, vec2 uv) {
     if (g_hand) return c;
@@ -225,7 +232,7 @@ vec3 zta_rays(vec3 c, vec2 uv) {
     vec2 o = Rays.zw;
     // 1.0.121: smooth cubic upsample by hand (filter-mode independent), was a 3x3 tent
     vec3 r = zb_up(RaysSampler, uv);
-    return c + r * (1.0 - c * 0.55);
+    return c + r * (1.0 - c * 0.55) * (1.0 - ZX_IN_RAYS * g_indoor);   // 12/15: less glow indoors by day
 }
 
 
@@ -464,7 +471,7 @@ vec3 zta_soften(vec3 c, vec2 uv) {
 //   BloomK.yzw = sun direction (world; 0 = unknown), HistW.y = rain, HistW.z = thunder, HistW.w = eye adaptation ratio
 //   ZtaFx4.z = 1 + sky light at the eye (0 = unknown), ZtaFx4.w = 1 + health fraction (0 = unknown)
 // Strengths are the ZX_ constants below (0 = off). Tune live in Dev with the kubejs override + F3+T.
-const float ZX_ADAPT = 1.0;    // eye adaptation (1 = full lag; 0 = old instant exposure)
+const float ZX_ADAPT = 0.5;    // eye adaptation (1 = full lag; 0 = old instant exposure)  12/15 (Ward: lights seem to update late): 1.0 -> 0.5
 const float ZX_GLARE = 0.30;   // extra highlight glare while still dark-adapted (stepping outside)
 const float ZX_PURK  = 0.70;   // Purkinje night: dark parts of the picture go blue-grey at night (outdoors only)
 const float ZX_DIST  = 0.40;   // distance desaturation
@@ -611,7 +618,7 @@ vec3 zta_fx(vec3 c, vec2 uv) {
     float zxAr = HistW.w > 0.01 ? mix(1.0, HistW.w, ZX_ADAPT) : 1.0;   // 1.0.241 eye adaptation (slow exposure / exposure)
     ex *= zxAr;
     if (abs(ex - 1.0) > 0.001) c = clamp(c * ex / (1.0 + (ex - 1.0) * c), 0.0, 1.0);   // 0.93.9al: <1 = rain dimming
-    if (zxAr > 1.02) c = clamp(c + (zxAr - 1.0) * ZX_GLARE * smoothstep(0.45, 1.0, dot(c, vec3(0.2126, 0.7152, 0.0722))) * (1.0 - c), 0.0, 1.0);
+    if (zxAr > 1.02) c = clamp(c + (zxAr - 1.0) * ZX_GLARE * (1.0 - ZX_IN_GLARE * g_indoor) * smoothstep(0.45, 1.0, dot(c, vec3(0.2126, 0.7152, 0.0722))) * (1.0 - c), 0.0, 1.0);
     float aspect = max(ZtaFx2.w, 0.1);
     float bloom = ZtaFx2.x, fblur = ZtaFx2.y;
     if (rad + psi + em + hp + wet + visor + ZtaFx2.z + bloom + fblur + ZtaFx4.x <= 0.0005) return c;
@@ -862,6 +869,7 @@ void main() {
     c = zta_haze(c, texCoord);
     c = zta_soften(c, texCoord);   // 1.0.33
     c = zta_mist(c, texCoord);
+    if (ZtaFx4.z > 0.5) g_indoor = (1.0 - smoothstep(0.86, 0.99, zx_sky())) * smoothstep(0.20, 0.50, zx_sky()) * zx_day() * (1.0 - 0.5 * clamp(HistW.y, 0.0, 1.0));   // 12/15
     c = zta_rays(c, texCoord);
     c = zta_beams(c, texCoord);
     c = zta_flareGlow(c, texCoord);   // 1.0.254
@@ -879,6 +887,7 @@ void main() {
         // 1.0.116: your hand/gun gets no glow from the sky behind it; glow on fogged pixels is softened
         // (it was taken before the haze/mist and pasted over them at full strength)
         bk *= g_hand ? 0.0 : mix(0.4, 1.0, g_fogT);
+        bk *= 1.0 - ZX_IN_BLOOM * g_indoor;   // 12/15: window glow indoors by day
         c = c + bk * (1.0 - c) * (1.0 - 0.35 * dot(c, vec3(0.333)));
         g_glowL = dot(bk, vec3(0.2126, 0.7152, 0.0722));   // 1.0.241: lens dirt
     }

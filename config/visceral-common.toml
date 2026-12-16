@@ -248,14 +248,14 @@
 	gunHeadMultiplier = 1.5
 	#Damage multiplier for arm and leg hits.
 	#Range: 0.1 ~ 10.0
-	limbMultiplier = 0.1
+	limbMultiplier = 0.65
 	#Damage multiplier for hits to the body (torso).
 	#Range: 0.1 ~ 10.0
-	torsoMultiplier = 0.28
+	torsoMultiplier = 1.0
 	#Damage multiplier for gunshots to the body (torso): TaCZ and other gun mods' bullets, and any
 	#projectile as fast as a bullet. Used for them in place of torsoMultiplier; melee, arrows and the rest keep that.
 	#Range: 0.01 ~ 10.0
-	gunTorsoMultiplier = 0.18
+	gunTorsoMultiplier = 1.0
 	#How much more it takes to kill a mob: ordinary damage costs it this many times less health (2: about twice
 	#the blows), so it lives through more hits and carries more wounds. Instant kills stay instant (a brain hit,
 	#a head broken or cut off, a body cut in two, a frozen body shattered). Wounds, limbs coming off, blood and
