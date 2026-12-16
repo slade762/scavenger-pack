@@ -1,0 +1,925 @@
+{
+  "items": {
+    "tacz:modern_kinetic_gun": {
+      "theme": "scav_firearm",
+      "badges": [
+        "FIREARM"
+      ]
+    },
+    "tacz:ammo": {
+      "theme": "scav_ammo",
+      "badges": [
+        "AMMO"
+      ]
+    },
+    "tacz:ammo_box": {
+      "theme": "scav_ammo",
+      "badges": [
+        "AMMO"
+      ]
+    },
+    "tacz:attachment": {
+      "theme": "scav_attachment",
+      "badges": [
+        "ATTACHMENT"
+      ]
+    },
+    "zone_tactical_anims:tether_goggles": {
+      "theme": "scav_tether",
+      "badges": [
+        "TETHER",
+        "GOGGLES"
+      ]
+    },
+    "zone_tactical_anims:flare": {
+      "theme": "scav_tether",
+      "badges": [
+        "FLARE"
+      ]
+    },
+    "zone_pda:pda": {
+      "theme": "scav_gear",
+      "badges": [
+        "PDA"
+      ]
+    },
+    "zone_tactical_anims:armor_repair_kit": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:armoury_nv1": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:armoury_nv2": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:armoury_nv4": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:battery": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:black_mask": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:bunny_mask": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:digital_watch": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:ff_leggings_black": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:field_watch": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:headlamp": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:holster_rig": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:killa_helmet_black": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:psy_helmet": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:scorcher_reel": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:styled_mask": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "zone_tactical_anims:charm_bolt": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_bottle_cap": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_bullet": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_bunny": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_bunny_brown": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_bunny_grey": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_chick": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_clover": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_cookie": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_cow": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_cow_brown": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_cow_strawberry": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_crystal": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_dice": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_dog_tag": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_duck": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_fang": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_fish": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_fox": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_frog": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_frog_blue": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_frog_brown": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_frog_pink": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_gas_mask": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_grenade": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_heart": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_heart_blue": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_heart_pink": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_horseshoe": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_key": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_kitty": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_kitty_black": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_kitty_grey": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_kitty_white": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_lightning": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_matryoshka": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_moon": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_mushroom": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_owl": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_pig": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_pumpkin": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_puppy": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_puppy_white": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_radiation": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_raven": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_red_star": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_skull": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_star_gold": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_sword": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_teddy": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_tushonka": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "zone_tactical_anims:charm_vodka": {
+      "theme": "scav_gear",
+      "badges": [
+        "CHARM"
+      ]
+    },
+    "survival_essentials:ace_leather": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:armoury_hard_hat": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:armoury_work_boots": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:armoury_work_jacket": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:armoury_work_trousers": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:bandit_tracksuit": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:bear_ushanka": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:black_cat_watch_cap": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:brigade4_jacket": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:brown_bunny_watch_cap": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:bunny_ushanka": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:bunny_watch_cap": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:cadet_flight_jacket": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:cargo_frame": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:cat_ushanka": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:cow_ushanka": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:cow_ushanka_brown": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:denim_jacket": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:doc_field_coat": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:dunaev_red_jacket": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:expedition_pack": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:expedition_pack_black": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:expedition_pack_gray": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:expedition_pack_olive": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:expedition_pack_orange": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:flannel_work_jacket": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:frog_watch_cap": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:heavy_cargo_frame": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:herb_pouch": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:hunting_parka": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:knight_coat": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:military_parka": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:miner_jacket": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:old_gear_crate": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:ostaps_wings": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:pacifist_greatcoat": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:radio_pack": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:raincoat": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:reindeer_ushanka": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:rescuer_bomber": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:salvager_jacket": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:scarf_black": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:scarf_cow": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:scarf_cow_brown": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:scarf_gray": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:scarf_olive": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:scarf_red": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:scavenger_leather": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:sheepskin_coat": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:survivalist_anorak": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:telogreika": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:tether_cap": {
+      "theme": "scav_tether",
+      "badges": [
+        "TETHER"
+      ]
+    },
+    "survival_essentials:tether_cargo_exo": {
+      "theme": "scav_tether",
+      "badges": [
+        "TETHER"
+      ]
+    },
+    "survival_essentials:tether_watch_cap": {
+      "theme": "scav_tether",
+      "badges": [
+        "TETHER"
+      ]
+    },
+    "survival_essentials:tether_work_boots": {
+      "theme": "scav_tether",
+      "badges": [
+        "TETHER"
+      ]
+    },
+    "survival_essentials:tether_work_jacket": {
+      "theme": "scav_tether",
+      "badges": [
+        "TETHER"
+      ]
+    },
+    "survival_essentials:tether_work_trousers": {
+      "theme": "scav_tether",
+      "badges": [
+        "TETHER"
+      ]
+    },
+    "survival_essentials:ushanka": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:watch_cap": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "survival_essentials:windbreaker": {
+      "theme": "scav_gear",
+      "badges": [
+        "SCAVENGER"
+      ]
+    },
+    "scavenger:patch_armoury": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_bunny": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_duga": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_hares_ear": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_lost_patrol": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_mi8": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_military": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_orchard": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_pacifists": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_scavengers": {
+      "theme": "scav_gear",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:patch_tether": {
+      "theme": "scav_tether",
+      "badges": [
+        "PATCH"
+      ]
+    },
+    "scavenger:art_containment_bead": {
+      "theme": "scav_artifact",
+      "badges": [
+        "ARTIFACT",
+        "UNIQUE"
+      ]
+    },
+    "scavenger:art_echo_of_greshamsk": {
+      "theme": "scav_artifact",
+      "badges": [
+        "ARTIFACT",
+        "UNIQUE"
+      ]
+    },
+    "scavenger:art_hushglass": {
+      "theme": "scav_artifact",
+      "badges": [
+        "ARTIFACT",
+        "UNIQUE"
+      ]
+    },
+    "scavenger:art_organ_pearl": {
+      "theme": "scav_artifact",
+      "badges": [
+        "ARTIFACT",
+        "UNIQUE"
+      ]
+    },
+    "scavenger:art_specimen_core": {
+      "theme": "scav_artifact",
+      "badges": [
+        "ARTIFACT",
+        "UNIQUE"
+      ]
+    }
+  },
+  "tags": [
+    {
+      "tag": "anomalyzone:artifacts",
+      "theme": "scav_artifact",
+      "badges": [
+        "ARTIFACT"
+      ]
+    }
+  ]
+}

@@ -38,10 +38,10 @@
     "tracer_color": "#FF8888"
   },
   "sounds": {
-	"shoot": "tacz:mk20/mk20_shoot",
-    "shoot_3p": "tacz:mk20/mk20_shoot_3p",
-    "silence": "tacz:mk20/mk20_silence",
-    "silence_3p": "tacz:mk20/mk20_silence_3p",
+	"shoot": "tacz:hk_g3/hk_g3_shoot",
+    "shoot_3p": "tacz:hk_g3/hk_g3_shoot_3p",
+    "silence": "tacz:hk_g3/hk_g3_silence",
+    "silence_3p": "tacz:hk_g3/hk_g3_silence_3p",
 	"reload_empty": "",
     "reload_tactical": "",
     "inspect": "",

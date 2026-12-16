@@ -1,133 +1,133 @@
 {	
 	//v1.0
 	"ra1k.gun.vss.name":"VSS Sniper rifle",	
-	"ra1k.gun.vss.desc":"Rusian legendary sniper rifle",
+	"ra1k.gun.vss.desc":"VSS Vintorez. Integral suppressor, 9x39.\nThe silent sniper's tool. Ten rounds,\nsubsonic, lethal inside 400 m.",
 	"ra1k.gun.aksu.name":"AKS-74u",	
-	"ra1k.gun.aksu.desc":"Mini-version AK-74 \n\n[model by laffey]",	
+	"ra1k.gun.aksu.desc":"Folding-stock carbine in 5.45x39.\nShort, light, fast in tunnels and rooms.\nLoud flash, wide spread past 100 m.\n§8[model by laffey]",	
 	"ra1k.gun.akv.name":"Aklys Defense Velociraptor",
-	"ra1k.gun.akv.desc":"Velociraptorrrrrrrrrrr \n\n[model by Le Long]",
+	"ra1k.gun.akv.desc":"Aklys Velociraptor in .300 Blackout.\nShort AR built to run suppressed.\nQuiet, quick, and lethal indoors.\n§8[model by Le Long]",
 	"ra1k.gun.mod4.name":"AsVal Mod4",
-	"ra1k.gun.mod4.desc":"Modern modification for \"Val\"",
+	"ra1k.gun.mod4.desc":"Modernised AS Val. Integral suppressor,\nsubsonic 9x39, rails for optics.\nQuiet work at short to middle range.",
 	
 	//v1.1
 	"ra1k.gun.fn57.name":"Fn Five/SeveN",
-	"ra1k.gun.fn57.desc":"NOT THE SIX SEVEN!!! \n\n[model by duskdawn]",
+	"ra1k.gun.fn57.desc":"5.7x28 service pistol, twenty rounds.\nLight recoil, deep penetration.\nA sidearm that still bites through vests.\n§8[model by duskdawn]",
 	
 	//v1.3
 	"ra1k.gun.hk_mp5a5.name":"HK-MP5A5 bolt action",
-	"ra1k.gun.hk_mp5a5.desc":"What the fu....",
+	"ra1k.gun.hk_mp5a5.desc":"An MP5 someone turned into a bolt action.\n9 mm, thirty rounds, one at a time.\nNobody knows why. It still works.",
 	"ra1k.gun.ak50lite.name":"AK-50 lite",
-	"ra1k.gun.ak50lite.desc":"Brendon`s Herrera worst gun... But its beautiful  ",
+	"ra1k.gun.ak50lite.desc":"Cut-down AK in .50 Beowulf.\nSeven slow, heavy rounds. Ugly, loud,\nand very hard to argue with.",
 	
 	//v1.4
 	"ra1k.gun.voldemort.name":"Voldemorts wsnd",
-	"ra1k.gun.voldemort.desc":"It's better not to say your name",
+	"ra1k.gun.voldemort.desc":"A wand. It shoots. Twelve charges.\nThe stalkers who found it don't\nsay its owner's name.",
 	
 	//v1.5
 	"ra1k.gun.sa58.name":"DS Arms SA58 rifle",
-	"ra1k.gun.sa58.desc":"The left hand of the free world \n\n[sounds by rene_m]",
+	"ra1k.gun.sa58.desc":"DS Arms SA58, the FAL. .308, twenty rounds.\nLong reach, heavy recoil, real stopping power.\nThe right arm of the free world.\n§8[sounds by rene_m]",
 		
 	//v1.5.1
 	"ra1k.gun.m590.name":"Mossberg 590 tactical shotgun",
-	"ra1k.gun.m590.desc":"My little friend",
+	"ra1k.gun.m590.desc":"Pump 12 gauge, five shells.\nSlow to feed, final when it lands.\nKeeps mutants off you in tight places.",
 	
 	//v1.6
 	"ra1k.gun.vsk.name":"VSK-94 rifle",
-	"ra1k.gun.vsk.desc":"Cheap russian gun. Very cheap",
+	"ra1k.gun.vsk.desc":"VSK-94. 9x39 suppressed marksman rifle,\nbuilt cheap on a 9A-91 frame.\nQuiet, hard-hitting, ugly.",
 	
 	//v1.7
 	"ra1k.gun.nl545.name":"Custom Guns NL-545",
-	"ra1k.gun.nl545.desc":"THIS IS NOT QBZ-191",
+	"ra1k.gun.nl545.desc":"NL-545 bullpup marksman rifle, 5.45x39.\nAccurate, quick handling, thirty rounds.\nNot a QBZ-191. Don't ask.",
 	
 	//v1.7.2
 	"ra1k.gun.shorty.name":"Serbu Super Shorty",
-	"ra1k.gun.shorty.desc":"Super shorty, super fasty",
+	"ra1k.gun.shorty.desc":"Serbu Super Shorty. Two shells, pocket size.\nA door-breaker and a last resort.\nSuper short, super fast.",
 	
 	//v1.8
 	"ra1k.gun.ak50.name":"AK-50",
-	"ra1k.gun.ak50.desc":"BRENDON`S HERRERA ANTI F*****G MATEREAL SNIPER RIFLE \n[model by BeansBen]",
+	"ra1k.gun.ak50.desc":".50 BMG on an AK action. Five rounds.\nPuts down anything that walks the Zone,\nand most things that don't.\n§8[model by BeansBen]",
 	
 	//v1.8.1
 	"ra1k.gun.nl545_fde.name":"§6Custom Guns NL-545 GP",
-	"ra1k.gun.nl545_fde.desc":"THIS IS NOT QBZ-191",
+	"ra1k.gun.nl545_fde.desc":"NL-545 GP in desert tan, 5.45x39.\nThe full-auto build of the bullpup.\nNot a QBZ-191. Don't ask.",
 	"ra1k.gun.nl545_black.name":"§8Custom Guns NL-545 GP (Black)",
-	"ra1k.gun.nl545_black.desc":"THIS IS NOT QBZ-191",
+	"ra1k.gun.nl545_black.desc":"NL-545 GP in black, 5.45x39.\nThe full-auto build of the bullpup.\nNot a QBZ-191. Don't ask.",
 	
 	//v1.9
 	"ra1k.gun.ak57.name":"AK-57 SMG",
-	"ra1k.gun.ak57.desc":"Draw a body armor on their smiling faces",
+	"ra1k.gun.ak57.desc":"5.7x28 AK-pattern SMG, fifty in the mag.\nThe little round punches through\nsoft armour the 9 mm can't.",
 	"ra1k.gun.ak224.name":"AK-224 DMR",
-	"ra1k.gun.ak224.desc":"The most accurate AK in this world",
+	"ra1k.gun.ak224.desc":"AK chassis rebuilt around .224 Valkyrie.\nFlat, fast and accurate past 300 m.\nA marksman's AK for open ground.",
 	
 	//v2.0
 	"ra1k.gun.ak74.name":"AK-74",
-	"ra1k.gun.ak74.desc":"Truly legendary rifle \n\n[model by laffey]",		
+	"ra1k.gun.ak74.desc":"The Zone's working rifle. 5.45x39,\n30 rounds, forgiving of mud and neglect.\nEvery stalker has carried one.\n§8[model by laffey]",		
 	"ra1k.gun.ak74_gp25.name":"AK-74 (GP-25)",
-	"ra1k.gun.ak74_gp25.desc":"Truly legendary rifle with truly legendary grenade launcher",
+	"ra1k.gun.ak74_gp25.desc":"AK-74 with a GP-25 under the barrel.\n40 mm for whatever hides behind cover.\nFire mode swaps rifle and launcher.",
 	"ra1k.gun.ak105.name":"§6Fuller Phoenix §rAK-105",
-	"ra1k.gun.ak105.desc":"He rise from the ashes",
+	"ra1k.gun.ak105.desc":"Fuller Phoenix AK-105. Short 5.45 carbine,\ntuned trigger, clean finish.\nRose from the ashes, they say.",
 	"ra1k.gun.uar15.name":"Zbroyar UAR-15",
-	"ra1k.gun.uar15.desc":"Ukrainian assault rifle",
+	"ra1k.gun.uar15.desc":"Zbroyar UAR-15. Ukrainian AR in 5.56x45.\nAccurate, high rate, thirty rounds.\nMilitary-grade and well looked after.",
 	"ra1k.gun.groza.name":"Grenade launcher complex Ots-14 \"Groza-4\"",
-	"ra1k.gun.groza.desc":"Russian special bullpup rifle",
+	"ra1k.gun.groza.desc":"OTs-14 Groza-4 bullpup in 9x39.\nCompact, suppressed, hits hard up close.\nFavoured by those who work quietly.",
 	"ra1k.gun.groza_gp25.name":"Grenade launcher complex Ots-14 \"Groza-4\" (GP-25)",
-	"ra1k.gun.groza_gp25.desc":"They are made for each other",
+	"ra1k.gun.groza_gp25.desc":"Groza-4 with its GP-25 fitted.\nRifle and grenade launcher in one bullpup.\nThey were built for each other.",
 	"ra1k.gun.sa58_m203.name":"DS Arms SA58 (M203)",
-	"ra1k.gun.sa58_m203.desc":"Another hand of the free world",
+	"ra1k.gun.sa58_m203.desc":"SA58 with an M203 under the barrel.\n.308 rifle plus a 40 mm launcher.\nFire mode swaps rifle and launcher.",
 	
 	
 	//v2.0.3
 	"ra1k.gun.rpk74.name":"RPK-74",
-	"ra1k.gun.rpk74.desc":"Not a machine gun, but its machine gun",
+	"ra1k.gun.rpk74.desc":"RPK-74 squad support gun. 5.45x39,\n45-round magazines, long heavy barrel.\nHolds a doorway against a horde.",
 	
 	//v2.0.4
 	"ra1k.gun.vulkan.name":"IPI Malyuk \"Vulcan\"",
-	"ra1k.gun.vulkan.desc":"Ukrainian baby",
+	"ra1k.gun.vulkan.desc":"IPI Malyuk Vulcan. Ukrainian bullpup AK,\n5.45x39, thirty rounds.\nCompact, modern and reliable.",
 	"ra1k.gun.vssk.name":"VSSK \"Vykhlop\"",
-	"ra1k.gun.vssk.desc":"VSSK! NOT THE VKS!",
+	"ra1k.gun.vssk.desc":"VSSK Vykhlop. Suppressed 12.7x55\nbolt sniper. Five rounds that go\nthrough cover, armour and exo suits.",
 	"ra1k.gun.mk47.name":"CMMG MK-47 \"Mutant\"",
-	"ra1k.gun.mk47.desc":"Why choose between the AK and the AR15? Just take both",
+	"ra1k.gun.mk47.desc":"CMMG MK-47 Mutant. AR ergonomics,\nAK magazines, 7.62x39 punch.\nThe best of both, if you can find one.",
 	"ra1k.gun.rsh12.name":"RSH-12 anti matereal revolver", 
-	"ra1k.gun.rsh12.desc":"Requiem",	
+	"ra1k.gun.rsh12.desc":"RSh-12 revolver in 12.7x55. Five rounds.\nAn anti-materiel cartridge in a handgun.\nOne shot settles most arguments.",	
 	"ra1k.gun.mp155.name":"MP-155 shotgun",
-	"ra1k.gun.mp155.desc":"More tacticool, then you think",
+	"ra1k.gun.mp155.desc":"MP-155 semi-auto 12 gauge, four shells.\nFast follow-ups, rails and a light mount.\nA hunter's gun gone tactical.",
 	"ra1k.gun.sr_3m.name":"SR-3M \"Vikhr\"",
-	"ra1k.gun.sr_3m.desc":"AsVal but without silencer lol",	
+	"ra1k.gun.sr_3m.desc":"SR-3M Vikhr. The Val's short cousin,\n9x39 without the built-in suppressor.\nCompact and brutal inside 100 m.",	
 	
 	
 	
 	//v2.0.5
 	"ra1k.gun.magic_ak.name":"§6MAGIC §dAK",
-	"ra1k.gun.magic_ak.desc":"SHE'S MEW MEW GIRL WITH MAGIC AK \n[Deltarune meme]\n[Song by Blizzy & chai 2 leaves!]",	
+	"ra1k.gun.magic_ak.desc":"A glittering AK that fires something\nthat isn't a bullet. Traders won't touch it.\n§8[Deltarune meme] [song by Blizzy & chai 2 leaves]",	
 	"ra1k.gun.aristotel.name":"The \"Aristotel\" book",
-	"ra1k.gun.aristotel.desc":"Books are the most important thing of all\n Plus, they make excellent weapons",
+	"ra1k.gun.aristotel.desc":"A heavy book that should not shoot.\nIt does. Nobody in the Bar can explain it,\nand nobody wants to read it.",
 	"ra1k.gun.groza_1.name":"Ots-14 \"Groza-1\"",
-	"ra1k.gun.groza_1.desc":"Russian bullpup rifle \n\n[model by Ahpu_]",
+	"ra1k.gun.groza_1.desc":"OTs-14 Groza-1 bullpup in 7.62x39.\nMore reach than the 9x39 version,\nstill short enough for corridors.\n§8[model by Ahpu_]",
 	"ra1k.gun.spear.name":"§6M7 Battle Rifle",
-	"ra1k.gun.spear.desc":"ABSOLUTE DEMOCRACY",
+	"ra1k.gun.spear.desc":"M7 battle rifle in 6.8x51. Twenty rounds.\nHigh-pressure round, defeats armour at range.\nNew-issue, rare this deep in the Zone.",
 	"ra1k.gun.spear_m203.name":"§6M7 (M203)",
-	"ra1k.gun.spear_m203.desc":"DEMOCRACY GOES BOOM-BOOM",
+	"ra1k.gun.spear_m203.desc":"M7 with an M203 fitted.\n6.8x51 rifle plus a 40 mm launcher.\nFire mode swaps rifle and launcher.",
 	"ra1k.gun.ots12.name":"Ots-12 \"Tiss\"", 	
-	"ra1k.gun.ots12.desc":"Son of the AKS-74u and \"Groza\"",
+	"ra1k.gun.ots12.desc":"OTs-12 Tiss. A 9x39 carbine bred from\nthe AKS-74U and the Groza.\nShort, heavy-hitting, easy to hide.",
 	"ra1k.gun.rhino19.name":"9x19 Rhino Revolver",
-	"ra1k.gun.rhino19.desc":"Maybe you dont want to shoot with this rhino",
+	"ra1k.gun.rhino19.desc":"Chiappa Rhino in 9x19. Six rounds.\nLow bore axis, almost no muzzle flip.\nOdd to look at, easy to shoot.",
 	
 	
 	//2.0.6
 	"ra1k.gun.m870_obrez.name":"Sawed-off M870",
-	"ra1k.gun.m870_obrez.desc":"Hello from Counter Strike!",
+	"ra1k.gun.m870_obrez.desc":"Sawed-off Remington 870. Four shells.\nNo stock, no sights, no reach.\nPoint it at the door and wait.",
 	"ra1k.gun.r11_87.name":"Remington 11-87",
-	"ra1k.gun.r11_87.desc":"The choice of a professional killer",
+	"ra1k.gun.r11_87.desc":"Remington 11-87 semi-auto 12 gauge.\nSmooth, reliable, four shells.\nA professional's shotgun.",
 	"ra1k.gun.sw500.name":"S&W Model 500",
-	"ra1k.gun.sw500.desc":"The most powerful revolver in the world",
+	"ra1k.gun.sw500.desc":"S&W Model 500. .500 Magnum, five rounds.\nThe most powerful revolver made.\nYour wrist will remember every shot.",
 	"ra1k.gun.fort12.name":"Fort-12",
-	"ra1k.gun.fort12.desc":"Modern Ukrainian Makarov",
+	"ra1k.gun.fort12.desc":"Ukrainian Makarov, 9x18, twelve rounds.\nCheap, common, and it always fires.\nA rookie's first friend in the Zone.",
 	"ra1k.gun.sr_2m.name":"SR-2M \"Veresk\"",
-	"ra1k.gun.sr_2m.desc":"Power of AK in a SMG",
+	"ra1k.gun.sr_2m.desc":"SR-2M Veresk SMG in 9x21 Gyurza.\nArmour-piercing pistol round, high rate.\nSpecial-forces kit. Rare and wanted.",
 	"ra1k.gun.pm.name":"Makarov PM",
-	"ra1k.gun.pm.desc":"Soviet oficers pistol",
+	"ra1k.gun.pm.desc":"Soviet Makarov PM. 9x18, eight rounds.\nOld, weak, everywhere. Better than\na knife when the dogs come.",
 	"ra1k.gun.ak444.name":"AK-444 Marlin",
-	"ra1k.gun.ak444.desc":"The westornmost AK in this world",
+	"ra1k.gun.ak444.desc":".444 Marlin in a Kalashnikov frame.\nHits like a sledge, kicks like one too.\nMade for big things in close country.",
 	
 	
 	//v?.?.?	

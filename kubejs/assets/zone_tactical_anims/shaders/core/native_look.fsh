@@ -84,6 +84,7 @@ bool zta_scene(vec2 uv, out vec3 vp) {
 uniform mat4 ViewRotInv;            // view space -> world-aligned, camera-relative
 uniform vec4 LampSelf;              // origin (camera-relative), w = brightness
 uniform vec3 LampLook;
+uniform vec3 LampTint;              // 1.0.254 (Ward 12/15): headlamp colour (FlareShade.feed, ColorLights headlampColor)
 uniform vec4 LampCfg;               // range, angle, spill, intensity
 uniform vec4 LampP0; uniform vec4 LampP1; uniform vec4 LampP2; uniform vec4 LampP3;
 uniform vec4 LampD0; uniform vec4 LampD1; uniform vec4 LampD2; uniform vec4 LampD3;
@@ -125,7 +126,33 @@ vec3 zta_beams(vec3 c, vec2 uv) {
         acc += s;
     }
     acc *= len / float(N) * Beam.x * Beam.y;
-    return c + vec3(0.92, 0.96, 1.0) * clamp(acc, 0.0, 0.6) * (1.0 - c * 0.5);
+    return c + LampTint * clamp(acc, 0.0, 0.6) * (1.0 - c * 0.5);   // 1.0.254 (Ward 12/15): headlamp colour (was 0.92, 0.96, 1.0)
+}
+
+
+// --- 1.0.254 (Ward 12/15) road flares: a soft red halo round each flame. The light itself is real per-pixel light in the
+// terrain / entity / plant shaders now (FlareShade, u_ZtaFlare*), so the old screen-space relight (zta_flares) is gone.
+// Data from FlareShade (NativeLookFlareMixin): xyz = camera-relative, world-aligned; w = strength 0..1.
+uniform vec4 FlareP0; uniform vec4 FlareP1; uniform vec4 FlareP2; uniform vec4 FlareP3;
+uniform vec4 FlareCfg;   // x = reach (blocks), y = strength, z = your own flare in your hand (0..1), w = any lit (0/1)
+float zfl_halo(vec3 dir, float sceneD, vec4 fp) {
+    if (fp.w <= 0.0) return 0.0;
+    float t = dot(fp.xyz, dir);
+    if (t < 0.2 || t > sceneD + 0.4) return 0.0;   // behind you, or behind a wall
+    float r = length(fp.xyz - dir * t) / max(t, 1.0) * 6.0;   // angular size, so it reads the same near and far
+    return (exp(-r * r * 2.2) * 0.35 + exp(-r * r * 28.0) * 0.55) * fp.w;
+}
+vec3 zta_flareGlow(vec3 c, vec2 uv) {
+    if (FlareCfg.w < 0.5) return c;
+    vec3 vp;
+    bool hit = zta_scene(uv, vp);
+    vec3 wp = (ViewRotInv * vec4(vp, 0.0)).xyz;
+    float sd = hit ? length(wp) : 1e6;
+    if (g_hand) sd = 0.6;
+    vec3 dir = normalize(wp);
+    float h = zfl_halo(dir, sd, FlareP0) + zfl_halo(dir, sd, FlareP1) + zfl_halo(dir, sd, FlareP2) + zfl_halo(dir, sd, FlareP3);
+    h = clamp(h * FlareCfg.y, 0.0, 1.2);
+    return c + vec3(1.0, 0.18, 0.10) * h * (1.0 - c * 0.6);
 }
 
 // --- 0.93.9o light rays: worked out at quarter resolution (native_rays), blurred up here ---
@@ -837,6 +864,7 @@ void main() {
     c = zta_mist(c, texCoord);
     c = zta_rays(c, texCoord);
     c = zta_beams(c, texCoord);
+    c = zta_flareGlow(c, texCoord);   // 1.0.254
     if (BloomK.x > 0.0) {
         // 1.0.116: tent upsample (9 bilinear taps) instead of one stretched texel = no square blobs
         vec3 b = (zb_up(BloomA, texCoord) * 0.14 + zb_up(BloomB, texCoord) * 0.42 + zb_wide(BloomB, texCoord) * 1.85) * 0.85;   /* 12/15 override: core 0.22/0.55 -> 0.14/0.42, wide 1.7 -> 1.85 (softer, blurrier) */   /* 1.0.240: tight core down (0.45/0.9 -> 0.22/0.55), wide halo up (1.4 -> 1.7), all x0.85 */   /* 1.0.235: 1.1 -> 1.4 */   // 1.0.232: + wide blur layer (1.0.233: 0.8 -> 1.1)

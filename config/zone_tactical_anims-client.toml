@@ -75,10 +75,10 @@
 	#Field of view for the gun in first person (like STALKER's HUD FOV).
 	#70 = normal. Higher = gun looks smaller/further away, lower = bigger. Scopes are not affected.
 	#Range: 40.0 ~ 110.0
-	viewModelFov = 85.0
+	viewModelFov = 70.0
 	#Degrees the gun tilts down in first person when lowered (negative = up).
 	#Range: -60.0 ~ 60.0
-	lowerPitch = 18.0
+	lowerPitch = 10.0
 	#How far the gun drops in first person when lowered (negative = up).
 	#Range: -1.0 ~ 1.0
 	lowerDrop = 0.05
@@ -163,7 +163,7 @@
 	#Degrees the lowered gun is angled across your body (first AND third person).
 	#Positive = muzzle toward your left, negative = right, 0 = straight.
 	#Range: -60.0 ~ 60.0
-	lowerYaw = 20.0
+	lowerYaw = 35.0
 
 [visor]
 	#Camera effect while wearing a face-covering helmet in first person (looking through a visor).
@@ -681,7 +681,7 @@
 	#Options: stalker (muted, green shadows, warm grey highlights), tarkov (cold blue-grey, contrasty),
 	#vanilla_plus (light touch, close to normal colors), off.
 	#Cycle presets in game with the color grade key (F7 by default, Controls > Zone Tactical).
-	preset = "stalker"
+	preset = "vanilla_plus"
 	#How strong the grade is. 1.0 = full, 0.5 = half way between Elaris' look and the grade.
 	#Range: 0.0 ~ 1.0
 	strength = 1.0

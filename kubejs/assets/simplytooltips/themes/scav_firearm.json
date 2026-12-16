@@ -1,0 +1,29 @@
+{
+  "border": "0xFF8A8F86",
+  "borderInner": "0xFF3A3E3A",
+  "bgTop": "0xF0161A17",
+  "bgBottom": "0xF00C0E0C",
+  "name": "0xFFF0F0EA",
+  "badgeBg": "0xFF2B302B",
+  "badgeCutout": "0xFFD9D3B8",
+  "sectionHeader": "0xFFC9C3A4",
+  "body": "0xFFD6D6CF",
+  "separator": "0xFF4E544D",
+  "diamondFrame": "0xFF8A8F86",
+  "diamondFrameInner": "0xFF1A1E1A",
+  "footerDot": "0xFFB5A86A",
+  "stringColor": "0xFF9A9F96",
+  "frameColor": "0xFF6A706A",
+  "runeColor": "0xFFC9C3A4",
+  "slotFilled": "0xFFB5A86A",
+  "slotEmpty": "0xFF2A2E2A",
+  "hint": "0xFF9FA59C",
+  "motif": "iron",
+  "itemAnimStyle": "breathe",
+  "titleAnimStyle": "static",
+  "itemBorderShape": "square",
+  "textShadow": true,
+  "customTextKeys": [
+    "scavtt.footer.firearm"
+  ]
+}

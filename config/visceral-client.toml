@@ -80,7 +80,7 @@
 	#Hit feel: heavy hits you land or take freeze the bodies for a couple of
 	#frames and kick the camera toward the blow. 0 turns it off, 2 is twice as strong.
 	#Range: 0.0 ~ 2.0
-	hitFeelStrength = 1.0
+	hitFeelStrength = 0.0
 	#Cut flinch, with Half ragdoll on hits on: a strong cut throws the upper body limp for a moment (0.35-0.6 s) and
 	#it catches itself on its feet. How long, as a share: 1 = as tuned, 2 = twice as long, 0 = off.
 	#Range: 0.0 ~ 3.0
@@ -234,10 +234,10 @@
 	welcomeShown = true
 	#Internal: how many more times the hint by the crosshair says how to use a body (search, drag). 0: never.
 	#Range: 0 ~ 100
-	bodyHints = 5
+	bodyHints = 0
 	#Internal: how many more times the hint by the crosshair says how to open your eyes and struggle, lying down. 0: never.
 	#Range: 0 ~ 100
-	downHints = 3
+	downHints = 2
 	#Internal: the year the Halloween tip on how to turn Pinata mode on was last shown.
 	#Range: 0 ~ 9999
 	pinataTipYear = 0

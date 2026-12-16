@@ -1,0 +1,29 @@
+{
+  "border": "0xFFB08A3E",
+  "borderInner": "0xFF5A4520",
+  "bgTop": "0xF0161A17",
+  "bgBottom": "0xF00C0E0C",
+  "name": "0xFFF0F0EA",
+  "badgeBg": "0xFF2B302B",
+  "badgeCutout": "0xFFE8CC85",
+  "sectionHeader": "0xFFD9B566",
+  "body": "0xFFD6D6CF",
+  "separator": "0xFF4E544D",
+  "diamondFrame": "0xFFB08A3E",
+  "diamondFrameInner": "0xFF1A1E1A",
+  "footerDot": "0xFFD9B566",
+  "stringColor": "0xFF9A9F96",
+  "frameColor": "0xFF6A706A",
+  "runeColor": "0xFFD9B566",
+  "slotFilled": "0xFFD9B566",
+  "slotEmpty": "0xFF2A2E2A",
+  "hint": "0xFF9FA59C",
+  "motif": "rustic",
+  "itemAnimStyle": "breathe",
+  "titleAnimStyle": "static",
+  "itemBorderShape": "square",
+  "textShadow": true,
+  "customTextKeys": [
+    "scavtt.footer.ammo"
+  ]
+}
