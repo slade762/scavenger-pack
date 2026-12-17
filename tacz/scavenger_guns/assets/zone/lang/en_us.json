@@ -7,5 +7,7 @@
   "zone.attachment.armoury_light.desc": "Armoury-issue light. Shines where the gun points.",
   "zone.attachment.handguard_green_light": "§aCustom green handguard with AL-1 light",
   "zone.attachment.handguard_grey_light": "§7Custom tactical handguard with AL-1 light",
-  "zone.attachment.handguard_red_light": "§cCustom red handguard with AL-1 light"
+  "zone.attachment.handguard_red_light": "§cCustom red handguard with AL-1 light",
+  "zone.gun.m700_raven.name": "Raven Black",
+  "zone.gun.m700_raven.desc": "Dunaev's own rifle, blacked out for you.\nRemington 700 in .30-06, bolt action.\nMade for Dmitro."
 }

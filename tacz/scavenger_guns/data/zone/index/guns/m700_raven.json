@@ -1,0 +1,8 @@
+{
+  "name": "zone.gun.m700_raven.name",
+  "display": "zone:m700_raven_display",
+  "data": "tacz:m700_data",
+  "tooltip": "zone.gun.m700_raven.desc",
+  "type": "sniper",
+  "sort": 3
+}
