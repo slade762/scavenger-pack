@@ -1,0 +1,7 @@
+#zta AR visors (1.0.254). exoHelmets = item ids that carry AR v2 (combat layer). oreScan = all | exposed | off. Live after a game restart.
+#Tue Dec 15 11:47:17 PST 2026
+gogglesBatteryTicks=180000
+exoHelmets=anomalyzone\:tishina_helmet,anomalyzone\:experiment_n83_helmet,anomalyzone\:k105a_helmet,anomalyzone\:shepot_helmet,itz\:exo_bulat_helmet,itz\:exo_berill_helmet,itz\:exo_corundum_helmet,itz\:exo_marauder_helmet,anomalyzone\:scientific_helmet,anomalyzone\:paladin_helmet,anomalyzone\:ten_helmet
+scanGoggles=32
+scanExo=48
+oreScan=all

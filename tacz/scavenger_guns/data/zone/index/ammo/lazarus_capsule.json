@@ -1,0 +1,6 @@
+{
+  "name": "zone.ammo.lazarus_capsule.name",
+  "display": "zone:lazarus_capsule_display",
+  "stack_size": 40,
+  "sort": 90
+}

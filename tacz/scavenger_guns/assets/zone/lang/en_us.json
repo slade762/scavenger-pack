@@ -9,5 +9,8 @@
   "zone.attachment.handguard_grey_light": "§7Custom tactical handguard with AL-1 light",
   "zone.attachment.handguard_red_light": "§cCustom red handguard with AL-1 light",
   "zone.gun.m700_raven.name": "Raven Black",
-  "zone.gun.m700_raven.desc": "Dunaev's own rifle, blacked out for you.\nRemington 700 in .30-06, bolt action.\nMade for Dmitro."
+  "zone.gun.m700_raven.desc": "Dunaev's own rifle, blacked out for you.\nRemington 700 in .30-06, bolt action.\nMade for Dmitro.",
+  "zone.gun.lazarus_emitter.name": "Lazarus Emitter",
+  "zone.gun.lazarus_emitter.desc": "Lyubek-era field medic rig. It hums when it finds someone to save.\nHold fire on an ally: heal beam.\nAim: group pulse (30 rounds).\nOne capsule fills all 100 rounds.",
+  "zone.ammo.lazarus_capsule.name": "Lazarus Capsule"
 }

@@ -1,1 +1,2 @@
 SCAVENGER Guns (namespace zone) by Slade. Raven Black = zone:m107_raven, a black M107 that reuses TaCZ's m107 model, animations, sounds and data (tacz:m107_data).
+Lazarus Emitter = zone:lazarus_emitter (12/17), the Medi Gun: own model on the tacz:m4a1 skeleton (uses tacz:m4a1 animations/state machine, soft shoot anim), ammo zone:lazarus_capsule (100-round magazine). Behaviour (beam heal, aim = group pulse, one capsule = full magazine) comes from the SCAVENGER mod 0.5.1+.

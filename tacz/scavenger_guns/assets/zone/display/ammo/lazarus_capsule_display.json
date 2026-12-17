@@ -1,0 +1,25 @@
+{
+  "model": "zone:ammo/lazarus_capsule",
+  "texture": "zone:ammo/uv/lazarus_capsule",
+  "slot": "zone:ammo/slot/lazarus_capsule",
+  "tracer_color": "#FFA030",
+  "transform": {
+    "scale": {
+      "thirdperson": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "ground": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "fixed": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    }
+  }
+}

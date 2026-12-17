@@ -237,7 +237,7 @@
 	bodyHints = 0
 	#Internal: how many more times the hint by the crosshair says how to open your eyes and struggle, lying down. 0: never.
 	#Range: 0 ~ 100
-	downHints = 1
+	downHints = 0
 	#Internal: the year the Halloween tip on how to turn Pinata mode on was last shown.
 	#Range: 0 ~ 9999
 	pinataTipYear = 0

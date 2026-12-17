@@ -1,0 +1,8 @@
+{
+  "name": "zone.gun.lazarus_emitter.name",
+  "display": "zone:lazarus_emitter_display",
+  "data": "zone:lazarus_emitter_data",
+  "tooltip": "zone.gun.lazarus_emitter.desc",
+  "type": "rifle",
+  "sort": 90
+}
