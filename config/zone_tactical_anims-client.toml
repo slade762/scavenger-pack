@@ -738,7 +738,7 @@
 
 [helmetOnBack]
 	#0.86.1: OFF by default (players did not like it). 0.84: a helmet taken off with the hide key hangs on your back / backpack (third person, other players) instead of vanishing.
-	enabled = false
+	enabled = true
 	#Out from the spine with no backpack.
 	#Range: -1.0 ~ 2.0
 	z = 0.16
@@ -1031,7 +1031,7 @@
 	#1.0.100: performance mode for slower PCs. Keeps the headlamps (lit ground, walls, plants, players and mobs,
 	#the visible beam), darker nights, the colour grade and the Zone FX. Turns off the costly parts: sun shadows
 	#(and light rays, entity shadows), haze, ground mist, bloom, reflections, steadyDistance, anti-aliasing, fog blur.
-	performanceMode = false
+	performanceMode = true
 	#1.0.106: keep your hand and gun as the native look drew them, even when another mod (Let There Be Atmosphere's
 	#colour grade, bloom, outlines) paints over the finished frame afterwards. The world keeps those effects.
 	#1.0.109: the native look takes your hand/gun from the copy made right after the hand pass. On by default (Ward confirmed 12/06 15:46).
