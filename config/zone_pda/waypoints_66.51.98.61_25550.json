@@ -1,4 +1,13 @@
 {
   "xaeroImported": true,
-  "points": []
+  "points": [
+    {
+      "name": "m",
+      "x": -523,
+      "y": -64,
+      "z": -63,
+      "colour": -2056128,
+      "world": true
+    }
+  ]
 }

@@ -336,6 +336,20 @@ float fogDistance(vec3 pos, int shape) {
     return max(length(pos.xz), abs(pos.y));
 }
 
+// --- 1.0.272 (Ward 12/17) moving lights (Sodium Dynamic Lights: belt/held lanterns, torches) ---
+// applied to this override by hand 12/17 21:0x: zta skips shaders that already carry its headlamp code (zta_kjPos)
+uniform int u_ZtaDynCount;
+uniform vec4 u_ZtaDynP[8];       // xyz = relative to the camera, w = luminance (0..15)
+float zta_dynLevel(vec3 pos) {
+    float lv = 0.0;
+    for (int i = 0; i < 8; i++) {
+        if (i >= u_ZtaDynCount) break;
+        vec4 dp = u_ZtaDynP[i];
+        lv = max(lv, dp.w * (1.0 - length(dp.xyz - pos) / 7.75));
+    }
+    return lv;
+}
+
 void main() {
     // UV0.x = f + 2 * (0 / 1 = left / right edge of the sheet) + 4 * tuft texture region (0 = untextured: imposters, stylized blades)
     float tuftRegion = floor(UV0.x * 0.25);
@@ -658,7 +672,12 @@ void main() {
     p.y = rootY + u * cos(a);
 // @@WIND_END@@
 
-    vec4 light = texture(Sampler2, clamp(vec2(UV2 & 255) / 256.0, vec2(0.5 / 16.0), vec2(15.5 / 16.0)));
+    vec2 zta_luv = vec2(UV2 & 255);
+    if (u_ZtaDynCount > 0) {
+        vec3 zta_dynPos = transpose(mat3(ModelViewMat)) * (ModelViewMat * vec4(p, 1.0)).xyz;   // camera-relative, world-aligned
+        zta_luv.x = max(zta_luv.x, clamp(zta_dynLevel(zta_dynPos), 0.0, 15.0) * 16.0);
+    }
+    vec4 light = texture(Sampler2, clamp(zta_luv / 256.0, vec2(0.5 / 16.0), vec2(15.5 / 16.0)));
     vec3 baseCol = Color.rgb * sheenMul * (tuftRegion > 0.5 ? TUFT_SMAX : 1.0);   // textured tufts: the texture holds shade / TUFT_SMAX
     // wet grass (rain, then it dries slowly): a little darker and a touch more saturated
     baseCol *= vec3(1.0) - clamp(StyleParams.x, 0.0, 1.0) * vec3(0.17, 0.12, 0.16);
