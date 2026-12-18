@@ -1,0 +1,952 @@
+
+[server]
+	#Send precise hit data to clients that have the mod.
+	sendImpacts = true
+	#Big hits knock mobs down for real: they stop, lie where the hit threw them (low hitbox),
+	#take hits there, and get up from that spot. Players, bosses and fliers are never knocked down.
+	knockdowns = true
+	#Hit strength needed to knock a mob down (a strong sword crit or a rifle round is about 5.5,
+	#a sniper round or a close explosion 7+).
+	#Range: 1.0 ~ 100.0
+	knockdownThreshold = 5.0
+	#Round 75: players have a knock-down threshold of their own (playerKnockdownThreshold), so they can be
+	#harder (or easier) to floor than mobs. Off: players go by knockdownThreshold as mobs do.
+	playerKnockdownOwnThreshold = false
+	#Hit strength needed to knock a player down, with playerKnockdownOwnThreshold on (mobs: knockdownThreshold).
+	#A blast needs 0.6 of it, as for mobs.
+	#Range: 1.0 ~ 100.0
+	playerKnockdownThreshold = 8.0
+	#Stun length for a hit just over the threshold.
+	#Range: 0.25 ~ 30.0
+	knockdownMinSeconds = 1.5
+	#Stun length for a much stronger hit.
+	#Range: 0.25 ~ 30.0
+	knockdownMaxSeconds = 3.0
+	#Round 77: a kicking mod's (Kick!) jump-kick or dropkick, or a strong kick (see kickStrongDamage), throws what it
+	#struck down as a ragdoll along the kick, as hard as the kick was strong (armour takes a little off; a body far too
+	#heavy for it stays up). A plain kick on the ground hits as any blow. Nothing changes without such a mod.
+	kickRagdolls = true
+	#How hard a floored kick throws (1: a dropkick sends a zombie about three blocks).
+	#Range: 0.1 ~ 5.0
+	kickRagdollStrength = 1.0
+	#A kick on the ground dealing at least this much (before armour: a charged kick) floors as a jump-kick does.
+	#Range: 1.0 ~ 100.0
+	kickStrongDamage = 6.0
+	#How long sleep lasts, mobs and players alike: darts and sleeping arrows put them down as a limp ragdoll for this
+	#long. A hard hit wakes them early.
+	#Range: 5.0 ~ 600.0
+	sleepSeconds = 60.0
+	#A hard blunt blow to the head (a fist, a club, a hammer, a mace) knocks a mob out cold: it lies limp, does
+	#nothing, and comes round after a while. Bosses never.
+	headKnockOuts = true
+	#Blow strength needed on the head to knock out a zombie-sized mob at full health (a full iron-shovel swing
+	#is about 4.5, a heavy mace 8+). Bigger and tougher mobs need more, hurt ones less. Twice this always knocks out.
+	#Range: 1.0 ~ 100.0
+	knockOutForce = 6.0
+	#How long a knock-out lasts for a blow just strong enough.
+	#Range: 1.0 ~ 600.0
+	knockOutMinSeconds = 10.0
+	#How long a knock-out lasts for a much stronger blow (three times the strength needed).
+	#Range: 1.0 ~ 600.0
+	knockOutMaxSeconds = 60.0
+	#Players can be knocked out by a blunt blow to the head too, by the same rule.
+	knockOutPlayers = false
+	#A player lying down mashes a key (jump) to come round sooner: the share of the time left each press takes off.
+	#0: no struggling.
+	#Range: 0.0 ~ 0.25
+	struggleShare = 0.02
+	#The most struggling can take off a sleep, knockout or knockdown, as a share of its whole length.
+	#Range: 0.0 ~ 0.9
+	struggleCap = 0.5
+	#Extra hit strength toward a knockdown when the legs are hit (takes their footing).
+	#Range: 0.0 ~ 20.0
+	legKnockdownBonus = 1.5
+	#Badly hurt mobs become living ragdolls that drag themselves at you: a lost leg or very low
+	#health for good, a big blast or a crushing torso hit for a while.
+	crippling = true
+	#A big slime or magma cube killed does not blow up: its small ones stay trapped in the dead body for a few
+	#seconds, then tear it into chunks and get out. Off: they split out at once.
+	slimeBrood = true
+	#Slimes are soft: a fall from very high, being thrown hard into something, a big blast or any high force
+	#bursts a slime or magma cube into many pieces of itself, and the small ones inside come out alive or not by the force.
+	slimeBurst = true
+	#The force that bursts a slime, in blocks per second: thrown into a wall this fast. A blast counts 1.2 for
+	#each point of its damage, an anvil 1, a melee blow 0.4. Twice this and the small ones inside do not survive.
+	#Range: 1.0 ~ 200.0
+	slimeBurstForce = 16.0
+	#A fall of this many blocks bursts a slime, at the force above. 0: falls never do.
+	#Range: 0.0 ~ 500.0
+	slimeBurstFall = 20.0
+	#A healing potion (used on the corpse, or splashed by it) brings a dead mob back whole, as long as
+	#its corpse still has its head.
+	revive = true
+	#Reanimation agent on a dead body raises that very body again: its own kind (a villager stays a villager, a
+	#player's body keeps their skin), its look, gear and the wounds it died with, as a rotting, hostile, slower version of itself
+	#that burns in daylight. Off: it rises as a plain zombie (a zombie villager, a zombified piglin...) as before.
+	reanimateSameBody = true
+	#A huge sword or axe blow, or cuts adding up at about the same height (iron or better), cut a mob clean in two (and kill it).
+	halving = true
+	#Creatures are made of different stuff (flesh, bone, metal, slime...): how hard each kind of hit is on
+	#them, whether they bleed, feel pain or go down to crawl, and what kills them (an iron golem lives on
+	#without arms and legs; its body and head are what count). Data packs can change it
+	#(visceral_materials, visceral_creatures). Off: everything is flesh.
+	materials = true
+	#Players are knocked down too (survival): a blast or a big blow throws them as a ragdoll, they can't
+	#move while down, then get up.
+	playerKnockdowns = true
+	#Players may go ragdoll at will (the Ragdoll key, unbound at first): they lie as a ragdoll, as when knocked down,
+	#until they press it again or move once landed. Never riding, in bed, in water or lava, gliding or dying.
+	selfRagdoll = true
+	#Sneak and hold use with an empty hand on a living mob to grab it; lift it or yank it and it goes down as a
+	#ragdoll in your hand. Small mobs need no help; Strength I takes medium ones (zombies, villagers,
+	#players with PvP on), II heavy ones (cows, horses), III nearly anything. Size is the hitbox and its weight.
+	mobGrabbing = true
+	#A living mob flying faster than this (blocks per second, sideways and up) goes down as a ragdoll: thrown,
+	#knocked flying, launched by a blast. Never below 1.6x the mob's own top speed (a galloping horse is not
+	#flying). Riders, mounts, fliers and swimmers never count. 0 = off.
+	#Range: 0.0 ~ 200.0
+	flingSpeed = 12.0
+	#A mob that hits the ground faster than this (blocks per second, about an 8 block fall at 20) goes down
+	#as a ragdoll where it lands. Falling itself never floors anything. A landing that hurts badly (3 hearts)
+	#floors mobs and players whatever this says. 0 = only that.
+	#Range: 0.0 ~ 200.0
+	fallFlingSpeed = 20.0
+	#Weight in a fall: a heavy mob's own fall hurts it more (an elephant's more than a zombie's, a small mob's
+	#less), the ground takes a blow by its mass, and a mob or a knocked-down body landing hard on another mob
+	#hurts it and knocks it down, by their weights and how fast it came down. Only a real fall counts.
+	heavyFalls = true
+	#A flying body (thrown, pushed, knocked flying, launched by a shot or a blast, a dead one too) runs into the
+	#mobs and players in its way: by their weights and how fast it was going, a heavy, fast body knocks a light
+	#mob down and a light or slow one barely nudges it, and the body loses what it gave. Never a chain.
+	bodyImpacts = true
+	#A blow into the skull that reaches the brain kills outright (bullets, arrows, a heavy axe, blade or spear
+	#blow), whatever health is left, and the head stays mostly whole. How much a head bursts goes by the blow's
+	#own force, not by the head damage multiplier.
+	brainShots = true
+	#Brain shots kill players too (needs playerInjuries on).
+	brainShotsOnPlayers = true
+	#Force a blow needs to reach the brain, as a share of the usual (bullet 4, arrow or spear 6, axe 7,
+	#sword 10; a melee blow also needs 60% of the mob's health): lower = deadlier headshots.
+	#Range: 0.1 ~ 10.0
+	brainShotForce = 1.0
+	#How much longer the zombie family lasts, as a multiplier on its health (1.25: a zombie has 25 health; 1: as in
+	#vanilla). Every way of hurting it counts for less alike, and its limbs hold a little longer. Heads work as on any mob.
+	#Zombies, husks, drowned, zombie villagers, zombified piglins, zoglins and modded undead of flesh.
+	#Range: 1.0 ~ 5.0
+	zombieToughness = 1.25
+	#Worn armour turns bullets and blows it is strong enough for (sparks, a bruise), and breaks under blows
+	#far beyond its strength. Netherite never wears out or breaks.
+	armourDeflects = false
+	#A shield in hand (the game's or any mod's) stops an arrow, a blade or a blow that strikes it where it is
+	#drawn, raised or not: it wears as blocking wears it and shows dents and holes. A hard round can go through a
+	#wooden one. Off: only a raised shield blocks, as in the game.
+	passiveShields = true
+	#How worn armour works (with armourDeflects on). SIMPLE: the game's own armour against every blow, and a bullet
+	#on a part covered by diamond or netherite (or a modded piece with armour toughness 2 or more) glances off with a
+	#spark. DETAILED: armour is hit where it is struck, wears holes and dents, and answers each blow by its
+	#material. In both, an aimed blow or a shot on a spot no worn piece covers (a hand, a forearm, the face) gets no armour.
+	#Allowed Values: SIMPLE, DETAILED
+	armourMode = "DETAILED"
+	#How readily shots and blows go through worn armour (with armourDeflects on), as a multiplier on their
+	#piercing power. A blow goes through a piece when its power (its damage, by its kind: a bullet most, then an arrow
+	#or a stab, a cut, a blunt blow least; a gun's armour-piercing adds to it) is past what the piece holds (leather
+	#little, then iron, diamond, netherite most; less as it wears). Through, it holes the piece where it struck and the
+	#rest of it, less what the piece took, wounds the body under it; short of it, nothing of it reaches the body.
+	#1: leather gives to almost any gun, iron to strong ones, diamond to the heaviest, netherite rarely. 0: nothing pierces.
+	#Range: 0.0 ~ 10.0
+	armourPiercing = 1.0
+	#Armour that should count as another material, as "item_id=tier" (tiers: leather, iron, diamond, netherite).
+	#Modded armour is otherwise judged by its protection.
+	armourTiers = []
+	#A carved pumpkin or jack o'lantern worn on the head is a head of its own: blows cut into it where they land,
+	#the face shows through the holes, and what is left falls off once most of it is gone;
+	#in the season some zombies and skeletons spawn wearing one (OFF, AUTO = in the Halloween season, 24 Oct - 2 Nov, ON).
+	#Allowed Values: OFF, AUTO, ON
+	pumpkinHeads = "AUTO"
+	#Zombies, husks, drowned and zombie villagers won't stay down: legless ones keep crawling at you, a
+	#killing blow to the head takes only the head (they fight on without it), and a cut-off arm now and then
+	#crawls away on its own (OFF, AUTO = in the season, ON). Off unless you turn it on.
+	#Allowed Values: OFF, AUTO, ON
+	restlessUndead = "OFF"
+	#Left-click a pumpkin with a sword or shears to carve it where you strike (sneak to break it instead);
+	#right-click it with a torch to light it. It keeps its carving when broken (OFF, AUTO = in the season, ON).
+	#Allowed Values: OFF, AUTO, ON
+	pumpkinCarving = "AUTO"
+	#Stream-safe candy instead of blood: hits throw sweets and confetti, and a mob blown apart pops and drops a few to eat
+	#(OFF, AUTO = in the Halloween season, 24 Oct - 2 Nov, ON). Off unless you turn it on.
+	#Allowed Values: OFF, AUTO, ON
+	pinata = "OFF"
+	#When a player dies, what they carried stays with their body (right-click the body to go
+	#through it); once the body is gone, a small bag lies there instead. Off: things drop as usual.
+	lootBags = true
+	#How long a loot bag lasts, contents and all (dropped items last 300).
+	#Range: 10 ~ 86400
+	lootBagSeconds = 300
+	#Mobs that carry gear keep it with their body as players do (right-click the body to search it): what they
+	#wore or held, and their own inventory (a villager's, a Recruits recruit's). Whatever a mob visibly holds or wears
+	#goes into its body every time, whatever the game's drop chance (what the body cannot hold drops); only Curse of
+	#Vanishing and doMobLoot false take it away. Mobs that carry nothing drop as usual, and a mob dying over a hopper (a
+	#farm), a boss, or a mob Visceral leaves alone keeps the game's own drop odds. When the bag's time is up, what is
+	#still in it drops. Nothing is ever dropped twice. Off: mobs drop as usual (the game's own drop odds).
+	mobLootBags = true
+	#A mob whose body keeps its gear (mobLootBags) keeps its ordinary drops there too (rotten flesh, bones,
+	#other mods' extra drops). Off: only its gear stays in the body, the rest drops as usual.
+	mobBodyLoot = true
+	#A lethal blow leaves a player dying, not dead: a ragdoll on the ground, eyes closing, no death message or
+	#drops yet. Another player can bring them back (healing potion, life or adrenaline syringe, /visceral revive)
+	#until they choose to respawn or leave, which makes the death real. The void, /kill and lava still kill at once.
+	downedState = true
+	#Dying in single player too: with no one else in the world only /visceral revive can bring you back, so by
+	#default you die as ever there.
+	downedAlone = false
+	#A dying player bleeds out (dies for real) after this many seconds, the dying screen counting down. 0 is off:
+	#they lie dying until they choose, or someone comes.
+	#Range: 0 ~ 3600
+	bleedOutSeconds = 0
+	#Epic Fight: flip which way sideways combo swings push mobs, if they look reversed.
+	invertEpicFightSides = false
+	#Mobs Visceral leaves alone, as the game and their own mod have them: no ragdoll or body, no gore or wounds,
+	#no hit regions, no limb damage or bleeding, no knockdowns, and their loot drops as it always did. Entity ids
+	#("minecraft:pig") or a whole mod ("iceandfire:*"). Empty: Visceral takes on every mob. Mobs that keep a
+	#dead body of their own (Ice and Fire's dragons) are left that body by themselves; list them here if they
+	#still misbehave. Vehicles and machines (a cart, a ship, a catapult) can be listed here too.
+	mobBlacklist = []
+	#Vehicles, siege engines, machines and objects from any mod are left alone as listed mobs are (no ragdoll, gore,
+	#wounds or hit regions): anything tagged visceral:no_ragdoll, and a living entity named like one (a catapult, a
+	#ballista, a cannon, a turret, an airship, a cart) that is not a creature by its name or class. Golems, robots and
+	#other mechanical-looking creatures are never taken for machines. Off: only mobBlacklist decides.
+	machinesLeftAlone = true
+	#Entities never taken for machines, though their name or tag says so, as mobBlacklist takes them: entity ids
+	#("somemod:cannon_crab") or a whole mod ("somemod:*").
+	notMachines = []
+	#Everyone on this server plays with its settings: the [clientLook] values below stand in for each player's
+	#own gore, blood, wounds, organs, spray, fade, ragdoll limits, reactions, hit feel and death camera while they are on it,
+	#shown locked in their menu ("Set by the server admin"). Hosting a world to LAN, the host's own settings are what
+	#the others get. Their own values come back when they leave, and their file is never changed. What is only theirs
+	#(HUD and layout, keys, sound, performance, accessibility, screen splatter, blood quality, their own blood colour, debug)
+	#is never forced. On by default since round 46 (a config file from before keeps what it says). Off: each player chooses.
+	forceClientSettings = true
+
+[damage]
+	#Where a hit lands changes its damage (headshots hurt more, limbs less).
+	bodyPartDamage = true
+	#Also apply body-part damage when players are hit.
+	bodyPartDamageOnPlayers = true
+	#Damage multiplier for headshots with bows, crossbows and thrown tridents.
+	#Range: 0.1 ~ 10.0
+	headMultiplier = 2.0
+	#Damage multiplier for melee hits to the head.
+	#Range: 0.1 ~ 10.0
+	meleeHeadMultiplier = 1.6
+	#A blow to the head that only goes through the face (a cheek, the jaw, a glance off the side) and never
+	#into the skull: it takes this share of the head multipliers above (never less than a body blow), and it
+	#cannot reach the brain. 1: the whole head counts as before.
+	#Range: 0.1 ~ 1.0
+	faceHitShare = 0.5
+	#Extra headshot multiplier for gun-mod hits (TaCZ etc.), on top of the gun's own headshot bonus.
+	#Range: 0.1 ~ 10.0
+	gunHeadMultiplier = 1.5
+	#Damage multiplier for arm and leg hits.
+	#Range: 0.1 ~ 10.0
+	limbMultiplier = 0.1
+	#Damage multiplier for hits to the body (torso).
+	#Range: 0.1 ~ 10.0
+	torsoMultiplier = 0.28
+	#Damage multiplier for gunshots to the body (torso): TaCZ and other gun mods' bullets, and any
+	#projectile as fast as a bullet. Used for them in place of torsoMultiplier; melee, arrows and the rest keep that.
+	#Range: 0.01 ~ 10.0
+	gunTorsoMultiplier = 0.18
+	#How much more it takes to kill a mob: ordinary damage costs it this many times less health (2: about twice
+	#the blows), so it lives through more hits and carries more wounds. Instant kills stay instant (a brain hit,
+	#a head broken or cut off, a body cut in two, a frozen body shattered). Wounds, limbs coming off, blood and
+	#knockdowns go by the blow as dealt. Bleeding costs less in the same way. 1: as before.
+	#Range: 1.0 ~ 20.0
+	sustain = 1.0
+	#The same for players (1: as before; sustain above never touches players).
+	#Range: 1.0 ~ 20.0
+	playerSustain = 1.0
+	#Players heal at one steady pace: half a heart every 4 seconds while their food bar is nearly full.
+	#No quick healing burst after eating (the game's own, which uses the food's saturation), and no extra
+	#healing on Peaceful. false: as the game has it.
+	slowPlayerHealing = true
+	#Round 75: a player's wounds need treating: their hurt body parts and hurt legs no longer mend by themselves
+	#or as food heals them, only with a bandage, a mending syringe or other healing (a healing potion, a
+	#golden apple). Dying still resets everything. Off: they mend with time and health, as before.
+	woundsNeedTreatment = false
+	#How much more it takes to kill the undead (zombies, skeletons, any mob the game calls undead), on top of
+	#sustain: ordinary damage costs them this many times less health, and unlike sustain it covers the head too: a
+	#brain hit or a head wound needs this many times the force (2: a headshot that kills a living mob leaves a zombie
+	#standing). Beheading, a body cut in two or blown apart still kill at once. 1: as before.
+	#Range: 1.0 ~ 5.0
+	undeadSustain = 1.0
+	#A mob's arrow or bolt that strikes another mob costs it what the same arrow from a player's full draw would
+	#(the game looses mobs' arrows at about half a full draw's speed, so they cost half). Arrows at players stay
+	#as the game and its difficulty have them.
+	mobShotsFullDraw = true
+	#Recruits takes about half of every blow a recruit is dealt by anyone but a player (another recruit, a
+	#zombie, a skeleton's arrow): it is taken whole, as a player's blow is. Off: as Recruits has it.
+	recruitsFullBlows = true
+	#Players get hurt like mobs: bleeding wounds, lost arms (that hand cannot hold anything) and
+	#lost legs (crawling). A mending syringe regrows limbs; dying resets everything.
+	playerInjuries = true
+	#A player whose legs are badly hurt (one shot through, or both hard hit) goes down and crawls like a
+	#crippled zombie: slowly, no sprint or jump, still fighting. Up again once the legs heal (healing, mending,
+	#bandages).
+	playerLegCrawl = true
+	#How much harder a mob's high fall hits than the game's one point a block past the safe three: the fall's
+	#damage is multiplied by 1 + this x the blocks past three. 0.05: a zombie takes about 2 from 5 blocks, 9 from
+	#10, 31 from 20 (dead) and 105 from 40. 0: as the game has it. 1 to 3 blocks stay harmless.
+	#Range: 0.0 ~ 1.0
+	fallDamageCurve = 0.05
+	#The same for players, gentler: 0.01 takes about 2 from 5 blocks, 7.5 from 10, 20 from 20 and 51 from
+	#40 (the game: 2, 7, 17, 37). 0: as the game has it.
+	#Range: 0.0 ~ 1.0
+	playerFallDamageCurve = 0.01
+	#A hard landing (a mob or a player on their feet, a body down or thrown, a dead one) wounds the part that
+	#struck the ground first: the feet from a standing fall, the back or the head from a tumbling one. It bleeds
+	#there and onto the ground, and from high up flesh is thrown out of it (with gibs on). A thud and a crack by
+	#how hard. Nothing comes off unless limb loss or dismemberment is on.
+	fallGore = true
+
+[bleeding]
+	#Cuts, stabs and gunshots make mobs bleed: they slowly lose health until the wound clots.
+	bleeding = true
+	#Health per second lost per point of wounding damage (a 10-damage wound bleeds 0.5/s).
+	#Range: 0.0 ~ 2.0
+	bleedRate = 0.036
+	#Most health per second a mob can bleed, all wounds together.
+	#Range: 0.0 ~ 40.0
+	bleedMaxPerSecond = 2.0
+	#Seconds for an ordinary wound to stop bleeding.
+	#Range: 1 ~ 3600
+	clotSeconds = 14
+	#A wound dealing at least this fraction of the mob's max health never clots: it bleeds out.
+	#Range: 0.0 ~ 10.0
+	deepWound = 0.4
+	#Hurt mobs heal by themselves: this share of their most health a minute (0.2 = a fifth), once nothing
+	#has hurt them for 10 seconds and no wound of theirs bleeds. Their wounds close and their hurt legs mend as they
+	#heal (lost limbs only grow back with mending). 0: they never do, as in vanilla. Players heal by food as before.
+	#Range: 0.0 ~ 1.0
+	mobHealing = 0.2
+
+[weapons]
+	#Weapons the mod reads wrong, set to cut, chop, stab or bruise. Entries are "key=kind", where the key is
+	#an item ("modid:item"), an item tag ("#modid:tag") or an Epic Fight weapon category ("category:hammer").
+	#Example: ["somemod:war_hammer=bruise", "#somemod:spears=stab", "category:scythe=chop"]. Items win over categories.
+	weaponOverrides = []
+	#LesRaisins Tactical Equipements (lrtactical): how each of its melee weapons wounds. All of them are the one item
+	#lrtactical:melee; the weapon is its melee id (lrtactical:dagger, or a gun pack's own). Entries are "meleeId=kind", the kind
+	#cut, chop, stab or bruise, or a blunt head (round, spiked, flanged, club, hammer). "somepack:*=cut" sets a whole pack.
+	#A weapon not listed goes by the words in its id (knife cuts, machete chops, baton bruises, bayonet stabs).
+	lrtacticalWeapons = ["lrtactical:dagger=cut", "lrtactical:karambit=cut", "lrtactical:baseball_bat=club"]
+	#Words that make a weapon blunt (it bruises and crushes, knocks down, and never cuts clean), found anywhere in
+	#its item id ("iron_heavywarhammer"), its class, its tags, or its Epic Fight or Better Combat category. weaponOverrides
+	#wins over this list. Empty: only the built-in rules (the item's class and what the classifier makes of it).
+	bluntWeaponWords = ["hammer", "mace", "maul", "club", "flail", "morningstar", "morgenstern", "cudgel", "bludgeon", "mallet", "sledge", "kanabo", "tetsubo", "truncheon"]
+	#Blunt weapons (hammers, maces, clubs, from any mod) push the way they are swung, not where you look: the part
+	#struck and the whole mob are shoved and twisted along the swing, harder the heavier the weapon (its damage and
+	#slowness) and the fuller the swing. Spiked heads puncture and bleed; smooth heads stagger and floor more.
+	#Off: a blunt blow pushes as any other.
+	bluntWeapons = true
+	#How hard blunt weapons shove (1 = as tuned, 0 = no more than any blow).
+	#Range: 0.0 ~ 3.0
+	bluntPush = 1.0
+	#How much of a blunt weapon's shove and twist a boss takes (0 = none of it, 1 = as a mob its size).
+	#Range: 0.0 ~ 1.0
+	bluntBossPush = 0.3
+	#Blunt weapons the mod reads wrong, with their head and (optionally) weight. Entries are "key=head" or
+	#"key=head:weight", where the key is an item ("modid:item"), an item tag ("#modid:tag") or a combat mod's category
+	#("category:mace"), the head is round, spiked, flanged, club or hammer (or blunt: the shape left to the mod), and the
+	#weight is 0.3 to 3 (a sword's numbers are 1). Example: ["wom:blackstar=spiked:2.2", "#somemod:maces=flanged"].
+	#Items win over tags, tags over categories. The item tags visceral:weapons/blunt_spiked (and blunt_round, blunt_flanged,
+	#blunt_club, blunt_hammer, blunt, edged, chopping, pointed, heavy, light) do the same from a datapack.
+	#/visceral weapon tells how the item in your hand is read, and why.
+	weaponHeads = []
+	#Under Epic Fight, a heavy blunt weapon carries the mob it strikes along with the head for the blow's contact
+	#frames (the way the weapon really moves), instead of Epic Fight's straight push away from you. Bosses and big mobs
+	#much less. Off: Epic Fight's own push.
+	bluntCarry = true
+	#wood: how clean its edge cuts, 0 (chewing, ragged) to 1 (razor, thin and straight).
+	#Range: 0.0 ~ 1.0
+	woodEdge = 0.15
+	#wood: how deep its cuts go, against an iron blade's (1). Wood 0.3 (nicks), stone 0.55,
+	#gold 0.45, iron 1, diamond 1.3, netherite 1.5. Under 1 it never cuts clean through.
+	#Range: 0.1 ~ 8.0
+	woodPower = 0.30000001192092896
+	#stone: how clean its edge cuts, 0 (chewing, ragged) to 1 (razor, thin and straight).
+	#Range: 0.0 ~ 1.0
+	stoneEdge = 0.3
+	#stone: how deep its cuts go, against an iron blade's (1). Wood 0.3 (nicks), stone 0.55,
+	#gold 0.45, iron 1, diamond 1.3, netherite 1.5. Under 1 it never cuts clean through.
+	#Range: 0.1 ~ 8.0
+	stonePower = 0.550000011920929
+	#gold: how clean its edge cuts, 0 (chewing, ragged) to 1 (razor, thin and straight).
+	#Range: 0.0 ~ 1.0
+	goldEdge = 0.3
+	#gold: how deep its cuts go, against an iron blade's (1). Wood 0.3 (nicks), stone 0.55,
+	#gold 0.45, iron 1, diamond 1.3, netherite 1.5. Under 1 it never cuts clean through.
+	#Range: 0.1 ~ 8.0
+	goldPower = 0.44999998807907104
+	#iron: how clean its edge cuts, 0 (chewing, ragged) to 1 (razor, thin and straight).
+	#Range: 0.0 ~ 1.0
+	ironEdge = 0.55
+	#iron: how deep its cuts go, against an iron blade's (1). Wood 0.3 (nicks), stone 0.55,
+	#gold 0.45, iron 1, diamond 1.3, netherite 1.5. Under 1 it never cuts clean through.
+	#Range: 0.1 ~ 8.0
+	ironPower = 1.0
+	#diamond: how clean its edge cuts, 0 (chewing, ragged) to 1 (razor, thin and straight).
+	#Range: 0.0 ~ 1.0
+	diamondEdge = 0.75
+	#diamond: how deep its cuts go, against an iron blade's (1). Wood 0.3 (nicks), stone 0.55,
+	#gold 0.45, iron 1, diamond 1.3, netherite 1.5. Under 1 it never cuts clean through.
+	#Range: 0.1 ~ 8.0
+	diamondPower = 1.2999999523162842
+	#netherite: how clean its edge cuts, 0 (chewing, ragged) to 1 (razor, thin and straight).
+	#Range: 0.0 ~ 1.0
+	netheriteEdge = 0.85
+	#netherite: how deep its cuts go, against an iron blade's (1). Wood 0.3 (nicks), stone 0.55,
+	#gold 0.45, iron 1, diamond 1.3, netherite 1.5. Under 1 it never cuts clean through.
+	#Range: 0.1 ~ 8.0
+	netheritePower = 1.5
+	#Round 53: gun rounds by the size of hole they make. A TaCZ round is read by its ammo id ("tacz:9mm" a pistol's
+	#pin-prick, "tacz:50bmg" a crater and the far side blown out); this list is for ammo Visceral reads wrong or does
+	#not know. Entries are "ammoId=class", the class pistol, intermediate, rifle, anti_materiel (magnums and .50s),
+	#buckshot, or none (the old bullet hole). Example: ["mypack:9x39=rifle", "mypack:44mag=anti_materiel"].
+	#Ammo neither here nor known goes by its damage, armour piercing and pellets.
+	gunCalibres = []
+	#Round 76: the wound a projectile leaves, by its entity id. Entries are "key=wound", where the key is an
+	#entity id ("irons_spellbooks:blood_slash"), an entity type tag ("#somemod:slashes") or a wildcard ("somemod:*slash*",
+	#where * is anything), and the wound is cut (a long slice along its flight, as wide as it is, as a sword cuts), pierce
+	#(the round hole of an arrow), blunt (a bruise), burn (a charred spot, no blood) or none (only its push). Whole ids win
+	#over tags, tags over wildcards. Projectiles not listed leave the wound they always did. Limbs only come off a cut
+	#as off a sword's, with limbLoss on. The defaults are the slashes of Iron's Spells and JujutsuCraft.
+	projectileWounds = ["irons_spellbooks:blood_slash=cut", "jujutsucraft:projectile_slash=cut", "jujutsucraft:entity_slash=cut", "jujutsucraft:entity_attack_slash=cut", "jujutsucraft:slicing_exorcism=cut"]
+	#Round 76: a projectile whose id says slash, blade or cleave ("somemod:wind_slash") cuts a long slice
+	#along its flight instead of a round hole, unless projectileWounds names it. Off: only projectileWounds decides.
+	slashProjectilesCut = true
+	#Round 76: how big each calibre's wound is, against its own size (1: as it is). Entries are "class=scale", the class
+	#pistol, intermediate, rifle, anti_materiel or buckshot, the scale 0.25 to 3. A pistol's wound is small, a rifle's
+	#bigger, a .50's a crater, each pellet of a shotgun's load small; ammo Visceral does not know goes by its damage.
+	gunWoundSizes = ["pistol=1.0", "intermediate=1.0", "rifle=1.0", "anti_materiel=1.0", "buckshot=1.0"]
+	#Round 76: a gun's wound by the range: a shot from close makes a bigger wound and tears an exit out of the back,
+	#one from far off a smaller one. It changes smoothly with the shooter's distance (as the calibre says at 16 blocks).
+	gunRangeWounds = true
+	#Round 76: how much the range changes a gun's wound (gunRangeWounds). 1: point blank 40% bigger, 64 blocks and
+	#past 35% smaller; 2: twice that; 0: no change.
+	#Range: 0.0 ~ 2.0
+	gunRangeStrength = 1.0
+
+[limbs]
+	#Humanoid mobs can lose arms, legs and heads to cuts, chops, gunshots and blasts (off by default).
+	#One arm gone: half melee damage, and it drops what that hand held. Both: no melee.
+	#A shot leg makes it limp; a lost leg makes it crawl. Off: wounds still carve where they hit, and a material
+	#serum's own body (stone, iron, sand) still loses its parts.
+	limbLoss = false
+	#How easily limbs come off. 2 = twice as easily.
+	#Range: 0.01 ~ 10.0
+	limbLossEase = 0.02
+	#A weapon blow to an arm or a leg (melee, arrows, bullets) can kill. Off: such a blow leaves
+	#at least half a heart (the wound can still bleed out). Falls, bleeding and other causes never kill by a limb.
+	limbHitsCanKill = true
+	#Movement slowdown while limping from a leg hit (0.4 = 40% slower).
+	#Range: 0.0 ~ 0.95
+	limpSlowdown = 0.4
+	#How long a leg hit makes a mob limp.
+	#Range: 0 ~ 600
+	limpSeconds = 8
+	#Movement slowdown for a mob that lost a leg and crawls.
+	#Range: 0.0 ~ 0.95
+	crawlSlowdown = 0.75
+	#Round 77: a limb fitted with a prosthesis (Cripple's, or any item worn in a Curios slot whose name says
+	#prosthesis and which limb) is a metal or wooden limb: a blow on it sparks and dents (or splinters), does not
+	#bleed or leave a wound, and does not make its wearer limp. Off: it is flesh like the rest.
+	prosthetics = true
+	#Round 77: with Legendary Survival Overhaul, the body-part damage it gives a player for a blow goes on the part
+	#Visceral found the blow on (a sword on the left arm hurts the left arm), not on one it picks itself. Falls and
+	#blasts stay as it has them. Off: as it has them.
+	lsoHitParts = true
+	#Round 77: with Legendary Survival Overhaul's body damage on, its own penalties for hurt legs and feet
+	#(hard falling, slowness) stand for a player's leg wounds, and Visceral's limp is not laid on top. Lost legs
+	#and stumps still slow as ever. Off: both.
+	lsoLegPenalties = true
+	#Round 77: with Cripple, a player's arm or leg Visceral takes off (only with limbLoss on) is lost to
+	#Cripple too (its /cripple command), so a prosthesis can be fitted. Off: Cripple is not told.
+	crippleLostLimbs = true
+
+[stagger]
+	#Strong hits make mobs stumble: a short slowdown on top of the visual jolt.
+	stagger = true
+	#Hit strength needed to stagger (a plain sword hit is about 3.5, a crit or gunshot 4.5+).
+	#Range: 0.5 ~ 100.0
+	staggerThreshold = 4.0
+	#Movement slowdown while staggering (half a second).
+	#Range: 0.0 ~ 0.95
+	staggerSlowdown = 0.5
+	#Internal: lets updates adjust default tuning. Do not edit.
+	#Range: > 0
+	tuningVersion = 6
+
+[syringes]
+	#Syringes and splash vials, Hero Serum and Perma-Mend among them. Off: none can be injected, thrown or crafted, nothing
+	#their liquids do starts, what they were already doing ends (a Perma-Mend, a Hero Serum, a painkiller, a joint lock,
+	#a turning zombie...), and they leave the creative tab. The items stay in the game, doing nothing, so worlds keep them.
+	enabled = true
+	#How long Flash Freeze holds a mob or a dead body before it thaws, if nothing breaks it (seconds).
+	#Range: 3 ~ 300
+	flashFreezeSeconds = 20
+	#How long an iron, stone or sand serum turns a body to that material (seconds). Milk cures it
+	#sooner, and death ends it. Injecting again starts it over; a splash vial's edge gives less.
+	#Range: 10 ~ 3600
+	materialSerumSeconds = 180
+	#Iron Serum: an iron body has no blood, organs or pain; blows dent it, then tear pieces off it, and an arm,
+	#a leg or even the head can come off while it fights on. It dies once it has lost this share of its whole body,
+	#by weight (the trunk is half of it, each leg about a sixth, each arm a twentieth, the head a twelfth), wherever
+	#the loss is. Its health shows how near that it is.
+	#Range: 0.1 ~ 1.0
+	ironLossToDie = 0.5
+	#Sand Serum: a blow knocks voxels out of a sand body, which fall and stay off; the hole fills in again with
+	#sand from its edge inward over this many seconds (glass from heat never does).
+	#Range: 2 ~ 300
+	sandWoundRegrowSeconds = 15
+	#Sand Serum: round 38: no longer used. Loose sand deals no damage: a body dies only when the sand has
+	#taken half its head or six tenths of its torso. Kept so older config files load.
+	#Range: 0.0 ~ 10.0
+	sandBiteDamage = 0.25
+	#Sand Serum: sand eaten beyond what heals the sandman makes his wave and his hammer bigger for a while;
+	#it wears off with this time constant (seconds; about two thirds gone after this long).
+	#Range: 5 ~ 3600
+	sandBonusSeconds = 60
+	#Sand Serum: round 38: no longer used (sand turns a body to sand only where its grains touch it);
+	#kept so older config files load.
+	#Range: 0.1 ~ 10.0
+	sandDissolveSeconds = 0.6
+	#Sand Serum: round 38: no longer used; kept so older config files load.
+	#Range: 0.0 ~ 10.0
+	sandEatPauseSeconds = 0.15
+	#Sand Serum: round 38: no longer used (a piece the sand cut off is eaten where its grains touch it);
+	#kept so older config files load.
+	#Range: 0.1 ~ 10.0
+	sandGibDissolveSeconds = 0.7
+	#Perma-Mend: a player or mob on it cannot die (only /kill and the void still kill). Blows, blasts and falls
+	#still wound them, take limbs and even the head, and all of it grows back in seconds, from the brain. Off: as before, a big
+	#blow still kills.
+	permaMendUndying = true
+	#Perma-Mend: a mob held on the edge this long by lava, fire, drowning or a wall it is stuck in (seconds)
+	#is moved to the nearest safe spot close by, or, with none, let die of it (it would be stuck there for ever). 0: never.
+	#Players are never moved or let die: they can get out themselves.
+	#Range: 0 ~ 3600
+	permaMendMobStuckSeconds = 30
+	#Growth and Shrink Serum: how long one dose keeps a body its new size (seconds). More doses add their time
+	#(up to four doses' worth); then it eases back to its own size over a few seconds. Milk or death ends it sooner.
+	#Range: 10 ~ 3600
+	sizeSerumSeconds = 300
+	#Growth Serum: a giant smashes blocks. A heavy landing (or a giant ragdoll coming down) breaks what it lands on by
+	#its energy against each block's hardness; a walking giant ploughs through blocks its legs swing through, and kicks
+	#what they meet. A mob only where the mobGriefing game rule allows it; a player only where they may break blocks.
+	sizeTerrain = true
+	#Growth Serum: blocks a giant smashes drop as if mined. Off: they are simply gone.
+	sizeTerrainDrops = true
+	#Growth Serum: the most blocks one giant smashes in one tick (a landing or a step), for performance.
+	#Range: 1 ~ 1024
+	sizeBlocksPerTick = 48
+
+[heroSerum]
+	#How long a Hero Serum lasts (seconds). Injecting again starts it over.
+	#Range: 10 ~ 3600
+	heroSerumSeconds = 180
+	#May survival players use Hero Serum? It has no recipe and shows in the creative tab: off, only a creative
+	#player's hand (or a command) can put it in anyone.
+	heroSerumInSurvival = false
+	#How fast a hero flies holding forward (blocks per second).
+	#Range: 4.0 ~ 40.0
+	heroFlySpeed = 18.0
+	#How fast a hero dashes holding sprint too (blocks per second). Fast flight loads chunks fast: lower it on a small server.
+	#Range: 10.0 ~ 60.0
+	heroDashSpeed = 48.0
+	#How fast a full three-second charge throws what the hero holds (blocks per second).
+	#Range: 10.0 ~ 60.0
+	heroLaunchSpeed = 55.0
+	#The most one blow of a hero's (a ram, a body thrown into it) does to a boss (half hearts).
+	#Range: 0.0 ~ 40.0
+	heroBossDamage = 4.0
+	#Does a hero's force break blocks? Off by default. On: strong landings leave craters, flight goes through walls, heat vision melts what it rests on.
+	#Unbreakable blocks, what the Wither cannot break and blocks with contents never go, claim mods can refuse any block, and off: nothing is touched.
+	heroBreaksBlocks = false
+	#The hardest block a hero's force breaks (stone 1.5, iron block 5, obsidian 50).
+	#Range: 0.0 ~ 100.0
+	heroBreakHardness = 6.0
+	#How long the scorch a hero's beam burns along its line lasts (seconds): it glows a moment, smokes, then fades.
+	#Only drawn over the blocks: nothing in the world is changed.
+	#Range: 2.0 ~ 60.0
+	heroScorchSeconds = 10.0
+
+[online]
+	#Every player sees the same fall: one player's game moves each body (whoever holds it, else the killer,
+	#else the nearest player) and streams its pose to the others, about 2-3 KB/s for each body that moves.
+	#Off: each game moves its own bodies again (cuts, lost limbs and where a body comes to rest stay shared).
+	streamRagdolls = true
+	#Who may drag a knocked-down or dying player's body: ANYONE, PVP (only those allowed to hurt them) or OFF.
+	#ANYONE is meant for co-op (carry a friend out of a fight); on a public PvP-off server choose PVP or OFF. Either way a
+	#dragged player moves a step at a time, never through walls or into lava, fire or the void, and a hand keeps a
+	#knocked-down player down only where PvP lets it, and for 10 seconds at most.
+	#Allowed Values: ANYONE, PVP, OFF
+	dragDownedPlayers = "ANYONE"
+	#Seconds a dead body lies before it sinks away, the same for every player.
+	#Range: 1 ~ 14400
+	bodySeconds = 30
+	#Seconds after death before a body starts to rot (it greys, then patches of rotten flesh, then bone
+	#showing through here and there), the same for every player. Its own clock: a long lifetime does not slow it.
+	#A body whose lifetime is shorter just sinks away before it rots.
+	#Range: 0 ~ 14400
+	rotStartSeconds = 180
+	#Seconds the rot takes, from the first greying to bone showing in patches.
+	#Range: 10 ~ 14400
+	rotSeconds = 600
+	#With skeleton remains on: seconds the last of the flesh takes to go at the end of a body's lifetime,
+	#from where its rot had got to, until it is a skeleton.
+	#Range: 5 ~ 600
+	skeletonSeconds = 90
+	#Dead bodies the server keeps track of per dimension, and saves with the world; past this the oldest go
+	#(not those on a rope). Raise it with each player's maxCorpses for big battles: a body the server drops sinks
+	#away on every game.
+	#Range: 1 ~ 10000
+	maxBodies = 128
+	#Dead bodies saved with the world per dimension, the newest (and any on a rope or still holding loot); the
+	#world opens with no more than this, and none whose time ran out. Every one of them is built again near a player
+	#after a reload, so keep it modest even when maxBodies is high for big battles. 0: none outlast the world closing.
+	#Range: 0 ~ 10000
+	savedBodies = 128
+	#Ragdoll gravity in blocks/s², the same for every player. Lower feels lighter and floatier; real gravity (9.8) looks
+	#slow-motion at Minecraft scale.
+	#Range: 1.0 ~ 60.0
+	gravity = 16.0
+	#Solver substeps per physics step, the same for every player. Higher is stiffer and slower.
+	#Range: 1 ~ 16
+	substeps = 4
+	#How well bodies grip the ground, the same for every player. 1 = a little slippery, higher = they stop sooner, lower = they slide on.
+	#Range: 0.1 ~ 4.0
+	surfaceGrip = 1.02
+	#Fixed physics rate, the same for every player, independent of the 20 TPS game tick.
+	#Range: 20 ~ 240
+	simulationHz = 60
+
+[physics]
+	#Limbs collide with the rest of their own body.
+	selfCollision = true
+	#Melee push: how hard melee blows (and arrows, falls and other hits) throw bodies. Explosions and guns have their own.
+	#Range: 0.0 ~ 10.0
+	impulseMultiplier = 1.0
+	#Explosions' push on bodies and gibs. 2 = blasts throw twice as hard, 0 = they don't throw.
+	#Range: 0.0 ~ 10.0
+	explosionPush = 1.0
+	#Gunshots' push on bodies (any gun mod: hitscan shots and bullet-fast projectiles).
+	#Range: 0.0 ~ 10.0
+	gunPush = 1.0
+	#How strong you are when grabbing bodies: 2.5 = they feel 2.5x lighter (lifted higher, follow your hand faster,
+	#slow you less, thrown further). 1 = their real weight.
+	#Range: 0.5 ~ 10.0
+	carryStrength = 6.34
+	#How strong a plain hand is on bodies (no Strength, no Hero Serum, its own size), against Carry strength:
+	#0.7 = it drags, lifts and throws bodies about two thirds as fast. Strength, heroes and giants are not touched. 1 = as strong as before.
+	#Range: 0.1 ~ 1.0
+	plainHandStrength = 0.7
+	#Cap on the speed (blocks/s) a hit can give a body, so huge modded damage cannot launch it into orbit.
+	#Range: 0.0 ~ 100.0
+	maxImpulse = 12.0
+
+[reactions]
+	#Better Combat: flip which way sideways slashes push mobs, if they look reversed.
+	#(Epic Fight: invertEpicFightSides in visceral-common.toml.)
+	invertSwingSides = false
+	#Hits go partly physical on a living mob: the part hit swings loose, a strong cut throws the upper body limp
+	#(the cut flinch) and pushes the mob along it, a badly hurt mob's weak limbs hang. Off, it shows the plain hit reaction
+	#with no physics body and no push. On a server its host decides for everyone. Never a push on a mob Epic Fight
+	#patches: it moves those itself. Knockdowns, crawling and bodies are the same either way.
+	halfRagdollOnHit = false
+	#Killed mobs often stagger a step along the blow before they collapse.
+	dyingStumble = true
+	#EXPERIMENTAL: a melee blow that knocks a mob down or kills it carries the struck part along the
+	#weapon's swing for a moment (longer for heavy weapons and big hits), then lets go and the body tumbles on.
+	weaponDrag = false
+	#EXPERIMENTAL weapon drag: how hard the swing pulls the body. 1 = as tuned, 2 = twice, 0.5 = half.
+	#Range: 0.1 ~ 3.0
+	weaponDragStrength = 1.0
+	#Arrows, tridents and modded spears stay stuck where they hit, on living mobs and corpses.
+	stickyProjectiles = true
+	#A killing arrow can nail the body to a block right behind it.
+	pinning = true
+
+[gore]
+	#Heavy hits can tear off heads and limbs, of bodies and of a mob as it dies (needs gore level FULL;
+	#off by default). Off: wounds still carve where they hit, and big hits still shatter parts into chunks.
+	dismemberment = false
+	#Big hits (explosions, overkill, head-pops, deadly falls, anvils, hard slams) shatter body parts into chunks.
+	gibs = true
+	#People-Playground damage: hits carve 2-pixel chunks out of mobs and corpses
+	#(bullet holes, sword cuts, dents, half a head), showing flesh, bone and brain.
+	partialDamage = true
+	#Round 75: how much of a body part one hit carves away (partialDamage), 0.1 to 1. 1: as before (a lethal
+	#head shot can take half the head). Lower: smaller holes and cuts, and only a far harder hit than the mob
+	#can take tears half a part away.
+	#Range: 0.1 ~ 1.0
+	partialDamageAmount = 1.0
+	#Round 75: bullets carve holes into bodies (partialDamage). Off: a shot still bleeds and pushes, but
+	#leaves no hole; blades, blasts and the rest still carve.
+	bulletHoles = true
+	#How easily corpses lose heads and limbs. 2 = twice as easily. Per part: "detach_ease" in a ragdoll profile.
+	#Range: 0.1 ~ 10.0
+	dismemberEase = 0.25
+	#Corpses twitch and convulse for a moment after dying.
+	deathThroes = true
+	#How easily body parts shatter into chunks. 2 = twice as easily.
+	#Range: 0.25 ~ 3.0
+	destruction = 1.0
+	#How much a sword, axe or fist cuts into a body (voxel wounds). 1 = full strength; lower for shallower cuts.
+	#Range: 0.1 ~ 6.0
+	meleeWounds = 6.0
+	#Blood stays where it lands on living mobs, players and bodies: their own wounds' blood where the blow
+	#went in, running down; the drops a blow throws, followed through the air onto whatever they hit (and
+	#the armour or blade there); a fist's knuckles; pools they walk through. It builds up, dries darker,
+	#fades over some minutes and washes off in water, rain or a washing fan. Every player sees the same.
+	skinBlood = true
+	#Seconds blood stays on a living mob or player at most: on their skin, their wounds' runs and drips, the
+	#armour they wear and what they hold. It fades out towards the end. Healed to full, their own wounds close at
+	#once. 0: no limit (it only fades by itself over about half an hour, and the stains a hole bled onto armour
+	#stay until it is mended).
+	#Range: 0 ~ 14400
+	livingBloodSeconds = 300
+	#A lot of blood in one stretch of water (a big fight, a body bleeding out in it, a grinder in a river)
+	#colours the water itself: a cloud that spreads with the current and thins out over a couple of minutes.
+	#A small pond goes red, the sea only near the blood. A little blood stays drops and wisps as before.
+	bloodyWater = true
+	#Worn armour and shields take blood too (needs bloodyWeapons): armour where its wearer gets bloody, a
+	#shield that blocks a bleeding or bloody attacker. Fades and washes off like the rest.
+	bloodyGear = true
+	#A bloody weapon swung flings a few droplets of its wet blood off the blade, along the swing (the arm's
+	#arc, or the blade's own path under Epic Fight), which land and stay on whatever they hit (needs
+	#bloodyWeapons). Each takes a little blood off the blade; dry or old blood does not fling.
+	swingDroplets = true
+
+[halloween]
+	#Bodies that twitch, sit up once, or give up a wisp of soul now and then (OFF, AUTO = in the season, ON).
+	#Allowed Values: OFF, AUTO, ON
+	spookyCorpses = "AUTO"
+
+[experimental]
+	#EXPERIMENTAL (off by default): at the end of its life a body with bones in it (players and any mob,
+	#modded ones too; not golems, slimes, blazes, insects and the like) turns to bone instead of sinking, and the
+	#skeleton stays, also after a relog.
+	#Hitting it breaks it. A player keeps 3 (a 4th death sinks the oldest), 32 per dimension at most.
+	skeletonRemains = false
+	#Minutes a player's skeleton lies before it sinks into the ground (game time: it counts while unloaded).
+	#Range: 1 ~ 10080
+	playerRemainsMinutes = 20
+	#Minutes a mob's skeleton lies before it sinks into the ground.
+	#Range: 1 ~ 10080
+	mobRemainsMinutes = 10
+	#REMOVED (round 48): does nothing. Butchery (a killed mob's loot kept in its body, to be cut out of it)
+	#is gone: it stripped a body to the bone at the first blows after a kill. Kept so old config files load;
+	#not on the settings screen. A body saved holding loot gives it all up at the first blow on it.
+	butchery = false
+	#REMOVED (round 48, with butchery): does nothing. Kept so old config files load.
+	#Range: 10 ~ 3600
+	butcherySeconds = 120
+	#A weapon or tool that cuts or strikes a mob that bleeds keeps that mob's blood (red for most, green
+	#for creepers) on its own pixels where it struck: the edge or head that went in, and drops of the spray
+	#that land on it: swords, axes, picks, shovels, hoes, shears, knives and cleavers, tridents (thrown too),
+	#arrows pulled out of a body. It builds up with use, dries darker, fades over a few minutes and washes
+	#off in water or rain. Kept on the item, so everyone sees the same. Items with a 3D model of their own
+	#show none. Mobs that do not bleed (skeletons, golems) leave nothing.
+	bloodyWeapons = true
+
+[create]
+	#With Create: its saws cut, drills bore, presses flatten, crushing wheels crush and grind away,
+	#and deployers strike (with what they hold) dead bodies too, as they do the living. The same on every
+	#player's game, and kept with the body.
+	createMachinesOnBodies = true
+	#With Create: a body ground away in crushing wheels leaves what it was made of (bones, which the
+	#wheels turn to bone meal; iron nuggets from a golem; slime). Whatever loot it still held comes out too.
+	createGrindLeftovers = true
+	#With Create: a running mechanical press comes down on a body lying under it, as on an item.
+	createPressOnBodies = true
+	#With Create: a press coming down hurts what lives under it (crushed flat from above).
+	#It still only starts for items and bodies, never for a mob walking under it.
+	createPressHurtsMobs = true
+	#With Create: a saw, drill, crushing wheels, press or belt that works on a body or a mob gets
+	#bloody where it moves (and a deployer's held weapon too). Fades, and washes off in a washing fan's air,
+	#in water or in the rain.
+	createMachineBlood = true
+
+[jcraft]
+	#With JCraft: a stand's punches, slashes and thrown things land on the body part they strike, from the stand,
+	#as wounds, blood, impacts and knockdowns, and they strike dead bodies lying in their reach too. A barrage
+	#counts as a few heavy blows, not a wound for every punch. JCraft's own damage is left as it deals it.
+	jcraftHits = true
+	#With JCraft: in a barrage, a blow landing sooner than this (seconds) after the last one that counted is
+	#added to the next one that counts (its wound, its force), not shown on its own. A killing blow always counts.
+	#Range: 0.05 ~ 5.0
+	jcraftBarrageGap = 0.4
+	#With JCraft: the stands whose blows cut (by entity id). The others crush, unless the move itself is a
+	#slash or a thrust by its name. Limbs only come off with limb loss on.
+	jcraftCuttingStands = ["jcraft:silver_chariot", "jcraft:chariot_requiem"]
+
+[fracturepoint]
+	#With Fracture Point: a plate in a player's plate carrier (front or back, the side the blow came from)
+	#that takes most of a blow to the body keeps it to a bruise: no open wound, no blood, as Visceral's own
+	#armour does. Its sledgehammer crushes (a heavy blunt head) instead of cutting.
+	fracturePointPlates = true
+
+[debug]
+	#Log every knockdown to the game log, server and client: when it starts and ends, where the mob and
+	#its body are, how it gets up (rising rig, or blending as a body) and who draws it in the first frames after.
+	debugKnockdowns = false
+
+[presets]
+	#Round 75: the gameplay preset picked in the Visceral menu. REALISM: slow natural regen, wounds need
+	#treating, more knock-downs and bleeding. FANTASY: the game's own regen, wounds mend by themselves, lighter
+	#wounds. CUSTOM: your own settings (picking it again brings back what you had before a preset).
+	#Set from the menu; changing this line in the file changes nothing else.
+	#Allowed Values: CUSTOM, REALISM, FANTASY
+	gameplayPreset = "CUSTOM"
+	#Round 75: the settings you had before you picked a preset, put back when you pick Custom again. Kept by
+	#the menu; leave it alone.
+	presetSnapshot = ""
+
+[clientLook]
+	#With server.forceClientSettings on: the Gore level every player sees here. OFF: no blood. LOW: particles only.
+	#FULL: stains, wounds and dismemberment.
+	#Allowed Values: OFF, LOW, FULL
+	goreLevel = "FULL"
+	#With server.forceClientSettings on: Visceral's blood drawn for every player here (off: none, for another blood mod).
+	blood = true
+	#With server.forceClientSettings on: how much blood every hit throws, for every player here.
+	#Range: 0.1 ~ 4.0
+	bloodAmount = 0.6
+	#With server.forceClientSettings on: grey dust instead of blood and nothing torn off, for every player here.
+	streamerSafe = false
+	#With server.forceClientSettings on: the blood colour every player here sees, CLASSIC (A) or DRAG (B).
+	#Allowed Values: CLASSIC, DRAG
+	bloodStyle = "DRAG"
+	#With server.forceClientSettings on: blood flies as hard as the hit, for every player here.
+	forceSpray = false
+	#With server.forceClientSettings on: living mobs keep their wounds and drip when badly hurt, for every player here.
+	lastingWounds = true
+	#With server.forceClientSettings on: organs inside opened bodies (experimental), for every player here.
+	innerOrgans = false
+	#With server.forceClientSettings on: how dead bodies go for every player here, SINK or DUST (crumbling to ash).
+	#Allowed Values: SINK, DUST
+	fadeStyle = "SINK"
+	#With server.forceClientSettings on: Ragdolls (vanilla deaths become physics ragdolls), for every player here (as the client setting ragdollsEnabled).
+	ragdollsEnabled = true
+	#With server.forceClientSettings on: players ragdoll too, for every player here (as the client setting playerRagdolls).
+	playerRagdolls = false
+	#With server.forceClientSettings on: ragdolls simulated at once, for every player here (as the client setting maxActiveRagdolls).
+	#Range: 1 ~ 1024
+	maxActiveRagdolls = 32
+	#With server.forceClientSettings on: corpses kept, for every player here (as the client setting maxCorpses).
+	#Range: 1 ~ 5000
+	maxCorpses = 64
+	#With server.forceClientSettings on: how far bodies are simulated (blocks), for every player here (as the client setting simulationDistance).
+	#Range: 8 ~ 512
+	simulationDistance = 96
+	#With server.forceClientSettings on: living mobs show a blow, for every player here (as the client setting hitReactions).
+	hitReactions = true
+	#With server.forceClientSettings on: how strongly they react, for every player here (as the client setting hitReactionStrength).
+	#Range: 0.0 ~ 1.5
+	hitReactionStrength = 0.6
+	#With server.forceClientSettings on: living mobs carry weight, for every player here (as the client setting livingMotion).
+	livingMotion = true
+	#With server.forceClientSettings on: heavy bodies puff up dust, for every player here (as the client setting heavyDust).
+	heavyDust = true
+	#With server.forceClientSettings on: from how heavy (zombies), for every player here (as the client setting heavyDustWeight).
+	#Range: 0.5 ~ 100.0
+	heavyDustWeight = 3.0
+	#With server.forceClientSettings on: burning mobs char, for every player here (as the client setting burnMarks).
+	burnMarks = true
+	#With server.forceClientSettings on: corpses rot, for every player here (as the client setting corpseRot).
+	corpseRot = true
+	#With server.forceClientSettings on: burning corpses go to the bone, for every player here (as the client setting burnToBone).
+	burnToBone = true
+	#With server.forceClientSettings on: bloody footprints, for every player here (as the client setting footprints).
+	footprints = true
+	#With server.forceClientSettings on: dragging bodies by hand, for every player here (as the client setting corpseDragging).
+	corpseDragging = true
+	#With server.forceClientSettings on: bodies get up in different ways, for every player here (as the client setting getUpStyles).
+	getUpStyles = true
+	#With server.forceClientSettings on: winding up a throw, for every player here (as the client setting throwCharging).
+	throwCharging = true
+	#With server.forceClientSettings on: the kill moment's slow motion, for every player here (as the client setting killMoment).
+	killMoment = false
+	#With server.forceClientSettings on: hit feel, for every player here (as the client setting hitFeelStrength).
+	#Range: 0.0 ~ 2.0
+	hitFeelStrength = 1.0
+	#With server.forceClientSettings on: the cut flinch, for every player here (as the client setting partialRagdollFlinch).
+	#Range: 0.0 ~ 3.0
+	partialRagdollFlinch = 1.0
+	#With server.forceClientSettings on: fine wounds on very big bodies, for every player here (as the client setting fineWounds).
+	fineWounds = true
+	#With server.forceClientSettings on: from what voxel size, for every player here (as the client setting fineWoundsAbove).
+	#Range: 0.04 ~ 1.0
+	fineWoundsAbove = 0.08333333333333333
+	#With server.forceClientSettings on: stains show how each drop flew, for every player here (as the client setting spatterShapes).
+	spatterShapes = true
+	#With server.forceClientSettings on: blood drips from ceilings, for every player here (as the client setting ceilingDrips).
+	ceilingDrips = true
+	#With server.forceClientSettings on: close kills spatter the killer, for every player here (as the client setting bodySpatter).
+	bodySpatter = true
+	#With server.forceClientSettings on: rain runs blood off, for every player here (as the client setting rainRunoff).
+	rainRunoff = true
+	#With server.forceClientSettings on: one blood colour for every mob (#RRGGBB, empty: each its own), for every player here (as the client setting bloodColorOverride).
+	bloodColorOverride = ""
+	#With server.forceClientSettings on: seconds a blood decal lasts, for every player here (as the client setting decalLifetimeSeconds).
+	#Range: 5 ~ 14400
+	decalLifetimeSeconds = 120
+	#With server.forceClientSettings on: bloodied blades drip, for every player here (as the client setting bloodDrips).
+	bloodDrips = true
+	#With server.forceClientSettings on: bullet wounds stream blood, for every player here (as the client setting woundStreams).
+	woundStreams = true
+	#With server.forceClientSettings on: bloody water turns the view red, for every player here (as the client setting bloodyWaterFog).
+	bloodyWaterFog = true
+	#With server.forceClientSettings on: how long the dust fade takes, for every player here (as the client setting dustSeconds).
+	#Range: 1.0 ~ 60.0
+	dustSeconds = 6.0
+	#With server.forceClientSettings on: where the dust fade starts, for every player here (as the client setting dustStart).
+	#Allowed Values: RANDOM_LIMB, FEET_UP, HEAD_DOWN
+	dustStart = "RANDOM_LIMB"
+	#With server.forceClientSettings on: the dust's wind direction, for every player here (as the client setting dustWindDirection).
+	#Range: 0 ~ 359
+	dustWindDirection = 90
+	#With server.forceClientSettings on: the dust's wind, for every player here (as the client setting dustWind).
+	#Range: 0.0 ~ 4.0
+	dustWind = 0.6
+	#With server.forceClientSettings on: the dust's colour, for every player here (as the client setting dustColour).
+	dustColour = ""
+	#With server.forceClientSettings on: the death camera, for every player here (as the client setting deathCamera).
+	deathCamera = true
+	#With server.forceClientSettings on: eyelids lying down, for every player here (as the client setting eyeLids).
+	eyeLids = true
+	#With server.forceClientSettings on: the eyes closing at death, for every player here (as the client setting deathEyesClose).
+	deathEyesClose = true
+	#With server.forceClientSettings on: both arms reach for a held body, for every player here (as the client setting grabArmPose).
+	grabArmPose = true
+
+[fade]
+	#Bodies crumble to dust soon after death, for every player here, as in the snap in Avengers: Endgame: each
+	#body lies dustAtDeathSeconds, then turns to ash and blows away, whatever each player's own fade style is.
+	#Off: bodies lie for bodySeconds and go as each player chooses (sinking, unless they pick dust).
+	dustAtDeath = false
+	#With dustAtDeath on: seconds a body lies before it crumbles.
+	#Range: 1 ~ 120
+	dustAtDeathSeconds = 2
+	#A mob that dies of fire (fire, lava, a burning floor, a fireball, another mod's fire) burnt well past its
+	#health, or after burning long enough, crumbles to ash at once instead of leaving a body (not players).
+	ashOnFireDeath = true
+	#With ashOnFireDeath on: the last burn must deal this share of the mob's most health more than it had left
+	#(0.5: half its health past dead) for it to turn to ash. 0: any death by fire.
+	#Range: 0.0 ~ 10.0
+	ashOverkill = 0.5
+	#With ashOnFireDeath on: a mob that burnt this many seconds on end before fire killed it turns to ash
+	#whatever the last burn. 0: never by time alone.
+	#Range: 0 ~ 600
+	ashBurnSeconds = 8
+

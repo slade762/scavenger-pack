@@ -178,7 +178,7 @@
 	pinata = "OFF"
 	#When a player dies, what they carried stays with their body (right-click the body to go
 	#through it); once the body is gone, a small bag lies there instead. Off: things drop as usual.
-	lootBags = true
+	lootBags = false
 	#How long a loot bag lasts, contents and all (dropped items last 300).
 	#Range: 10 ~ 86400
 	lootBagSeconds = 300
@@ -188,10 +188,10 @@
 	#Vanishing and doMobLoot false take it away. Mobs that carry nothing drop as usual, and a mob dying over a hopper (a
 	#farm), a boss, or a mob Visceral leaves alone keeps the game's own drop odds. When the bag's time is up, what is
 	#still in it drops. Nothing is ever dropped twice. Off: mobs drop as usual (the game's own drop odds).
-	mobLootBags = true
+	mobLootBags = false
 	#A mob whose body keeps its gear (mobLootBags) keeps its ordinary drops there too (rotten flesh, bones,
 	#other mods' extra drops). Off: only its gear stays in the body, the rest drops as usual.
-	mobBodyLoot = true
+	mobBodyLoot = false
 	#A lethal blow leaves a player dying, not dead: a ragdoll on the ground, eyes closing, no death message or
 	#drops yet. Another player can bring them back (healing potion, life or adrenaline syringe, /visceral revive)
 	#until they choose to respawn or leave, which makes the death real. The void, /kill and lava still kill at once.
