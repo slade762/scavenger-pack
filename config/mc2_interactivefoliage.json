@@ -2,7 +2,7 @@
   "gpuRenderer": true,
   "gpuDistance": "adaptive",
   "wavingFoliage": false,
-  "wavingLeaves": true,
+  "wavingLeaves": false,
   "weatherWind": false,
   "weatherWindDistance": "half",
   "wavingIntensity": 1.0,
