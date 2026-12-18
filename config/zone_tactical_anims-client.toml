@@ -950,7 +950,7 @@
 	steadyDistance = 0.6
 	#Soft bloom: bright things (sun, sky gaps, lamps, fire) bleed a soft glow. 0 = off.
 	#Range: 0.0 ~ 2.0
-	bloom = 1.35
+	bloom = 1.1
 	#How bright something must be to glow (lower = more things glow).
 	#Range: 0.3 ~ 0.95
 	bloomThreshold = 0.85
