@@ -1,7 +1,9 @@
 {
-  "theme": { "sounds": [ { "name": "zlid:light_in_the_dark", "stream": true } ] },
-  "theme_play": { "sounds": [ { "name": "zlid:light_in_the_dark", "stream": true } ] },
-  "theme_fade": { "sounds": [ { "name": "zlid:silence" } ] },
-  "field": { "sounds": [ { "name": "zlid:hollowmother_field", "stream": true } ] },
-  "field_play": { "sounds": [ { "name": "zlid:hollowmother_field", "stream": true } ] }
+  "theme": {"sounds": [{"name": "zlid:light_in_the_dark", "stream": true}]},
+  "theme_play": {"sounds": [{"name": "zlid:light_in_the_dark", "stream": true}]},
+  "theme_fade": {"sounds": [{"name": "zlid:silence"}]},
+  "field": {"sounds": [{"name": "zlid:hollowmother_field", "stream": true}]},
+  "field_play": {"sounds": [{"name": "zlid:hollowmother_field", "stream": true}]},
+  "track_chapel": {"sounds": [{"name": "zlid:chapel", "stream": true}]},
+  "track_chapel_play": {"sounds": [{"name": "zlid:chapel", "stream": true}]}
 }
