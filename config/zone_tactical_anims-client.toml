@@ -775,7 +775,7 @@
 	#0.89.8: Concord Deco clutter decals (cobwebs, dust, damp, drips) are only drawn within this many blocks
 	#of the camera (the mod draws to 64). They're drawn every frame, so a shorter range is a cheap FPS win.
 	#Range: 8 ~ 64
-	decalRange = 32
+	decalRange = 16
 	#0.89.9: also draw Concord Deco decals into the shader shadow map. They are flat, so their shadows are
 	#practically invisible; off saves ~2% of the frame with shaders on.
 	decalShadows = false
@@ -979,7 +979,7 @@
 	#Range: 0.0 ~ 1.0
 	rainDarkness = 0.4
 	#Diagnostics: every 10 s, log how many milliseconds of GPU time each native-look part takes (sun shadow map, light rays, post passes) and the frame time. For tuning FPS.
-	nativeLookTimings = false
+	nativeLookTimings = true
 	#How visible OTHER players' and NPCs' headlamp beams are in the air (headlampBeamHaze is yours).
 	#Range: 0.0 ~ 0.5
 	headlampBeamHazeOthers = 0.025
