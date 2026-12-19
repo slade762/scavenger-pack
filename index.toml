@@ -2374,11 +2374,11 @@ hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "31d52dc15f39be5b79730ad312cc388ce2c17740a380f11026ddaa7d406dd89c"
+hash = "b55a1a5bd514aa9d79f51c5d3de7332363dc377cd179709c7c1e6c572426196e"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "4b8695648dba4cd928c1a170c42657af1939f33270e8db683f7fad7c5caa135d"
+hash = "08ebf615f80a75a5bbbaf7639b7af0cb3372515e51bc058be6bbaed6a378333d"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -8599,7 +8599,7 @@ hash = "17d4a263bea68835bed4091d434f6fba306596646ff6fe5f3d827a0a3ed2da2f"
 
 [[files]]
 file = "mods/zone_tactical_anims-0.1.0.jar"
-hash = "296a52636c15718e29a490d4c0ca87936d71844f2a83c2235067a49a9a8e56a0"
+hash = "c7ad7c06ed8665947a3e02ffec15027fc287028dc85d5da70b574198455787e9"
 
 [[files]]
 file = "options.txt"
