@@ -210,7 +210,7 @@
 	#("minecraft:pig") or a whole mod ("iceandfire:*"). Empty: Visceral takes on every mob. Mobs that keep a
 	#dead body of their own (Ice and Fire's dragons) are left that body by themselves; list them here if they
 	#still misbehave. Vehicles and machines (a cart, a ship, a catapult) can be listed here too.
-	mobBlacklist = []
+	mobBlacklist = ["titancombat:*"]
 	#Vehicles, siege engines, machines and objects from any mod are left alone as listed mobs are (no ragdoll, gore,
 	#wounds or hit regions): anything tagged visceral:no_ragdoll, and a living entity named like one (a catapult, a
 	#ballista, a cannon, a turret, an airship, a cart) that is not a creature by its name or class. Golems, robots and
