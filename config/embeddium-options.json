@@ -1,8 +1,8 @@
 {
   "quality": {
-    "weather_quality": "FANCY",
-    "leaves_quality": "FANCY",
-    "enable_vignette": true,
+    "weather_quality": "FAST",
+    "leaves_quality": "FAST",
+    "enable_vignette": false,
     "use_quad_normals_for_shading": true
   },
   "advanced": {
