@@ -5410,6 +5410,10 @@ file = "kubejs/assets/minecraft/optifine/cem/warden/warden.jem"
 hash = "cc86a730dc0cc89213d93d15560d13ee89f1a644f547390e0cb95dbcc628cf5e"
 
 [[files]]
+file = "kubejs/assets/minecraft/sounds.json"
+hash = "7ea4747a2db6f4850386a27985b1cc7dd30e1377e7accbf8a4fcce1ce0cc2d29"
+
+[[files]]
 file = "kubejs/assets/minecraft/textures/block/calibrated_sculk_sensor_input_side_e.png"
 hash = "d1b669641d5fcb8299c5f50cee66e252451df5efa5e6317f6230f8d0c4e1b9fa"
 
@@ -8126,7 +8130,7 @@ hash = "3135c1823012e216769aea3bbb2391dfa4a36d6163edd434fe6dc3df29073f1c"
 
 [[files]]
 file = "mods/zone_tactical_anims-0.1.0.jar"
-hash = "7e9f3db22d8a480ca5ee5526a1f5e78baf04992de37f6b84f13a48608e1abaa6"
+hash = "ec13565cec1da7dabbe57a22ea9a2d6b1c034995df22ab98713981aca83584c2"
 
 [[files]]
 file = "options.txt"
