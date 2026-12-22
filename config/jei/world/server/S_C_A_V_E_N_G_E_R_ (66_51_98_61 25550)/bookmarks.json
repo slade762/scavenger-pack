@@ -9,5 +9,6 @@
   {"type":"item_stack","value":"{Count:1b,id:\"minecraft:raw_iron\"}"},
   {"type":"item_stack","value":"{Count:1b,id:\"minecraft:cobbled_deepslate\"}"},
   {"type":"item_stack","value":"{Count:1b,id:\"minecraft:tripwire_hook\",tag:{display:{Lore:[\u0027{\"text\":\"Heavy brass. Stamped LYUBEK-2.\",\"color\":\"gray\"}\u0027],Name:\u0027{\"text\":\"Lyubek-2 Lift Key\",\"italic\":false,\"color\":\"gold\"}\u0027},zlyuKey:1b}}"},
-  {"type":"item_stack","value":"{Count:1b,id:\"tarkovdayz:rubble_1000\"}"}
+  {"type":"item_stack","value":"{Count:1b,id:\"tarkovdayz:rubble_1000\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"titancombat:dense_fusion_battery\"}"}
 ]
