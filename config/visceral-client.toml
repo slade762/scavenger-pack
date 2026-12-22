@@ -61,7 +61,7 @@
 	#Hold use with an empty hand on a corpse to drag it; let go to drop or throw it.
 	corpseDragging = true
 	#Thuds, bone cracks and wet cuts for hits, falling bodies and breaking parts.
-	impactSounds = true
+	impactSounds = false
 	#Volume of Visceral's own sounds (wounds, bones, bodies landing, armour, grabs, syringes), on top of
 	#the game's sliders. 1 = full, 0 = silent.
 	#Range: 0.0 ~ 1.0
@@ -116,7 +116,7 @@
 	#Blood detail. LOW: fewer drops, no extras (for weak computers). MEDIUM: fewer drops, no ceiling drips,
 	#rain runoff or clouds in bloody water. HIGH: all of it. ULTRA: more drops still.
 	#Allowed Values: LOW, MEDIUM, HIGH, ULTRA
-	bloodQuality = "HIGH"
+	bloodQuality = "ULTRA"
 	#Blood flies as hard as the hit: a punch drips close, a rifle round throws fast streaks and mist
 	#across the room, with a little back-spatter at the entry. Off = the classic spray.
 	forceSpray = false
@@ -145,7 +145,7 @@
 	ownBloodColor = ""
 	#Blood decals kept on blocks at once.
 	#Range: 0 ~ 32768
-	maxDecals = 512
+	maxDecals = 258
 	#Blood splats painted on blocks at most each game tick. More wait a tick or two (a few hundred at most);
 	#past that they are left out. A blast on a crowd threw thousands at once.
 	#Range: 1 ~ 4096
@@ -201,7 +201,7 @@
 	#ground or a wall, knocked down or dying; your head hitting a ceiling, a hard landing) jolts the view, dims it a
 	#moment and thuds, by how hard. 0 is off.
 	#Range: 0.0 ~ 2.0
-	headImpactShake = 1.0
+	headImpactShake = 0.0
 	#Carnivore bite kick: in first person, your own Carnivore bite jolts the view as the jaws shut (a quick nod
 	#down, a little roll, a short zoom in) and crunches when it takes flesh. Off: only the bite's own sounds.
 	carnivoreBiteKick = true
@@ -229,7 +229,7 @@
 	bodyPanelY = 4
 	#How big the body panel is drawn: 1 = one GUI pixel per panel pixel (two at GUI scale 1), 2 = twice that.
 	#Range: 1 ~ 4
-	bodyPanelScale = 1
+	bodyPanelScale = 3
 	#Internal: the one-time welcome line in chat was shown. Set it to false to see it again.
 	welcomeShown = true
 	#Internal: how many more times the hint by the crosshair says how to use a body (search, drag). 0: never.
