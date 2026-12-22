@@ -1,740 +1,765 @@
 {
- "entity.zombie.ambient": {
-  "replace": true,
-  "subtitle": "subtitles.entity.zombie.ambient",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_ambient_1",
-    "volume": 0.82,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_2",
-    "volume": 0.43,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_3",
-    "volume": 0.64,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_4",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_5",
-    "volume": 0.76,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_6",
-    "volume": 0.59,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_7",
-    "volume": 0.48,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_8",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 2
-   }
-  ]
- },
- "entity.zombie.hurt": {
-  "replace": true,
-  "subtitle": "subtitles.entity.zombie.hurt",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_hurt_1",
-    "volume": 0.5,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_2",
-    "volume": 0.51,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_3",
-    "volume": 0.52,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_4",
-    "volume": 0.62,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_5",
-    "volume": 0.58,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_6",
-    "volume": 0.55,
-    "stream": false
-   }
-  ]
- },
- "entity.zombie.death": {
-  "replace": true,
-  "subtitle": "subtitles.entity.zombie.death",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_die_1",
-    "volume": 0.61,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_2",
-    "volume": 1,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_3",
-    "volume": 0.97,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_4",
-    "volume": 0.89,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_5",
-    "volume": 0.86,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_6",
-    "volume": 0.58,
-    "stream": false
-   }
-  ]
- },
- "entity.zombie_villager.ambient": {
-  "replace": true,
-  "subtitle": "subtitles.entity.zombie_villager.ambient",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_ambient_1",
-    "volume": 0.82,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_2",
-    "volume": 0.43,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_3",
-    "volume": 0.64,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_4",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_5",
-    "volume": 0.76,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_6",
-    "volume": 0.59,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_7",
-    "volume": 0.48,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_8",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 2
-   }
-  ]
- },
- "entity.zombie_villager.hurt": {
-  "replace": true,
-  "subtitle": "subtitles.entity.zombie_villager.hurt",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_hurt_1",
-    "volume": 0.5,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_2",
-    "volume": 0.51,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_3",
-    "volume": 0.52,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_4",
-    "volume": 0.62,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_5",
-    "volume": 0.58,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_6",
-    "volume": 0.55,
-    "stream": false
-   }
-  ]
- },
- "entity.zombie_villager.death": {
-  "replace": true,
-  "subtitle": "subtitles.entity.zombie_villager.death",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_die_1",
-    "volume": 0.61,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_2",
-    "volume": 1,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_3",
-    "volume": 0.97,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_4",
-    "volume": 0.89,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_5",
-    "volume": 0.86,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_6",
-    "volume": 0.58,
-    "stream": false
-   }
-  ]
- },
- "entity.husk.ambient": {
-  "replace": true,
-  "subtitle": "subtitles.entity.husk.ambient",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_ambient_1",
-    "volume": 0.82,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_2",
-    "volume": 0.43,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_3",
-    "volume": 0.64,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_4",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_5",
-    "volume": 0.76,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_6",
-    "volume": 0.59,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_7",
-    "volume": 0.48,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_8",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 2
-   }
-  ]
- },
- "entity.husk.hurt": {
-  "replace": true,
-  "subtitle": "subtitles.entity.husk.hurt",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_hurt_1",
-    "volume": 0.5,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_2",
-    "volume": 0.51,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_3",
-    "volume": 0.52,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_4",
-    "volume": 0.62,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_5",
-    "volume": 0.58,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_6",
-    "volume": 0.55,
-    "stream": false
-   }
-  ]
- },
- "entity.husk.death": {
-  "replace": true,
-  "subtitle": "subtitles.entity.husk.death",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_die_1",
-    "volume": 0.61,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_2",
-    "volume": 1,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_3",
-    "volume": 0.97,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_4",
-    "volume": 0.89,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_5",
-    "volume": 0.86,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_6",
-    "volume": 0.58,
-    "stream": false
-   }
-  ]
- },
- "entity.drowned.ambient": {
-  "replace": true,
-  "subtitle": "subtitles.entity.drowned.ambient",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_ambient_1",
-    "volume": 0.82,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_2",
-    "volume": 0.43,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_3",
-    "volume": 0.64,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_4",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_5",
-    "volume": 0.76,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_6",
-    "volume": 0.59,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_7",
-    "volume": 0.48,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_8",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 2
-   }
-  ]
- },
- "entity.drowned.hurt": {
-  "replace": true,
-  "subtitle": "subtitles.entity.drowned.hurt",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_hurt_1",
-    "volume": 0.5,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_2",
-    "volume": 0.51,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_3",
-    "volume": 0.52,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_4",
-    "volume": 0.62,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_5",
-    "volume": 0.58,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_6",
-    "volume": 0.55,
-    "stream": false
-   }
-  ]
- },
- "entity.drowned.death": {
-  "replace": true,
-  "subtitle": "subtitles.entity.drowned.death",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_die_1",
-    "volume": 0.61,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_2",
-    "volume": 1,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_3",
-    "volume": 0.97,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_4",
-    "volume": 0.89,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_5",
-    "volume": 0.86,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_6",
-    "volume": 0.58,
-    "stream": false
-   }
-  ]
- },
- "entity.drowned.ambient_water": {
-  "replace": true,
-  "subtitle": "subtitles.entity.drowned.ambient",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_ambient_1",
-    "volume": 0.82,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_2",
-    "volume": 0.43,
-    "stream": false,
-    "weight": 1
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_3",
-    "volume": 0.64,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_4",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_5",
-    "volume": 0.76,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_6",
-    "volume": 0.59,
-    "stream": false,
-    "weight": 3
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_7",
-    "volume": 0.48,
-    "stream": false,
-    "weight": 2
-   },
-   {
-    "name": "itz:entity/zombie/zombie_ambient_8",
-    "volume": 0.58,
-    "stream": false,
-    "weight": 2
-   }
-  ]
- },
- "entity.drowned.hurt_water": {
-  "replace": true,
-  "subtitle": "subtitles.entity.drowned.hurt",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_hurt_1",
-    "volume": 0.5,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_2",
-    "volume": 0.51,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_3",
-    "volume": 0.52,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_4",
-    "volume": 0.62,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_5",
-    "volume": 0.58,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_6",
-    "volume": 0.55,
-    "stream": false
-   }
-  ]
- },
- "entity.drowned.death_water": {
-  "replace": true,
-  "subtitle": "subtitles.entity.drowned.death",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_die_1",
-    "volume": 0.61,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_2",
-    "volume": 1,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_3",
-    "volume": 0.97,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_4",
-    "volume": 0.89,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_5",
-    "volume": 0.86,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_6",
-    "volume": 0.58,
-    "stream": false
-   }
-  ]
- },
- "entity.zombie.infect": {
-  "replace": true,
-  "subtitle": "subtitles.entity.zombie.infect",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_hurt_1",
-    "volume": 0.5,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_2",
-    "volume": 0.51,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_3",
-    "volume": 0.52,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_4",
-    "volume": 0.62,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_5",
-    "volume": 0.58,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_hurt_6",
-    "volume": 0.55,
-    "stream": false
-   }
-  ]
- },
- "entity.zombie.converted_to_drowned": {
-  "replace": true,
-  "subtitle": "subtitles.entity.zombie.converted_to_drowned",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_die_1",
-    "volume": 0.61,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_2",
-    "volume": 1,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_3",
-    "volume": 0.97,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_4",
-    "volume": 0.89,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_5",
-    "volume": 0.86,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_6",
-    "volume": 0.58,
-    "stream": false
-   }
-  ]
- },
- "entity.husk.converted_to_zombie": {
-  "replace": true,
-  "subtitle": "subtitles.entity.husk.converted_to_zombie",
-  "sounds": [
-   {
-    "name": "itz:entity/zombie/zombie_die_1",
-    "volume": 0.61,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_2",
-    "volume": 1,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_3",
-    "volume": 0.97,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_4",
-    "volume": 0.89,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_5",
-    "volume": 0.86,
-    "stream": false
-   },
-   {
-    "name": "itz:entity/zombie/zombie_die_6",
-    "volume": 0.58,
-    "stream": false
-   }
-  ]
- }
+  "entity.zombie.ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.zombie.ambient",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_ambient_1",
+        "volume": 0.82,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_2",
+        "volume": 0.43,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_3",
+        "volume": 0.64,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_4",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_5",
+        "volume": 0.76,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_6",
+        "volume": 0.59,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_7",
+        "volume": 0.48,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_8",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:zone/silence",
+        "stream": false,
+        "weight": 102
+      }
+    ]
+  },
+  "entity.zombie.hurt": {
+    "replace": true,
+    "subtitle": "subtitles.entity.zombie.hurt",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_hurt_1",
+        "volume": 0.5,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_2",
+        "volume": 0.51,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_3",
+        "volume": 0.52,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_4",
+        "volume": 0.62,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_5",
+        "volume": 0.58,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_6",
+        "volume": 0.55,
+        "stream": false
+      }
+    ]
+  },
+  "entity.zombie.death": {
+    "replace": true,
+    "subtitle": "subtitles.entity.zombie.death",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_die_1",
+        "volume": 0.61,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_2",
+        "volume": 1,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_3",
+        "volume": 0.97,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_4",
+        "volume": 0.89,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_5",
+        "volume": 0.86,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_6",
+        "volume": 0.58,
+        "stream": false
+      }
+    ]
+  },
+  "entity.zombie_villager.ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.zombie_villager.ambient",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_ambient_1",
+        "volume": 0.82,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_2",
+        "volume": 0.43,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_3",
+        "volume": 0.64,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_4",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_5",
+        "volume": 0.76,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_6",
+        "volume": 0.59,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_7",
+        "volume": 0.48,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_8",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:zone/silence",
+        "stream": false,
+        "weight": 102
+      }
+    ]
+  },
+  "entity.zombie_villager.hurt": {
+    "replace": true,
+    "subtitle": "subtitles.entity.zombie_villager.hurt",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_hurt_1",
+        "volume": 0.5,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_2",
+        "volume": 0.51,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_3",
+        "volume": 0.52,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_4",
+        "volume": 0.62,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_5",
+        "volume": 0.58,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_6",
+        "volume": 0.55,
+        "stream": false
+      }
+    ]
+  },
+  "entity.zombie_villager.death": {
+    "replace": true,
+    "subtitle": "subtitles.entity.zombie_villager.death",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_die_1",
+        "volume": 0.61,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_2",
+        "volume": 1,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_3",
+        "volume": 0.97,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_4",
+        "volume": 0.89,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_5",
+        "volume": 0.86,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_6",
+        "volume": 0.58,
+        "stream": false
+      }
+    ]
+  },
+  "entity.husk.ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.husk.ambient",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_ambient_1",
+        "volume": 0.82,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_2",
+        "volume": 0.43,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_3",
+        "volume": 0.64,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_4",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_5",
+        "volume": 0.76,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_6",
+        "volume": 0.59,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_7",
+        "volume": 0.48,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_8",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:zone/silence",
+        "stream": false,
+        "weight": 102
+      }
+    ]
+  },
+  "entity.husk.hurt": {
+    "replace": true,
+    "subtitle": "subtitles.entity.husk.hurt",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_hurt_1",
+        "volume": 0.5,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_2",
+        "volume": 0.51,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_3",
+        "volume": 0.52,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_4",
+        "volume": 0.62,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_5",
+        "volume": 0.58,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_6",
+        "volume": 0.55,
+        "stream": false
+      }
+    ]
+  },
+  "entity.husk.death": {
+    "replace": true,
+    "subtitle": "subtitles.entity.husk.death",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_die_1",
+        "volume": 0.61,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_2",
+        "volume": 1,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_3",
+        "volume": 0.97,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_4",
+        "volume": 0.89,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_5",
+        "volume": 0.86,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_6",
+        "volume": 0.58,
+        "stream": false
+      }
+    ]
+  },
+  "entity.drowned.ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.drowned.ambient",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_ambient_1",
+        "volume": 0.82,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_2",
+        "volume": 0.43,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_3",
+        "volume": 0.64,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_4",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_5",
+        "volume": 0.76,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_6",
+        "volume": 0.59,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_7",
+        "volume": 0.48,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_8",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:zone/silence",
+        "stream": false,
+        "weight": 102
+      }
+    ]
+  },
+  "entity.drowned.hurt": {
+    "replace": true,
+    "subtitle": "subtitles.entity.drowned.hurt",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_hurt_1",
+        "volume": 0.5,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_2",
+        "volume": 0.51,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_3",
+        "volume": 0.52,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_4",
+        "volume": 0.62,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_5",
+        "volume": 0.58,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_6",
+        "volume": 0.55,
+        "stream": false
+      }
+    ]
+  },
+  "entity.drowned.death": {
+    "replace": true,
+    "subtitle": "subtitles.entity.drowned.death",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_die_1",
+        "volume": 0.61,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_2",
+        "volume": 1,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_3",
+        "volume": 0.97,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_4",
+        "volume": 0.89,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_5",
+        "volume": 0.86,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_6",
+        "volume": 0.58,
+        "stream": false
+      }
+    ]
+  },
+  "entity.drowned.ambient_water": {
+    "replace": true,
+    "subtitle": "subtitles.entity.drowned.ambient",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_ambient_1",
+        "volume": 0.82,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_2",
+        "volume": 0.43,
+        "stream": false,
+        "weight": 1
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_3",
+        "volume": 0.64,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_4",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_5",
+        "volume": 0.76,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_6",
+        "volume": 0.59,
+        "stream": false,
+        "weight": 3
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_7",
+        "volume": 0.48,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "itz:entity/zombie/zombie_ambient_8",
+        "volume": 0.58,
+        "stream": false,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:zone/silence",
+        "stream": false,
+        "weight": 102
+      }
+    ]
+  },
+  "entity.drowned.hurt_water": {
+    "replace": true,
+    "subtitle": "subtitles.entity.drowned.hurt",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_hurt_1",
+        "volume": 0.5,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_2",
+        "volume": 0.51,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_3",
+        "volume": 0.52,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_4",
+        "volume": 0.62,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_5",
+        "volume": 0.58,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_6",
+        "volume": 0.55,
+        "stream": false
+      }
+    ]
+  },
+  "entity.drowned.death_water": {
+    "replace": true,
+    "subtitle": "subtitles.entity.drowned.death",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_die_1",
+        "volume": 0.61,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_2",
+        "volume": 1,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_3",
+        "volume": 0.97,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_4",
+        "volume": 0.89,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_5",
+        "volume": 0.86,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_6",
+        "volume": 0.58,
+        "stream": false
+      }
+    ]
+  },
+  "entity.zombie.infect": {
+    "replace": true,
+    "subtitle": "subtitles.entity.zombie.infect",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_hurt_1",
+        "volume": 0.5,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_2",
+        "volume": 0.51,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_3",
+        "volume": 0.52,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_4",
+        "volume": 0.62,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_5",
+        "volume": 0.58,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_hurt_6",
+        "volume": 0.55,
+        "stream": false
+      }
+    ]
+  },
+  "entity.zombie.converted_to_drowned": {
+    "replace": true,
+    "subtitle": "subtitles.entity.zombie.converted_to_drowned",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_die_1",
+        "volume": 0.61,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_2",
+        "volume": 1,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_3",
+        "volume": 0.97,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_4",
+        "volume": 0.89,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_5",
+        "volume": 0.86,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_6",
+        "volume": 0.58,
+        "stream": false
+      }
+    ]
+  },
+  "entity.husk.converted_to_zombie": {
+    "replace": true,
+    "subtitle": "subtitles.entity.husk.converted_to_zombie",
+    "sounds": [
+      {
+        "name": "itz:entity/zombie/zombie_die_1",
+        "volume": 0.61,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_2",
+        "volume": 1,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_3",
+        "volume": 0.97,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_4",
+        "volume": 0.89,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_5",
+        "volume": 0.86,
+        "stream": false
+      },
+      {
+        "name": "itz:entity/zombie/zombie_die_6",
+        "volume": 0.58,
+        "stream": false
+      }
+    ]
+  }
 }
