@@ -7233,10 +7233,6 @@ hash = "f63782566917265c92ae1eac35731dc6708b7b0745ad7bc26c9d29f5b1b47d6b"
 metafile = true
 
 [[files]]
-file = "mods/bettercombat-forge-1.9.0+1.20.1.jar"
-hash = "49c69dccf2c641246b4e3deca81ebac21f0ee119e81fc713b838b8e33569eea1"
-
-[[files]]
 file = "mods/betterdays.pw.toml"
 hash = "75797dd39d32acf95de8db73ddd873538689a0a7191ef15b7a0cc3300896d964"
 metafile = true
