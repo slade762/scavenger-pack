@@ -13,7 +13,7 @@
   "adsTransitionSpeed": 2.5,
   "nohands": false,
   "hand1f": true,
-  "nearPlane": 0.05,
+  "nearPlane": 0.001,
   "hideSkinHatInTab": false,
   "hideTaczHeadHitbox": false
 }

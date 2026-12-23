@@ -1,0 +1,64 @@
+{
+  "comment1": "The following section is used for overriding the default 1:1 damage values applied to vehicles in packs from external sources.",
+  "comment2": "This is useful for modpack creators that wish to include MTS in packs with other weapons that don't know about the various hitbox and armor systems.",
+  "comment3": "The entries in here are first indexed by the pack, then the vehicle ID.",
+  "comment4": "If you need the full listing of items, set dumpDamageConfig to true in the general config section.",
+  "comment5": "This will overwrite this file with all vehicles in all packs.",
+  "overrides": {
+    "auweschveb": {
+      "auweschveb_vehicle_krakowiak": 1.0,
+      "auweschveb_vehicle_satellite_601_kombi": 1.0,
+      "auweschveb_vehicle_w50": 1.0,
+      "auweschveb_vehicle_khleb": 1.0,
+      "auweschveb_vehicle_khleb_fire": 1.0,
+      "auweschveb_vehicle_volgohod": 1.0,
+      "auweschveb_vehicle_volgohodz": 1.0,
+      "auweschveb_vehicle_volgohod_wagon": 1.0,
+      "auweschveb_vehicle_a115": 1.0,
+      "auweschveb_vehicle_satellite_601": 1.0,
+      "auweschveb_rollingstock_shunter_diesel_2": 1.0,
+      "auweschveb_vehicle_satellite_601_limousine": 1.0,
+      "auweschveb_vehicle_khleb_police": 1.0,
+      "auweschveb_vehicle_jugo": 1.0,
+      "auweschveb_vehicle_khleb_ambulance": 1.0,
+      "auweschveb_vehicle_voron": 1.0,
+      "auweschveb_vehicle_volgohod_wagon_ambulance": 1.0,
+      "auweschveb_vehicle_naz_15tr": 1.0,
+      "auweschveb_vehicle_tractor72": 1.0
+    },
+    "auweschvebh": {
+      "auweschveb_vehicle_obj03": 1.0,
+      "auweschveb_vehicle_gaz_a4": 1.0,
+      "auweschveb_vehicle_obj04": 1.0,
+      "auweschveb_vehicle_airship_1": 1.0,
+      "auweschveb_vehicle_obj40": 1.0
+    },
+    "auweschvebm": {
+      "auweschveb_vehicle_bt6": 1.0,
+      "auweschveb_vehicle_obj56": 1.0,
+      "auweschveb_vehicle_a_heli_1": 1.0,
+      "auweschveb_vehicle_ba_1": 1.0,
+      "auweschveb_vehicle_a_yf40": 1.0,
+      "auweschveb_vehicle_a_yf20a": 1.0,
+      "auweschveb_vehicle_bt11": 1.0,
+      "auweschveb_vehicle_art_0152_4": 1.0,
+      "auweschveb_vehicle_bt3": 1.0,
+      "auweschveb_vehicle_a_yf22": 1.0,
+      "auweschveb_vehicle_bt1": 1.0,
+      "auweschveb_vehicle_bt2": 1.0,
+      "auweschveb_vehicle_obj70": 1.0,
+      "auweschveb_vehicle_gromotuha": 1.0
+    },
+    "auweschvebx": {
+      "auweschveb_vehicle_volgohod_2000": 1.0,
+      "auweschveb_vehicle_obj570": 1.0
+    },
+    "iav": {
+      "iav_rollingstock_boxcar": 1.0,
+      "iav_trailer": 1.0,
+      "iav_rollingstock_flatcar": 1.0,
+      "wren": 1.0,
+      "iav_a_pallet": 1.0
+    }
+  }
+}

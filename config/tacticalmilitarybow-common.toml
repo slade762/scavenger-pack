@@ -1,0 +1,32 @@
+
+[gameplay]
+	gunDurability = true
+	gunJamming = true
+	underwaterFiring = false
+	gunAdvantage = true
+	enableHeadShots = true
+	mobsDropHelmets = true
+	playersDropHelmets = true
+	ignoreLeaves = true
+	enableKnockback = true
+	improvedHitboxes = false
+	drawAnimation = true
+	#Range: 0.0 ~ 1.0
+	growBoundingBoxAmount = 0.3
+	#Range: 1.0 ~ 1.7976931348623157E308
+	criticalDamageMultiplier = 1.5
+
+	[gameplay.griefing]
+		setFireToBlocks = true
+		enableGlassBreaking = true
+		enableWoodBreaking = true
+		fragileBlockDrops = true
+		#Range: 0.0 ~ 1.0
+		fragileBlockBreakChance = 1.0
+		#Range: 0.0 ~ 1.0
+		woodBlockBreakChance = 0.1
+
+[world]
+	#Range: 1 ~ 10
+	playerGunfireVolume = 8
+

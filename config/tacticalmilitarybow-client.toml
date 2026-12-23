@@ -1,0 +1,22 @@
+
+[display]
+	showAmmoGUI = true
+	showTimersGUI = true
+	aimingHidesTimers = true
+	dynamicCrosshair = true
+	enableCameraRecoil = true
+	sprintingAnimation = true
+	enableBlood = false
+	#Range: 0.0 ~ 1.0
+	swaySensitivity = 0.3
+	#Range: 0.0 ~ 2.0
+	bobbingIntensity = 1.0
+	#Range: -10000 ~ 10000
+	displayAmmoGUIXOffset = 0
+	#Range: -10000 ~ 10000
+	displayAmmoGUIYOffset = 0
+
+[controls]
+	#Range: 0.0 ~ 1.0
+	aimDownSightSensitivity = 0.75
+
