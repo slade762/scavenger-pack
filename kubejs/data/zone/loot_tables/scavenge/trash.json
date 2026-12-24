@@ -1,0 +1,54 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_home",
+     "weight": 2000
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_industrial",
+     "weight": 1000
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/food",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/money",
+     "weight": 150
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/charms",
+     "weight": 50
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/artifacts_low",
+     "weight": 100
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 6200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_home",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_tech",
+     "weight": 400
+    }
+   ]
+  }
+ ]
+}

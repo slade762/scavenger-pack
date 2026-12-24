@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:gunpowdergreen",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:gunpowerred",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:walkie_talkie",
+     "weight": 100
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:helix",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:gas_analyzer",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:ms_4000",
+     "weight": 50
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:sas",
+     "weight": 40
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:militarycircuitboards",
+     "weight": 20
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:defibrillator",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:ledx",
+     "weight": 10
+    }
+   ]
+  }
+ ]
+}

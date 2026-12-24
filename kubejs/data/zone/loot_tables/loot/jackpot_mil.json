@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:intelligence",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:intelligencefolder",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:jammer",
+     "weight": 15
+    }
+   ]
+  }
+ ]
+}

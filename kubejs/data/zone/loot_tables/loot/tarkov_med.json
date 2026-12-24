@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:potassium",
+     "weight": 160
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:tetracycline",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:salinebag_empty",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:salinebag",
+     "weight": 100
+    }
+   ]
+  }
+ ]
+}

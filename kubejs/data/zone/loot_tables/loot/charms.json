@@ -1,0 +1,270 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_bottle_cap",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_bolt",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_dice",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_cookie",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_tushonka",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_vodka",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_key",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_lightning",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_duck",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_fish",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_mushroom",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_heart",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_heart_pink",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_heart_blue",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_moon",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_radiation",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_bullet",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_dog_tag",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_gas_mask",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_grenade",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_sword",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_pumpkin",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_red_star",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_star_gold",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_frog",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_frog_brown",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_frog_blue",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_frog_pink",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_kitty",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_kitty_black",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_kitty_grey",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_kitty_white",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_bunny",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_bunny_brown",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_bunny_grey",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_cow",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_cow_brown",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_cow_strawberry",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_puppy",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_puppy_white",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_fox",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_owl",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_pig",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_chick",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_teddy",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_matryoshka",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_raven",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_clover",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_horseshoe",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_crystal",
+     "weight": 10
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_skull",
+     "weight": 10
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:charm_fang",
+     "weight": 10
+    }
+   ]
+  }
+ ]
+}

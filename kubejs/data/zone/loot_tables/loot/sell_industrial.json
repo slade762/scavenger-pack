@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:bent_wrench",
+     "weight": 220
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:copper_wire_coil",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:pneumatic_valve",
+     "weight": 160
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:electric_motor",
+     "weight": 110
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:lead_ingot_technical",
+     "weight": 90
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:industrial_bearing",
+     "weight": 50
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:control_board",
+     "weight": 25
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:gilded_relay_contacts",
+     "weight": 7
+    }
+   ]
+  }
+ ]
+}

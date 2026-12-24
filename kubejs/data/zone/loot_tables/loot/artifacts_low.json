@@ -1,0 +1,1322 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:swamp",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:mold",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:seaweed",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:spore",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:bubble",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:rot",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:moss_clump",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:toad",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:slime_ball",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:duckweed",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:mudstone",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:cinder",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:slag",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:ember",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:ash_lump",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:heat_stone",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:magma_pearl",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:scorchite",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:flare",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:char",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:lava_drop",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:soot",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:crust",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:loop",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:burr",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:dark_crystal",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:tape_scrap",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:rusty_capacitor",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:bulb_shard",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:antenna_dust",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:tangled_wire",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:broken_transistor",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"COMMON\"}"
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"UNCOMMON\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.35
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"SPECIAL\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.12
+        }
+       ]
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ArtifactRarity:\"RARE\"}",
+       "conditions": [
+        {
+         "condition": "minecraft:random_chance",
+         "chance": 0.04
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

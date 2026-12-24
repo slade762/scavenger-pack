@@ -1,0 +1,70 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:luckysmoke",
+     "weight": 160
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:marlborosmoke",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:m_20smoke",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:tea",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:tape",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:kek",
+     "weight": 70
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:vitamin",
+     "weight": 90
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:controller",
+     "weight": 70
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:zphone",
+     "weight": 40
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:xphone",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:tetriz",
+     "weight": 25
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:gold_coin",
+     "weight": 12
+    }
+   ]
+  }
+ ]
+}

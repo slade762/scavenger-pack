@@ -1,0 +1,75 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:telogreika",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:denim_jacket",
+     "weight": 160
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:windbreaker",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:flannel_work_jacket",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:watch_cap",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:ushanka",
+     "weight": 80
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:raincoat",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:scarf_gray",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:scarf_olive",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:scarf_black",
+     "weight": 50
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:scarf_red",
+     "weight": 40
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:hunting_parka",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "survival_essentials:sheepskin_coat",
+     "weight": 20
+    }
+   ]
+  }
+ ]
+}

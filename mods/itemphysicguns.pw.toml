@@ -1,0 +1,44 @@
+filename = 'itemphysicguns-1.0.3-7686b43.jar'
+name = 'ItemPhysic Guns'
+side = 'client'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.2', '1.20.3', '1.20.4', '1.20.5', '1.20.6' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.3'
+
+[download]
+hash = '95b32bedf54e15644c813700d6fecf66ca63819a54061125ffd0b5caf7f4a8bdb7987b3085394816e28cf6837009626fb62be986eed6c07b5ca35227ecc1f437'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/P5jUo1gr/versions/72ExnjER/itemphysicguns-1.0.3-7686b43.jar'
+
+[update.modrinth]
+mod-id = 'P5jUo1gr'
+version = '72ExnjER'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'OuyCgP8t'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Cd3DYqzn'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lDzXAiqs'
+type = 'OPTIONAL'
+version = 'A57yER99'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'aT8BzaOj'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'og4KPYmA'
+type = 'OPTIONAL'
+version = 'Wrtpn08m'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'SzzJttH8'
+type = 'OPTIONAL'

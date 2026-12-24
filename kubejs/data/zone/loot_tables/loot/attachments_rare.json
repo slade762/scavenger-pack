@@ -1,0 +1,472 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"fzbe:pso1\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"fzbe:giperon\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"fzbe:pbs4\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"fzbe:aks74u_flash_hider\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"fzbe:aks74u_extended_mag_1\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"fzbe:aks74u_extended_mag_2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"fzbe:mc153_extended_mag_2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"fzbe:kiparis_extended_mag_2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"ra1k:scope_pso1\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"ra1k:fpx_sight_552\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"ra1k:sight_magnifier\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"ra1k:sight_velociraptor\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"ra1k:vudu_6x\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"ra1k:939_silencer\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"ra1k:fast_mag\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"ra1k:xmag\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:scope_holosun\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:scope_karrina\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:scope_re\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:muzzle_b_komodo\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:muzzle_s_c784\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:muzzle_s_fd197\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:muzzle_s_fss5\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:muzzle_s_gogol9\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:muzzle_s_osprey\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:muzzle_s_widemouth\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:muzzle_s_gsx\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:muzzle_s_z60\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:grip_bipod1\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:grip_bipod2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:grip_bipod\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:grip_bipod_aio\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:stock_heavy1\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:stock_heavy2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"gucci_attachments:stock_precise\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"tacz:scope_acog_ta31\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"tacz:scope_elcan_4x\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"tacz:scope_standard_8x\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"tacz:muzzle_silencer_mirage\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"tacz:muzzle_silencer_phantom_s1\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"tacz:extended_mag_2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tacz:attachment",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{AttachmentId:\"tacz:extended_mag_3\"}"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

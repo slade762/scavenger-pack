@@ -1,0 +1,85 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:tplug",
+     "weight": 160
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:sparkplug",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:magnet",
+     "weight": 130
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:led_light",
+     "weight": 110
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:cpu_fan",
+     "weight": 110
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:lcd",
+     "weight": 90
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:circuitboard",
+     "weight": 80
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:memorystick",
+     "weight": 80
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:psu",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:hdd",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:sparkplugbox",
+     "weight": 50
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:wificamera",
+     "weight": 40
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:cpu",
+     "weight": 40
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:ssdc",
+     "weight": 25
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:laptop",
+     "weight": 15
+    }
+   ]
+  }
+ ]
+}

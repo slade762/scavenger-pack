@@ -1,0 +1,88 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 3,
+    "max": 5
+   },
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/ammo",
+     "weight": 2400
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments",
+     "weight": 1700
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments_rare",
+     "weight": 300
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/gear",
+     "weight": 1600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_military",
+     "weight": 1500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/grenades",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/meds",
+     "weight": 800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/food",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/money",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/parts",
+     "weight": 1200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_mil",
+     "weight": 1200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_mil",
+     "weight": 80
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:armour/t1",
+     "weight": 300
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 9700
+    }
+   ]
+  }
+ ]
+}

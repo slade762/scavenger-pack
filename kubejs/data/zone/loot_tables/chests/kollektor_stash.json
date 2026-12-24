@@ -1,0 +1,114 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 5,
+    "max": 7
+   },
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/ammo",
+     "weight": 1400
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments",
+     "weight": 1400
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments_rare",
+     "weight": 1000
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/gear",
+     "weight": 1300
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_military",
+     "weight": 1800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_industrial",
+     "weight": 800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/meds",
+     "weight": 1000
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/artifacts_mid",
+     "weight": 700
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/artifacts_high",
+     "weight": 300
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/charms",
+     "weight": 300
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/parts",
+     "weight": 800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_mil",
+     "weight": 1300
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_tech",
+     "weight": 800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_mil",
+     "weight": 150
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_med",
+     "weight": 50
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_tech",
+     "weight": 60
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:rubble_1000",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 12
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

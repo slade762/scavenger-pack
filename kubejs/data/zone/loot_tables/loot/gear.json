@@ -1,0 +1,95 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:bolt",
+     "weight": 140,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 5,
+        "max": 12
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:phase",
+     "weight": 30,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:battery",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:flare",
+     "weight": 100,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:digital_watch",
+     "weight": 40
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:field_watch",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:anomalous_battery",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:sharpening_essence",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:changing_serum",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:headlamp",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "zone_tactical_anims:armor_repair_kit",
+     "weight": 10
+    }
+   ]
+  }
+ ]
+}

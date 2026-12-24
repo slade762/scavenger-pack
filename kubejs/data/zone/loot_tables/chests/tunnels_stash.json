@@ -1,0 +1,109 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 4,
+    "max": 6
+   },
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/ammo",
+     "weight": 1600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments",
+     "weight": 1500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments_rare",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/gear",
+     "weight": 1400
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_military",
+     "weight": 1800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/meds",
+     "weight": 1200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/grenades",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/artifacts_mid",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/charms",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/food",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/parts",
+     "weight": 1000
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_mil",
+     "weight": 1200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_tech",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_mil",
+     "weight": 100
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_med",
+     "weight": 30
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:rubble_1000",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 6
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

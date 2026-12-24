@@ -1,0 +1,40 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "itz:copper_wire",
+     "weight": 140,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "itz:chemtape",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "itz:armor_plate",
+     "weight": 90
+    },
+    {
+     "type": "minecraft:item",
+     "name": "itz:kevlar_textile",
+     "weight": 90
+    }
+   ]
+  }
+ ]
+}

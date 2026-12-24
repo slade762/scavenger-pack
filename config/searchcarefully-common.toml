@@ -39,10 +39,10 @@
 	#Enable single slot search mode (search items one by one in order)
 	#When enabled, items will be searched one by one starting from the first slot
 	#Default: false
-	enableSingleSlotSearch = false
+	enableSingleSlotSearch = true
 	#Apply 3x time multiplier when single slot search mode is enabled
 	#Default: true
-	singleSlotSearchTimeMultiplier = true
+	singleSlotSearchTimeMultiplier = false
 
 	["Search System Configuration"."Mouse Target Search"]
 		#Enable mouse-targeted search mode

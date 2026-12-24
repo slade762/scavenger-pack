@@ -1,0 +1,45 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:military_map_tablet",
+     "weight": 220
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:high_power_radio_tube",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:callsign_tables_set",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:waveguide_fragment",
+     "weight": 70
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:sealed_duty_log",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:zgrls_secret_cipher_notebook",
+     "weight": 8
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:zgrls_classified_dossier",
+     "weight": 5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 4,
+    "max": 6
+   },
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_lab",
+     "weight": 4200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/meds",
+     "weight": 1600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/gear",
+     "weight": 1000
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_military",
+     "weight": 1000
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments_rare",
+     "weight": 300
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/money",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/artifacts_mid",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/artifacts_high",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/parts",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_tech",
+     "weight": 800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_med",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_mil",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_med",
+     "weight": 90
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_tech",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_mil",
+     "weight": 40
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:armour/t1",
+     "weight": 1000
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:armour/t2",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 8400
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:cracked_test_tube",
+     "weight": 220
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:empty_medical_injector",
+     "weight": 180
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:biosample_capsule",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:lab_research_tablet",
+     "weight": 110
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:unknown_reagent_ampoule",
+     "weight": 70
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:cryo_container",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:research_data_chip",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:project_x_capsule",
+     "weight": 10
+    }
+   ]
+  }
+ ]
+}

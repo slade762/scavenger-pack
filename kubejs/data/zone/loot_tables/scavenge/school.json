@@ -1,0 +1,68 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 1,
+    "max": 2
+   },
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_home",
+     "weight": 3600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/food",
+     "weight": 1800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/money",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/clothes",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/charms",
+     "weight": 300
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/gear",
+     "weight": 400
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/artifacts_low",
+     "weight": 100
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 2700
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_tech",
+     "weight": 800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_home",
+     "weight": 800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_tech",
+     "weight": 20
+    }
+   ]
+  }
+ ]
+}

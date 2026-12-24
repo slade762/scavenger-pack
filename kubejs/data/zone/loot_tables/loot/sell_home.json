@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:cracked_enamel_mug",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:worn_playing_cards",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:rusty_kitchen_knife",
+     "weight": 180
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:old_transistor_radio",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:polyot_wristwatch",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:worn_teddy_bear",
+     "weight": 80
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:wedding_ring",
+     "weight": 40
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:prewar_photo_album",
+     "weight": 20
+    }
+   ]
+  }
+ ]
+}

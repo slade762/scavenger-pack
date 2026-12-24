@@ -1,0 +1,43 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 1,
+    "max": 3
+   },
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/food",
+     "weight": 5200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_home",
+     "weight": 2400
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/money",
+     "weight": 400
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/meds",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 1800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_home",
+     "weight": 500
+    }
+   ]
+  }
+ ]
+}

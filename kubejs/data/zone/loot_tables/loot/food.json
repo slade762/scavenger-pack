@@ -1,0 +1,65 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:stew_can",
+     "weight": 240
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:solyanka",
+     "weight": 160
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:energy_drink",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:nuka_kola",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:vodka_hryuchevo",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:field_ration",
+     "weight": 90
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:thermos",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "itz:vodka",
+     "weight": 70
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:mre",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:cola",
+     "weight": 80
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:mayonnaise",
+     "weight": 30
+    }
+   ]
+  }
+ ]
+}

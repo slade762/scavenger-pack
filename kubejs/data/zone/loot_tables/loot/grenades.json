@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "esap:frag_grenade",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "esap:smoke_grenade",
+     "weight": 50
+    },
+    {
+     "type": "minecraft:item",
+     "name": "esap:gas_grenade",
+     "weight": 20
+    }
+   ]
+  }
+ ]
+}

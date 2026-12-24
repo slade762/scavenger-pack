@@ -1,280 +1,171 @@
 {
-  "type": "minecraft:chest",
-  "pools": [
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 3,
+    "max": 5
+   },
+   "entries": [
     {
-      "name": "supplies",
-      "rolls": {
-        "type": "minecraft:uniform",
-        "min": 1,
-        "max": 3
-      },
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "name": "itz:chests/military"
-        }
-      ]
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/ammo",
+     "weight": 1600
     },
     {
-      "name": "ammo",
-      "rolls": {
-        "type": "minecraft:uniform",
-        "min": 1,
-        "max": 2
-      },
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.65
-        }
-      ],
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "tacz:ammo",
-          "weight": 40,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AmmoId:\"tacz:9x18\"}"
-            },
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 8,
-                "max": 24
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tacz:ammo",
-          "weight": 30,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AmmoId:\"tacz:545x39\"}"
-            },
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 10,
-                "max": 30
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tacz:ammo",
-          "weight": 25,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AmmoId:\"tacz:12g\"}"
-            },
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 4,
-                "max": 12
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tacz:ammo",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AmmoId:\"tacz:9x39\"}"
-            },
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 5,
-                "max": 15
-              }
-            }
-          ]
-        }
-      ]
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments",
+     "weight": 1500
     },
     {
-      "name": "gun",
-      "rolls": 1,
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.2
-        }
-      ],
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/pm",
-          "weight": 40
-        },
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/fort12",
-          "weight": 15
-        },
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/obrez",
-          "weight": 20
-        },
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/mp155",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/aks74u",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/ak74",
-          "weight": 5
-        }
-      ]
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/attachments_rare",
+     "weight": 800
     },
     {
-      "name": "attachment",
-      "rolls": 1,
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.12
-        }
-      ],
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "tacz:attachment",
-          "weight": 30,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AttachmentId:\"ra1k:okp7\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tacz:attachment",
-          "weight": 25,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AttachmentId:\"ra1k:cobra\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tacz:attachment",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AttachmentId:\"ra1k:fast_mag\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tacz:attachment",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AttachmentId:\"ra1k:xmag\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tacz:attachment",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AttachmentId:\"ra1k:scope_pso1\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tacz:attachment",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{AttachmentId:\"ra1k:spear_silencer\"}"
-            }
-          ]
-        }
-      ]
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/gear",
+     "weight": 1400
     },
     {
-      "name": "backpack",
-      "rolls": 1,
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.05
-        }
-      ],
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/backpack",
-          "weight": 1
-        }
-      ]
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/sell_military",
+     "weight": 2000
     },
     {
-      "name": "rare_rifle",
-      "rolls": 1,
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.04
-        }
-      ],
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/ak105_suppressed",
-          "weight": 30
-        },
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/nl545_suppressed",
-          "weight": 30
-        },
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/spear_suppressed",
-          "weight": 20
-        },
-        {
-          "type": "minecraft:loot_table",
-          "name": "zone:bundles/vss",
-          "weight": 20
-        }
-      ]
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/meds",
+     "weight": 1000
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/money",
+     "weight": 800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/artifacts_mid",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/artifacts_high",
+     "weight": 150
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/charms",
+     "weight": 150
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_mil",
+     "weight": 1300
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/tarkov_tech",
+     "weight": 600
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_mil",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_med",
+     "weight": 40
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:loot/jackpot_tech",
+     "weight": 40
     }
-  ]
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/pm",
+     "weight": 800
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/obrez",
+     "weight": 400
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/fort12",
+     "weight": 300
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/mp155",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/aks74u",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/ak74",
+     "weight": 100
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 8000
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/backpack",
+     "weight": 500
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 9500
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/ak105_suppressed",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/nl545_suppressed",
+     "weight": 120
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/spear_suppressed",
+     "weight": 80
+    },
+    {
+     "type": "minecraft:loot_table",
+     "name": "zone:bundles/vss",
+     "weight": 80
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 9600
+    }
+   ]
+  }
+ ]
 }

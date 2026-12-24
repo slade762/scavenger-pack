@@ -92,3 +92,9 @@
 	#Only applies while a courier frame is worn; without a frame Carry On's own slowness is unchanged.
 	slownessByPackages = "0,2,3"
 
+[fullExo]
+	#Armoury full-body exoskeleton: walking speed while your weapon is raised (1.0 = normal walk).
+	#Without the exoskeleton zone_tactical_anims' raisedSpeed applies (0.5). Every other slowdown is cancelled completely.
+	#Range: 0.05 ~ 1.0
+	raisedSpeed = 0.65
+

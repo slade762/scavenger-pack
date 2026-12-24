@@ -1,0 +1,90 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "itz:anti_rads",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:bandgecivil",
+     "weight": 200
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:bandge",
+     "weight": 100
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:painkillers",
+     "weight": 140
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:ai_2",
+     "weight": 100
+    },
+    {
+     "type": "minecraft:item",
+     "name": "tarkovdayz:salewafirstaidkit",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:adaptogen",
+     "weight": 90
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:udar",
+     "weight": 70
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:topot",
+     "weight": 60
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:adrenaline",
+     "weight": 50
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:phoenix",
+     "weight": 40
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:neurostim",
+     "weight": 30
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:berserk",
+     "weight": 25
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:barricade",
+     "weight": 25
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:injection_800",
+     "weight": 20
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:injection_run_heal",
+     "weight": 15
+    }
+   ]
+  }
+ ]
+}
