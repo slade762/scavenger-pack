@@ -98,3 +98,33 @@
 	#Range: 0.05 ~ 1.0
 	raisedSpeed = 0.65
 
+[shields]
+	#1.24.0: share of a TaCZ bullet that a raised riot shield stops (0 = none, 1 = all of it).
+	#The armour-piercing part of a bullet always goes through.
+	#Range: 0.0 ~ 1.0
+	riotStopsBullets = 0.35
+	#1.24.0: share of an explosion that a raised riot shield stops.
+	#Range: 0.0 ~ 1.0
+	riotStopsBlasts = 0.5
+	#1.25.0: a melee hit while holding a tank shield makes that enemy attack you for this many seconds (a new hit starts the time again, 0 = off).
+	#Range: 0.0 ~ 60.0
+	pullSeconds = 5.0
+	#1.26.0: shield bash (left click while the shield is raised): enemies this close that can see you are pulled, in blocks.
+	#Range: 1.0 ~ 24.0
+	bashRadius = 6.0
+	#1.26.0: seconds between two shield bashes.
+	#Range: 0.0 ~ 120.0
+	bashCooldown = 8.0
+	#1.26.0: damage of a shield bash to enemies right in front of the shield (they are also shoved back).
+	#Range: 0.0 ~ 100.0
+	bashDamage = 3.0
+	#1.28.0: share of an explosion that a raised ballistic shield stops.
+	#Range: 0.0 ~ 1.0
+	ballisticStopsBlasts = 0.75
+	#1.28.0: wear of a raised ballistic shield per point of bullet damage it stops (at least 1 per hit; the shield has 1500).
+	#Range: 0.0 ~ 100.0
+	ballisticWearPerDamage = 0.25
+	#1.28.0: walking speed behind a raised ballistic shield, 1 = normal walk (riot shield 0.5, vanilla shield 0.2).
+	#Range: 0.05 ~ 1.0
+	ballisticRaisedSpeed = 0.3
+
