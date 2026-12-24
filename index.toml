@@ -8534,10 +8534,6 @@ file = "mods/visceral-1.20.1-forge-1.1.2.jar"
 hash = "7d87584a611053cdcda4942a9ee1b05a80ade9702e3b3708dca9043fbebf4bfb"
 
 [[files]]
-file = "mods/visualoverhaul-forge-5.0.1.jar"
-hash = "fa0d87f7284ef8c73324cfd91fdc552ddf716293e9263fe6c9f5b222af51c2f3"
-
-[[files]]
 file = "mods/voicechat-forge-1-20-1-2-6-22.pw.toml"
 hash = "1f3466d3327330f5c78c5fb648c4f4803a01302cd3cf87c2d807f9753d70d771"
 metafile = true
