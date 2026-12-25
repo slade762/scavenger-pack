@@ -1,0 +1,3 @@
+#The SCAVENGER Gear screen instead of the Curios inventory. false = the old screen.
+gearScreen = true
+

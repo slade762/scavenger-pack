@@ -1,9 +1,9 @@
-// Meds (Ward, 12/24): one med list, one job each. Sold by Doc Ilya and Shieldsister Lesya, sell prices for the barrel. Prefix zmed.
+// Meds (Ward, 12/24): one med list, one job each. Sold by Doc Ilya and Shieldsister Lesya, sell prices for the barrel. Prefix zmds.
 // All LesRaisins Tactical meds share ONE item id (lrtactical:consumable) and all its grenades another (lrtactical:throwable);
 // the NBT ConsumableId / ThrowableId says which one it is, so everything here goes by that id.
 // Old Tarkov / Anomaly Zone / Extinction meds they replace are taken off these shelves (Zoya's whole Meds tab too). The items still exist.
 // Runs after zone_armoury_infirmary, zone_bandit_work and zone_catalogues* load (alphabetical, one shared scope), before they register.
-var ZMED = {
+var ZMDS = {
   // [ConsumableId or item id, price, tab, tier (2 = Trusted 150, 3 = Friend 350)]
   STOCK: [
     ['tarkovdayz:bandge', 4000, 'Dressings', 1], ['lrtactical:vaseline', 5000, 'Dressings', 1], ['lrtactical:goldenstar', 8000, 'Dressings', 1],
@@ -34,43 +34,43 @@ var ZMED = {
    "lrtactical:molotov": 300
   }
 }
-var zmedOn = false
-try { zmedOn = Item.exists('lrtactical:consumable') } catch (e) {}
-function zmedWarn(k, e) { console.error('[zone] meds ' + k + ': ' + e) }
-function zmedKey(stack) {      // 'lrtactical:ai2' for our meds and grenades, '' for anything else
+var zmdsOn = false
+try { zmdsOn = Item.exists('lrtactical:consumable') } catch (e) {}
+function zmdsWarn(k, e) { console.error('[zone] meds ' + k + ': ' + e) }
+function zmdsKey(stack) {      // 'lrtactical:ai2' for our meds and grenades, '' for anything else
   var id = String(stack.id)
   if (id !== 'lrtactical:consumable' && id !== 'lrtactical:throwable') return ''
   var t = stack.nbt
   return t ? String(t.getString(id === 'lrtactical:consumable' ? 'ConsumableId' : 'ThrowableId')) : ''
 }
-if (zmedOn) {
-  try { if (typeof ZINF !== 'undefined') ZINF.STOCK = [] } catch (e) { zmedWarn('lesya', e) }
-  try { if (typeof ZCAZ_SELL !== 'undefined') ZCAZ_SELL = ZCAZ_SELL.filter(function (r) { return r[4] !== 'med' && r[0] !== 'anomalyzone:adaptogen' }) } catch (e) { zmedWarn('zoya', e) }
-  try { if (typeof ZBDW !== 'undefined') ZBDW.GEAR = ZBDW.GEAR.filter(function (r) { return r[0] !== 'tarkovdayz:painkillers' }) } catch (e) { zmedWarn('bandits', e) }
+if (zmdsOn) {
+  try { if (typeof ZINF !== 'undefined') ZINF.STOCK = [] } catch (e) { zmdsWarn('lesya', e) }
+  try { if (typeof ZCAZ_SELL !== 'undefined') ZCAZ_SELL = ZCAZ_SELL.filter(function (r) { return r[4] !== 'med' && r[0] !== 'anomalyzone:adaptogen' }) } catch (e) { zmdsWarn('zoya', e) }
+  try { if (typeof ZBDW !== 'undefined') ZBDW.GEAR = ZBDW.GEAR.filter(function (r) { return r[0] !== 'tarkovdayz:painkillers' }) } catch (e) { zmdsWarn('bandits', e) }
   try {
     if (typeof zsbPrice === 'function') {
-      var zmedOldPrice = zsbPrice
+      var zmdsOldPrice = zsbPrice
       zsbPrice = function (stack) {
-        try { var k = zmedKey(stack); if (k && ZMED.SELL[k] !== undefined) return ZMED.SELL[k] } catch (e) {}
-        return zmedOldPrice(stack)
+        try { var k = zmdsKey(stack); if (k && ZMDS.SELL[k] !== undefined) return ZMDS.SELL[k] } catch (e) {}
+        return zmdsOldPrice(stack)
       }
     }
-  } catch (e) { zmedWarn('barrel', e) }
+  } catch (e) { zmdsWarn('barrel', e) }
 }
-var zmedTicks = 0
+var zmdsTicks = 0
 ServerEvents.tick(function (event) {
-  if (!zmedOn || ++zmedTicks !== 140) return      // after Lesya (70), Zoya (80) and the Lazarus rows (100)
+  if (!zmdsOn || ++zmdsTicks !== 140) return      // after Lesya (70), Zoya (80) and the Lazarus rows (100)
   try {
     var ZT = Java.loadClass('com.slade.zonetactical.trade.ZoneTrade')
-    Object.keys(ZMED.SELLERS).forEach(function (who) {
-      var list = ZMED.STOCK.map(function (r) {
+    Object.keys(ZMDS.SELLERS).forEach(function (who) {
+      var list = ZMDS.STOCK.map(function (r) {
         var ours = r[0].indexOf('lrtactical:') === 0 || r[0].indexOf('stimshot:') === 0
         var e = { id: ours ? 'lrtactical:consumable' : r[0], count: 1, price: r[1], tab: r[2] }
         if (ours) e.nbt = '{ConsumableId:"' + r[0] + '"}'
-        if (r[3] > 1) { e.tier = r[3]; e.need = (r[3] === 2 ? 'Trusted (150)' : 'Friend (350)') + ' with ' + ZMED.SELLERS[who] }
+        if (r[3] > 1) { e.tier = r[3]; e.need = (r[3] === 2 ? 'Trusted (150)' : 'Friend (350)') + ' with ' + ZMDS.SELLERS[who] }
         return e
       })
       console.info('[zone] meds: ' + who + ' + ' + list.length + ' (' + ZT.catalogueAdd(who, JSON.stringify(list)) + ' in the catalogue)')
     })
-  } catch (e) { zmedWarn('shop', e) }
+  } catch (e) { zmdsWarn('shop', e) }
 })
