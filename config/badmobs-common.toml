@@ -2601,20 +2601,6 @@
 		#Should the entity spawn via mob conversion? i.e. villager -> zombie
 		allowConversions = true
 
-#Options for the meteor_shower mod.
-[meteor_shower]
-
-	#Spawning options for meteor_shower:fallen_star_entity
-	[meteor_shower.fallen_star_entity]
-		#Should the entity be allowed to spawn normally?
-		allowNormalSpawning = true
-		#Should spawners be able to spawn the entity?
-		allowSpawners = true
-		#Should spawn eggs be able to spawn the entity?
-		allowSpawnEggs = true
-		#Should the entity spawn via mob conversion? i.e. villager -> zombie
-		allowConversions = true
-
 #Options for the items_displayed mod.
 [items_displayed]
 
