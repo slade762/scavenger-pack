@@ -18,6 +18,7 @@ function zptgBuild() {
       var o = d.crate[k]; if (!o || pr > o[1]) d.crate[k] = [t === 'ore' ? 'Bohdan' : 'Halyna', pr]
     })
   })
+  if (typeof ZMED !== 'undefined') d.meds = ZMED.SELL   // 12/24: LesRaisins Tactical meds + grenades, by ConsumableId / ThrowableId (zone_meds.js)
   zptgJson = JSON.stringify(d)
   return zptgJson
 }

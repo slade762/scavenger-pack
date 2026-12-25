@@ -36,7 +36,7 @@
     {
      "type": "minecraft:loot_table",
      "name": "zone:loot/meds",
-     "weight": 400
+     "weight": 600
     },
     {
      "type": "minecraft:loot_table",

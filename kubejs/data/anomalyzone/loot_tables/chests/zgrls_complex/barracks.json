@@ -1,0 +1,186 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 4
+   },
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:field_ration",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:stew_can",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:energy_drink",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:vodka_hryuchevo",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:ai2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"stimshot:adrenaline_stim\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:bolt",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 6
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:worn_teddy_bear",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:worn_playing_cards",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:wedding_ring",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:steel_plate",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:ibuprofen\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:ibuprofen\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:blood_pack\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:goldenstar\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 9
+    }
+   ]
+  }
+ ]
+}

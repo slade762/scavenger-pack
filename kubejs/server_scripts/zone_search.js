@@ -6,6 +6,10 @@
 //  - Items start hidden and are revealed in the window by the Search Carefully mod (NBT "SearchTimeRemaining", in ticks). Its own
 //    loot modifier only touches tables with chest(s) in the path, so ours never got it: zsrchHide sets the time, by item, below.
 //  - Quest items never go in the shared window (somebody else could take them): the player on the quest gets them directly.
+// 12/24 HANDS-ON (scavenger 0.10.0): no window. The furniture opens in the world, everything lies in it for real, one click = take.
+//  - every spot except chests and barrels (and blocks the mod doesn't know): the loot window below stays for those
+//  - nothing is hidden: looking through it IS the search. Shared mode only. Same tables, same restock times
+//  - the loot lives in the furniture (MrCrayfish storage) or in data/scavenger_loot.dat (everything else), not in 'zsrch_shared'
 // A spot can also hide a quest item: players with that CNPC quest active find it in there (once per quest run).
 // Spots come from Zone Architect blueprints (zone_builder 'search' op -> global.zoneSearchAdd / zoneSearchDel, /build undo
 // removes them again) or by hand with the op commands. Creative players sneaking use the block normally (to edit furniture).
@@ -99,6 +103,32 @@ function zsrchRoll(srv, level, p, q, spot, cont) {
   } catch (e) { zsrchErr('loot ' + spot.t, e) }
 }
 // ---- shared spots
+// ---- hands-on (LootApi of the SCAVENGER mod)
+var zsrchHO = null
+function zsrchHands() {
+  if (zsrchHO === null) { try { zsrchHO = Java.loadClass('com.slade.scavenger.loot.LootApi') } catch (e) { zsrchHO = false; zsrchErr('hands-on', e) } }
+  return zsrchHO
+}
+// true = the click is ours to cancel, false = let it through (MrCrayfish storage opens itself)
+function zsrchHandsOn(srv, level, p, q, spot, HO) {
+  var x = q[0], y = q[1], z = q[2]
+  if (!HO.inUse(level, x, y, z)) {
+    var now = Number(level.getDayTime()), span = 24000 * (ZSRCH.DAYS[spot.t] || 3), e = Number(HO.restockAt(level, x, y, z))
+    if (e < 0 || now >= e || e - now > span * 1.3) {
+      var J = zsrchJava(), b = HO.batch(), max = zsrchRows(spot.t) * 9
+      try {
+        var params = new J.LPB(level).withParameter(J.LCP.ORIGIN, new J.V3(x + 0.5, y + 0.5, z + 0.5)).withParameter(J.LCP.THIS_ENTITY, p).withLuck(p.getLuck()).create(J.LCS.CHEST)
+        var got = srv.getLootData().getLootTable(new J.RL(spot.t)).getRandomItems(params)
+        for (var g = 0; g < got.size() && b.size() < max; g++) b.add(got.get(g))
+        HO.fill(level, x, y, z, b, Math.floor(now + span * (1 + Math.random() * 0.25)))
+      } catch (err) { zsrchErr('hands-on loot ' + spot.t, err) }
+    }
+  }
+  zsrchQuestGive(p, q.join(','), spot)
+  if (!HO.needsOpen(level, x, y, z)) return false
+  HO.open(p, x, y, z)
+  return true
+}
 function zsrchShared(srv) {
   if (!zsrchMode) zsrchMode = String(srv.persistentData.getString('zsrch_mode') || '') === 'personal' ? 'personal' : 'shared'
   return zsrchMode === 'shared'
@@ -235,6 +265,13 @@ BlockEvents.rightClicked(function (event) {
     var key = b.x + ',' + b.y + ',' + b.z, spot = zsrchSpots[key]
     if (!spot) return
     if (p.isCreative() && p.isShiftKeyDown()) return   // builders edit the furniture as usual
+    var HO = zsrchShared(srv) ? zsrchHands() : false, lv = srv.getLevel('minecraft:overworld')
+    if (HO && HO.supports(lv, b.x, b.y, b.z)) {
+      if (HO.isOpening(p, b.x, b.y, b.z)) return   // the engine asks if he may click here: yes
+      if (String(event.hand) != 'MAIN_HAND') { cancel = true; return }
+      cancel = zsrchHandsOn(srv, lv, p, [b.x, b.y, b.z], spot, HO)
+      return
+    }
     cancel = true
     if (String(event.hand) != 'MAIN_HAND') return
     var u = String(p.uuid), a = zsrchActive[u]
@@ -306,6 +343,8 @@ ServerEvents.commandRegistry(function (event) {
       zsrchLoad(srv); Object.keys(zsrchSpots).forEach(function (k) {
         var q = k.split(',').map(Number); if (Math.abs(q[0] - p.x) > 32 || Math.abs(q[2] - p.z) > 32 || Math.abs(q[1] - p.y) > 24) return
         if (zsrchLive[k] && zsrchLive[k].views.length) return
+        var HO = zsrchHands(), lv = srv.getLevel('minecraft:overworld')
+        if (HO && HO.supports(lv, q[0], q[1], q[2])) { if (HO.inUse(lv, q[0], q[1], q[2])) return; HO.unmark(lv, q[0], q[1], q[2]) }
         root.remove(k); delete zsrchLive[k]; n++ })
       srv.persistentData.put('zsrch_shared', root)
       zsrchSay(ctx.source, n + ' search spots within 32 blocks are fresh again'); return 1 }))

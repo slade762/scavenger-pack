@@ -1,0 +1,325 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:elbrus"
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:pda"
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:anomalous_battery",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 6,
+        "max": 10
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:anomalous_battery_block",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:legend_zone_blueprint",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:berloga_blueprint",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:hive",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:ksm",
+     "weight": 4
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 3,
+    "max": 5
+   },
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:ai2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"stimshot:adrenaline_stim\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:energy_drink",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:solyanka",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:vodka_hryuchevo",
+     "weight": 2
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:sharpening_essence",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 3,
+    "max": 5
+   },
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:cracked_test_tube",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:empty_medical_injector",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:biosample_capsule",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:lab_research_tablet",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:unknown_reagent_ampoule",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:cryo_container",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:research_data_chip",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:project_x_capsule",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 3
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:northern_bush",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:adamantium_ingot",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:data_block_silence",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 9
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:phase_anomalous",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:written_book",
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{title:'Приказ №77-Т',author:'штаб ПВО (вычеркнуто)',pages:['{\"text\": \"ПРИКАЗ № 77-Т\\\\nСОВ. СЕКРЕТНО\\\\n\\\\nОбъект «Градирня-3» признан неуправляемым тепловым образованием.\\\\n\\\\nПриказываю: уничтожить ракетным ударом. Силами дивизиона. Без вопросов. Без поэзии.\"}','{\"text\": \"ЗАЛП 1 (3 ракеты).\\\\nПопаданий: 3. Башня стала теплее на 4°. Эффект обратный.\\\\n\\\\nКомандир дивизиона: «Она ест тепло взрывов».\\\\nЯ ответил: «Тогда стреляйте холодным».\\\\n\\\\nНе поняли.\"}','{\"text\": \"ЗАЛП 2 (3 ракеты).\\\\nПопаданий: 3. К утру каждая пробоина заросла ровным тёплым светом. Не бетон зарастает, а ТЕПЛО.\\\\n\\\\nВ бинокль видно: внутри кто-то машет рукой. Рукой в перчатке из жара.\"}','{\"text\": \"ЗАЛП 3 (3 ракеты).\\\\nРакеты вернулись. Тем же курсом. Батареи больше нет. На её месте тёплое поле, трава лежит ровными кругами.\\\\n\\\\nВыпущено 9. Пробоин в стене 7. Две ракеты не найдены. Они внутри. Они ждут.\"}','{\"text\": \"ЗАЛП 4 — ОТМЕНЁН.\\\\nКомандир дивизиона сидит на земле и не встаёт. Говорит, ему так тепло, как никогда в жизни.\\\\n\\\\nПодписи нет. Подписывать нечем: руки нагрелись.\\\\n\\\\nКаждое попадание — подарок.\\\\nБольше не стрелять. Она просит ещё.\"}']}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 2,
+    "max": 3
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:sun",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:radiator",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:flare",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:magma_pearl",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:heat_stone",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:scorchite",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:lava_drop",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:ember",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:char",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 1,
+    "max": 2
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:energy_drink",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:thermos",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:ai2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:ksm",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

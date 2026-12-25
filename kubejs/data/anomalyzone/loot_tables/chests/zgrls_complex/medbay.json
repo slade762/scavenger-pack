@@ -1,0 +1,219 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 3,
+    "max": 5
+   },
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:ai2\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"stimshot:adrenaline_stim\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"stimshot:adrenaline_stim\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       }
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:blood_pack\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:goldenstar\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:ibuprofen\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:ibuprofen\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:vaseline\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:nuka_kola",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:carfak\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:cms\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:empty_medical_injector",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:biosample_capsule",
+     "weight": 2
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:carfak\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:cms\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:changing_serum",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 5
+    }
+   ]
+  }
+ ]
+}

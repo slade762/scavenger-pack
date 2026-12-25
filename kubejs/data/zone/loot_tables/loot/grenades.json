@@ -6,18 +6,63 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "esap:frag_grenade",
-     "weight": 30
+     "name": "lrtactical:throwable",
+     "weight": 300,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ThrowableId:\"stimshot:rgd_5\"}"
+      }
+     ]
     },
     {
      "type": "minecraft:item",
-     "name": "esap:smoke_grenade",
-     "weight": 50
+     "name": "lrtactical:throwable",
+     "weight": 100,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ThrowableId:\"lrtactical:rgn\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:throwable",
+     "weight": 350,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ThrowableId:\"lrtactical:smoke_grenade\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:throwable",
+     "weight": 200,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ThrowableId:\"lrtactical:flash_grenade\"}"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:throwable",
+     "weight": 150,
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ThrowableId:\"lrtactical:molotov\"}"
+      }
+     ]
     },
     {
      "type": "minecraft:item",
      "name": "esap:gas_grenade",
-     "weight": 20
+     "weight": 150
     }
    ]
   }

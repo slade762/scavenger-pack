@@ -1,0 +1,242 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:written_book",
+     "functions": [
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{title:'Записка (углём)',author:'последний сталкер',pages:['{\"text\": \"Нашёл на дне. Писали углём.\\\\n\\\\nЕсли ты это читаешь, ты зашёл между ног у башни. Она терпит. Она вообще всё терпит, пока ты не вспомнишь, что она живая.\"}','{\"text\": \"Считай аномалии. Я насчитал 18. Стоят красиво, кольцами, будто их ставили. Их и ставили: каждая чья-то смена.\\\\n\\\\nЖарка — Громов.\\\\nГейзер — Петрович (видишь, как радуется?)\\\\nХлопок — тот, в чистом халате.\"}','{\"text\": \"Про Сердце. Оно не злое. Оно голодное, как печка. Просто печка знает, что ты — дрова.\\\\n\\\\nСтену не трогай: она тёплая, ей это нравится.\\\\n\\\\nМусор из пробоин не бери. Он тёплый. Он ещё чей-то.\"}','{\"text\": \"Я иду наверх. Хочу посмотреть, откуда стреляли.\\\\nЕсли не вернусь, на плите будет ещё одна табличка. Не читай её вслух.\\\\n\\\\nP.S. Градирня — не башня. Это труба. Просто мы думали, что тепло уходит ВВЕРХ.\"}']}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 2,
+    "max": 4
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:sun",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:radiator",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:crucible",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:brazier",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:kalina_branch",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:nervous",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:magma_pearl",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:scorchite",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:lava_drop",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 1,
+    "max": 2
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:research_data_chip",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:anomalous_battery",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:sealed_duty_log",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "lrtactical:consumable",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      },
+      {
+       "function": "minecraft:set_nbt",
+       "tag": "{ConsumableId:\"lrtactical:ai2\"}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "bonus_rolls": 0.0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:berloga_blueprint",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "anomalyzone:legend_zone_blueprint",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 9
+    }
+   ]
+  }
+ ]
+}
