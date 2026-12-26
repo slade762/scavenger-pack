@@ -1,0 +1,19 @@
+filename = 'punchy-3.2c-forge-1.20.1.jar'
+name = 'Punchy!'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.2c'
+
+[download]
+hash = '839b5889c49717e409eaca3462363777afaf3422c0fceffdc1be26b3e7f1abb721e80e91a08cb70a1675cc26c84e6939d80e23e93e6faf655380e3fa48ae97c8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8aoMKplv/versions/wZ4NknFG/punchy-3.2c-forge-1.20.1.jar'
+
+[update.modrinth]
+mod-id = '8aoMKplv'
+version = 'wZ4NknFG'

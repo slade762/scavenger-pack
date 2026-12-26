@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "affectVanillaItems": true,
+  "positionMainX": -0.011,
+  "positionMainY": -0.003,
+  "positionMainZ": -0.3,
+  "rotationMainX": 0.0,
+  "rotationMainY": 0.0,
+  "rotationMainZ": 2.5281007,
+  "rotationOffX": 0.0,
+  "rotationOffY": 0.0,
+  "rotationOffZ": 0.0,
+  "adsTransitionSpeed": 1.017,
+  "nohands": false,
+  "hand1f": true,
+  "nearPlane": 0.001,
+  "hideSkinHatInTab": false,
+  "hideTaczHeadHitbox": false
+}

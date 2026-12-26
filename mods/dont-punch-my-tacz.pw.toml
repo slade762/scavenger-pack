@@ -1,0 +1,58 @@
+filename = 'dont-punch-my-tacz-v0.5.2-1.20.1-forge.jar'
+name = "Don't Punch My TACZ"
+side = 'client'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v0.5.2-1.20.1-forge'
+
+[download]
+hash = '068829c39e38e7b7dd8a778eb15bdbcd295d983f623949901049bafb7469cedc058ae0f8a96f57b90cda9cffecf6bc022d1bfdd3dfd9901c10eba33c8acbfbf9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BdT7bXL2/versions/bb5cCEvk/dont-punch-my-tacz-v0.5.2-1.20.1-forge.jar'
+
+[update.modrinth]
+mod-id = 'BdT7bXL2'
+version = 'bb5cCEvk'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8aoMKplv'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Cd3DYqzn'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'h2jXvxNR'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'SzzJttH8'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AiwNM9O0'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'eWiBLJ9R'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hB899VmG'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ZM3tt6p1'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'joEfVgkn'
+type = 'OPTIONAL'

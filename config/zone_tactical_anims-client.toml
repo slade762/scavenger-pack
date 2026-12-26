@@ -930,7 +930,7 @@
 	leafGlow = 1.75
 	#Distant terrain gets softer the deeper it is in the haze. 0 = off.
 	#Range: 0.0 ~ 2.0
-	fogBlur = 0.6
+	fogBlur = 1.25
 	#How tightly the leaf glow hugs the sun's direction: small = glows over a wide area, big = only right around the sun.
 	#Range: 0.5 ~ 8.0
 	leafGlowFocus = 2.0
@@ -947,10 +947,10 @@
 	debugView = 0
 	#Steadies the far distance while you stand still (blends with the last frame, stops Distant Horizons edge flicker). 0 = off.
 	#Range: 0.0 ~ 0.9
-	steadyDistance = 0.6
+	steadyDistance = 0.0
 	#Soft bloom: bright things (sun, sky gaps, lamps, fire) bleed a soft glow. 0 = off.
 	#Range: 0.0 ~ 2.0
-	bloom = 1.1
+	bloom = 1.5
 	#How bright something must be to glow (lower = more things glow).
 	#Range: 0.3 ~ 0.95
 	bloomThreshold = 0.85
@@ -1031,7 +1031,7 @@
 	#1.0.100: performance mode for slower PCs. Keeps the headlamps (lit ground, walls, plants, players and mobs,
 	#the visible beam), darker nights, the colour grade and the Zone FX. Turns off the costly parts: sun shadows
 	#(and light rays, entity shadows), haze, ground mist, bloom, reflections, steadyDistance, anti-aliasing, fog blur.
-	performanceMode = true
+	performanceMode = false
 	#1.0.106: keep your hand and gun as the native look drew them, even when another mod (Let There Be Atmosphere's
 	#colour grade, bloom, outlines) paints over the finished frame afterwards. The world keeps those effects.
 	#1.0.109: the native look takes your hand/gun from the copy made right after the hand pass. On by default (Ward confirmed 12/06 15:46).
@@ -1170,7 +1170,7 @@
 	#Range: 0.0 ~ 1.0
 	adsEyePivot = 0.65
 	#1.0.155: also apply it to normal items and empty hands (lighter; vanilla already bobs them while walking).
-	items = true
+	items = false
 	#Items that never get it (e.g. the PDA, so the map doesn't swim while you read it).
 	itemExclude = ["zone_pda:pda", "minecraft:filled_map"]
 	#Share of all of this kept while aiming down sights (1.0.155 default 0.6; 0.15 = the old near-steady aim).
