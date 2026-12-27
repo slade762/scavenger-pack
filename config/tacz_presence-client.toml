@@ -12,15 +12,15 @@
 	#Range: 0.1 ~ 5.0
 	AlertScale = 1.2
 	#Show 'NO AMMO' alert
-	NoAmmoEnabled = true
+	NoAmmoEnabled = false
 	#Color for 'NO AMMO' (Hex format: #RRGGBB)
 	NoAmmoColor = "#FF5555"
 	#Show 'RELOAD' alert
-	ReloadEnabled = true
+	ReloadEnabled = false
 	#Color for 'RELOAD' (Hex format: #RRGGBB)
 	ReloadColor = "#FF5555"
 	#Show 'LOW AMMO' alert
-	LowAmmoEnabled = true
+	LowAmmoEnabled = false
 	#Color for 'LOW AMMO' (Hex format: #RRGGBB)
 	LowAmmoColor = "#FFAA00"
 

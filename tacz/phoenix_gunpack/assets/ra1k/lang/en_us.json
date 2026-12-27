@@ -52,6 +52,10 @@
 	"ra1k.gun.nl545_fde.desc":"NL-545 GP in desert tan, 5.45x39.\nThe full-auto build of the bullpup.\nNot a QBZ-191. Don't ask.",
 	"ra1k.gun.nl545_black.name":"§8Custom Guns NL-545 GP (Black)",
 	"ra1k.gun.nl545_black.desc":"NL-545 GP in black, 5.45x39.\nThe full-auto build of the bullpup.\nNot a QBZ-191. Don't ask.",
+	"ra1k.gun.nl545_ap01.name":"§7Armoury Prototype No. 01",
+	"ra1k.gun.nl545_ap01.desc":"NL-545 in worn steel, 5.45x39.\nThe first rifle finished on the Armoury's own bench.\nBare steel, hand-stencilled.",
+	"ra1k.gun.nl545_ap02.name":"§8Armoury Prototype No. 02",
+	"ra1k.gun.nl545_ap02.desc":"NL-545 in gunmetal black, 5.45x39.\nThe second rifle finished on the Armoury's own bench.\nBlackened steel, hand-stencilled.",
 	
 	//v1.9
 	"ra1k.gun.ak57.name":"AK-57 SMG",

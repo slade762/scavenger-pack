@@ -327,7 +327,8 @@ function zfdHints(p, ip) {
   }
   // new player who hasn't talked to Tolik or opened the footlocker yet
   var pd = zfdPD(p)
-  if (!pd.getString('zone_bg') && !ip.hasFinishedQuest(ZFD.Q.wake) && !ip.hasActiveQuest(ZFD.Q.wake)) { zfdSay(p, 'Talk to Tolik, the man by your bed (right-click him)'); return }
+  // DEV COPY ONLY (Ward 12/26): the 'Talk to Tolik' hint is off here, it nagged in every singleplayer test. The SERVER's copy keeps it: never copy this file to the server.
+  if (false && !pd.getString('zone_bg') && !ip.hasFinishedQuest(ZFD.Q.wake) && !ip.hasActiveQuest(ZFD.Q.wake)) { zfdSay(p, 'Talk to Tolik, the man by your bed (right-click him)'); return }
   if (pd.getString('zone_bg') && !pd.getString('zone_outfit') && ip.hasActiveQuest(ZFD.Q.wake)) zfdSay(p, 'Your clothes are in the locker in the corner of the room')
 }
 
