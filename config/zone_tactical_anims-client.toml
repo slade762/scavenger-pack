@@ -1031,7 +1031,7 @@
 	#1.0.100: performance mode for slower PCs. Keeps the headlamps (lit ground, walls, plants, players and mobs,
 	#the visible beam), darker nights, the colour grade and the Zone FX. Turns off the costly parts: sun shadows
 	#(and light rays, entity shadows), haze, ground mist, bloom, reflections, steadyDistance, anti-aliasing, fog blur.
-	performanceMode = false
+	performanceMode = true
 	#1.0.106: keep your hand and gun as the native look drew them, even when another mod (Let There Be Atmosphere's
 	#colour grade, bloom, outlines) paints over the finished frame afterwards. The world keeps those effects.
 	#1.0.109: the native look takes your hand/gun from the copy made right after the hand pass. On by default (Ward confirmed 12/06 15:46).

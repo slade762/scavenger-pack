@@ -21,7 +21,9 @@
   ],
   "trees": {
     "*": {
-      "fallRate": 1.002,
+      "autumn": 0.496,
+      "fallRate": 0.0,
+      "glide": 1.998,
       "lifetime": 5.98
     }
   }

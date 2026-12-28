@@ -122,6 +122,27 @@ function zsrchRoll(srv, level, p, q, spot, cont) {
 // ---- shared spots
 // ---- hands-on (LootApi of the SCAVENGER mod)
 var zsrchHO = null
+// 12/28 (Ward: the search sound played endlessly in his inventory): Search Carefully marks everything from a chests/ table as not searched yet.
+// Loot taken by hand has no window to be searched in, so the mark went along into the player's inventory. Off with it.
+function zsrchBare(st) { try { var t = st.isEmpty() ? null : st.nbt; if (t && t.contains('SearchTimeRemaining')) st.removeTagKey('SearchTimeRemaining') } catch (e) { zsrchErr('bare', e) } return st }
+// Safety net, once a second: takes the mark off what a player already carries, and lets the mod check its own sound (it only does that while
+// something is being searched, so closing a window halfway left the sound on for good)
+var zsrchSC = null, zsrchScTick = 0
+ServerEvents.tick(function (event) {
+  if (++zsrchScTick % 20 !== 5 || zsrchSC === false) return
+  if (zsrchSC === null) {
+    try { zsrchSC = Platform.isLoaded('searchcarefully') ? Java.loadClass('org.yanbwe.searchcarefully.manager.SearchSoundSessionManager') : false } catch (e) { zsrchSC = false; zsrchErr('search sound', e) }
+    if (!zsrchSC) return
+    console.info('[zone] search: sound watch on')
+  }
+  event.server.players.forEach(function (p) {
+    try {
+      var inv = p.getInventory()
+      for (var i = 0; i < inv.getContainerSize(); i++) zsrchBare(inv.getItem(i))
+      zsrchSC.updateSoundSession(p)
+    } catch (e) { zsrchErr('search sound', e) }
+  })
+})
 function zsrchHands() {
   if (zsrchHO === null) { try { zsrchHO = Java.loadClass('com.slade.scavenger.loot.LootApi') } catch (e) { zsrchHO = false; zsrchErr('hands-on', e) } }
   return zsrchHO
@@ -137,7 +158,7 @@ function zsrchHandsOn(srv, level, p, q, spot, HO) {
       try {
         var params = new J.LPB(level).withParameter(J.LCP.ORIGIN, new J.V3(x + 0.5, y + 0.5, z + 0.5)).withParameter(J.LCP.THIS_ENTITY, p).withLuck(p.getLuck()).create(J.LCS.CHEST)
         var got = srv.getLootData().getLootTable(new J.RL(spot.t)).getRandomItems(params)
-        for (var g = 0; g < got.size() && b.size() < max; g++) b.add(got.get(g))
+        for (var g = 0; g < got.size() && b.size() < max; g++) b.add(zsrchBare(got.get(g)))
         HO.fill(level, x, y, z, b, Math.floor(now + span * (1 + Math.random() * 0.25)))
         if (spot.id) HO.setTag(level, x, y, z, spot.id)
       } catch (err) { zsrchErr('hands-on loot ' + spot.t, err) }
