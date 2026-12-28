@@ -116,7 +116,7 @@
 	#Blood detail. LOW: fewer drops, no extras (for weak computers). MEDIUM: fewer drops, no ceiling drips,
 	#rain runoff or clouds in bloody water. HIGH: all of it. ULTRA: more drops still.
 	#Allowed Values: LOW, MEDIUM, HIGH, ULTRA
-	bloodQuality = "ULTRA"
+	bloodQuality = "HIGH"
 	#Blood flies as hard as the hit: a punch drips close, a rifle round throws fast streaks and mist
 	#across the room, with a little back-spatter at the entry. Off = the classic spray.
 	forceSpray = false

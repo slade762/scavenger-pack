@@ -4,7 +4,18 @@
 // Anomaly Zone's own price line ("₽ 500") is taken off: it's the mod's base price, not what the barrel pays.
 let ZPTT = { warned: false, az: null, armor: null, block: null }
 function zpttHas(tag, k) { return !!(tag && tag.contains(k)) }
+// 12/27: a worn gun sells for its condition (scav_gunwear), same as the barrel (zone_gunwear_repair.js)
 function zpttPrice(D, stack) {
+  let n = zpttBase(D, stack)
+  if (n > 0 && String(stack.id) == 'tacz:modern_kinetic_gun') {
+    try {
+      if (!ZPTT.wear) ZPTT.wear = Java.loadClass('com.slade.gunwear.Wear')
+      n = Math.max(1, Math.floor(n * Number(ZPTT.wear.condition(stack))))
+    } catch (e) {}
+  }
+  return n
+}
+function zpttBase(D, stack) {
   let id = String(stack.id), tag = stack.nbt
   if (tag && tag.contains('zone_starter') && tag.getBoolean('zone_starter')) return id == 'tacz:modern_kinetic_gun' ? 0 : D.other.starter
   if (D.cash[id]) return 0
