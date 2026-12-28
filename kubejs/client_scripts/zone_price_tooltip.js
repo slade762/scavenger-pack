@@ -22,7 +22,7 @@ function zpttBase(D, stack) {
   if (D.wear && D.wear[id] !== undefined) return D.wear[id]   // 12/28: clothes from loot
   for (let i = 0; i < D.keep.length; i++) if (id.indexOf(D.keep[i]) == 0) return 0
   if (zpttHas(tag, 'BlockEntityTag') || zpttHas(tag, 'Items') || zpttHas(tag, 'contentsUuid')) return 0
-  if (D.meds && tag && (id == 'lrtactical:consumable' || id == 'lrtactical:throwable')) { let m = D.meds[String(tag.getString(id == 'lrtactical:consumable' ? 'ConsumableId' : 'ThrowableId'))]; if (m !== undefined) return m }
+  if (D.meds && tag && (id == 'lrtactical:consumable' || id == 'lrtactical:throwable')) { let m = D.meds[String(tag.getString(id == 'lrtactical:consumable' ? 'ConsumableId' : 'ThrowableId'))]; if (m !== undefined) { let mx = Number(stack.maxDamage); return mx > 0 ? Math.max(1, Math.floor(m * (mx - Number(stack.damageValue)) / mx)) : m } }   // 12/28: a used kit sells for the uses it has left (zone_tarkov_prices_more.js)
   if (D.exact[id] !== undefined) return D.exact[id]
   if (id == 'tacz:modern_kinetic_gun' && tag) { let g = D.guns[String(tag.getString('GunId'))]; if (g !== undefined) return g }
   if (id.indexOf('anomalyzone:') == 0 || id.indexOf('scavenger:') == 0) {

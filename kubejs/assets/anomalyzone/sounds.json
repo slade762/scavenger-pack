@@ -3,9 +3,56 @@
     "replace": true,
     "category": "players",
     "sounds": [
-      { "name": "anomalyzone:contamination/geiger_click_1", "stream": false, "volume": 0.35 },
-      { "name": "anomalyzone:contamination/geiger_click_2", "stream": false, "volume": 0.35 },
-      { "name": "anomalyzone:contamination/geiger_click_3", "stream": false, "volume": 0.35 }
+      {
+        "name": "anomalyzone:contamination/geiger_real_1",
+        "stream": false,
+        "volume": 0.35
+      },
+      {
+        "name": "anomalyzone:contamination/geiger_real_2",
+        "stream": false,
+        "volume": 0.35
+      },
+      {
+        "name": "anomalyzone:contamination/geiger_real_3",
+        "stream": false,
+        "volume": 0.35
+      },
+      {
+        "name": "anomalyzone:contamination/geiger_real_4",
+        "stream": false,
+        "volume": 0.35
+      },
+      {
+        "name": "anomalyzone:contamination/geiger_real_5",
+        "stream": false,
+        "volume": 0.35
+      },
+      {
+        "name": "anomalyzone:contamination/geiger_real_6",
+        "stream": false,
+        "volume": 0.35
+      },
+      {
+        "name": "anomalyzone:contamination/geiger_real_7",
+        "stream": false,
+        "volume": 0.35
+      },
+      {
+        "name": "anomalyzone:contamination/geiger_real_8",
+        "stream": false,
+        "volume": 0.35
+      },
+      {
+        "name": "anomalyzone:contamination/geiger_real_9",
+        "stream": false,
+        "volume": 0.35
+      },
+      {
+        "name": "anomalyzone:contamination/geiger_real_10",
+        "stream": false,
+        "volume": 0.35
+      }
     ]
   }
 }

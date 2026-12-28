@@ -32,6 +32,14 @@
 	#Seconds before the same player can be patched up again.
 	#Range: 0.0 ~ 600.0
 	healCooldown = 4.0
+	#1.29: start using a LesRaisins Tactical med while looking at a player and it is used on them (needs lrtactical 0.4+).
+	treatOthers = true
+	#How close (blocks) you have to be to start; one block more to finish.
+	#Range: 1.0 ~ 8.0
+	treatReach = 3.0
+	#Healing on somebody else is multiplied by this while you wear a medical bag (1.5 = 50% more).
+	#Range: 1.0 ~ 5.0
+	medicBonus = 1.5
 
 [ammoBag]
 	#Besides the item tag survival_essentials:ammo_bag_items,

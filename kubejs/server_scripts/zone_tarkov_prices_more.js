@@ -1,3 +1,4 @@
+// priority: -40
 // zone_tarkov_prices_more.js (Claude for Ward, 12/28): sell prices for loot that Old Moe still paid 10 rubles for. Prefix ztkm.
 // Loads after zone_sell_barrel, zone_meds and zone_tarkov_prices (alphabetical, one shared scope). zone_price_tags.js sends the same numbers
 // to the tooltips, so tooltip = barrel. Rule: about 20% of the shop price; things found in chests that a shop sells for millions far less.
@@ -45,6 +46,11 @@ function ztkmLow() {
   ztkmLowMap = m
   return m
 }
+// 12/28: a used kit sells for the uses it has left (zone_price_tooltip.js shows the same number: change both)
+function ztkmUsed(stack, price) {
+  var max = Number(stack.maxDamage)
+  return max > 0 ? Math.max(1, Math.floor(price * (max - Number(stack.damageValue)) / max)) : price
+}
 try {
   Object.keys(ZTKM.EXACT).forEach(function (k) { ZSB.ITEMS[k] = ZTKM.EXACT[k] / ZSB.RATE })
   Object.keys(ZTKM.WEAR).forEach(function (k) { ztkmWear['survival_essentials:' + k] = ZTKM.WEAR[k] })
@@ -52,7 +58,7 @@ try {
   var ztkmOldPrice = zsbPrice, ztkmOldOther = zsbOther
   // zone_meds.js loads BEFORE zone_sell_barrel.js, so its own price hook never found the barrel: every medkit and grenade sold for 10 (found 12/28)
   zsbPrice = function (stack) {
-    try { var k = typeof zmdsKey === 'function' ? zmdsKey(stack) : ''; if (k && ZMDS.SELL[k] !== undefined) return ZMDS.SELL[k] } catch (e) {}
+    try { var k = typeof zmdsKey === 'function' ? zmdsKey(stack) : ''; if (k && ZMDS.SELL[k] !== undefined) return ztkmUsed(stack, ZMDS.SELL[k]) } catch (e) {}
     try {
       var w = ztkmWear[String(stack.id)]
       if (w !== undefined) { var t = stack.nbt; return t && t.getBoolean('zone_starter') ? ZSB.OTHER.starter : w }

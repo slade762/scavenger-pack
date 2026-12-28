@@ -1,16 +1,17 @@
 {
-  "name": "item.lrtactical.ai2",
-  "tooltip": "item.lrtactical.ai2.desc",
-  "base_item": "lrtactical:consumable",
-  "data": {
-    "use_duration": 93,
-    "cooldown": 60,
-    "cooldown_category": "lrtactical:medical",
-    "stack_size": 10,
-    "max_durability": 0,
-    "draw_time": 14,
-    "put_away_time": 6,
-    "heal": 6.0,
-    "use_mode": "toggle"
-  }
+ "name": "item.lrtactical.ai2",
+ "tooltip": "item.lrtactical.ai2.desc",
+ "base_item": "lrtactical:consumable",
+ "data": {
+  "use_duration": 93,
+  "cooldown": 60,
+  "cooldown_category": "lrtactical:medical",
+  "stack_size": 1,
+  "max_durability": 40,
+  "draw_time": 14,
+  "put_away_time": 6,
+  "heal": 6.0,
+  "use_mode": "toggle",
+  "durability_damage": 1
+ }
 }

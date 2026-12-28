@@ -1,3 +1,4 @@
+// priority: -20
 // What Old Moe's sell barrel pays for the Tarkov valuables and other loot, rubles each (Claude for Ward, 12/23). Loads after zone_sell_barrel.js
 // (alphabetical, one shared scope) and adds them to its exact-price list; without that script it does nothing.
 // Made by scavenger-pack/looting/gen.py from picks.py (TK, PX): change prices there so the loot sheet stays right.
