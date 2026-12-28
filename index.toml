@@ -198,7 +198,7 @@ hash = "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58"
 
 [[files]]
 file = "config/cinematic_respawn.properties"
-hash = "a95d63f92e34f79340a61e24199c4f18161d780a5b4b795aaedaa201ff5ee583"
+hash = "2dada24ff9fe06d85faa108abf0a86f7a2230ea5a863e902a1581fb8a9b95937"
 
 [[files]]
 file = "config/cinematic-client.toml"
@@ -418,7 +418,7 @@ hash = "13aee892d000bdd43d88178fbcaa96549f28ae4ae528e1f1eacaf791742f9ec6"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "782ce7ed306a238962dee51a0449c7a0cb370e680e422d14ebb46e85c6c83ba8"
+hash = "aeffe25ef5e9e74346bb4043485e03cd8379734cb812b7798a43a22e4ce2b68f"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -610,7 +610,7 @@ hash = "6a455b11a74f6dfe1a41e8aff866bde270aca2a34ba752f350c1ba9daf5adb89"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "b901203991f3de6ba55f06e62fa9f85e5c2688a41b7984483078a236398191b4"
+hash = "5f46349623c3632bd8550387877ab62dcaf55547c64d23aa725571366a0e25b1"
 
 [[files]]
 file = "config/handson_delight-book.properties"
@@ -2530,11 +2530,11 @@ hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "9a00f2826a98770a3bdd900fcba4d1e41b51a137b61c0d462b4996aeafd39186"
+hash = "0e60f482f87fdef6a911f71e073f4e24837835eebf3b7a6d7534b1063adb0034"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "187eb5eb9e820291c2186035bc345844690753f7196223c0935b30cb2a972285"
+hash = "9b5f9d02678f9fd3a82f21cbb3fd9419c038b15c3043e92a2b7241cea4114b75"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -8796,10 +8796,6 @@ hash = "88ff435ab1cd0135dd5c126510d1b2f9095a1675f019f808807a859c11159943"
 file = "mods/raritycore-1201-14-4.pw.toml"
 hash = "641ff5905815959f31638dc867dd98ba3435b4f0aaa2e35205db68d788518e55"
 metafile = true
-
-[[files]]
-file = "mods/reforgedplaymod-1.20.1-0.3.1.jar"
-hash = "00a1f31b05db4abee5e8523ccc00aff4ec8b96b02c982386d90014276fd4604b"
 
 [[files]]
 file = "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar"
