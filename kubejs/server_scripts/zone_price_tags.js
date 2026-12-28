@@ -19,6 +19,7 @@ function zptgBuild() {
     })
   })
   if (typeof ZMDS !== 'undefined') d.meds = ZMDS.SELL   // 12/24: LesRaisins Tactical meds + grenades, by ConsumableId / ThrowableId (zone_meds.js)
+  if (typeof ztkmLow === 'function') { d.low = ztkmLow(); d.wear = ztkmWear }   // 12/28: zone_tarkov_prices_more.js
   zptgJson = JSON.stringify(d)
   return zptgJson
 }

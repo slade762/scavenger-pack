@@ -19,6 +19,7 @@ function zpttBase(D, stack) {
   let id = String(stack.id), tag = stack.nbt
   if (tag && tag.contains('zone_starter') && tag.getBoolean('zone_starter')) return id == 'tacz:modern_kinetic_gun' ? 0 : D.other.starter
   if (D.cash[id]) return 0
+  if (D.wear && D.wear[id] !== undefined) return D.wear[id]   // 12/28: clothes from loot
   for (let i = 0; i < D.keep.length; i++) if (id.indexOf(D.keep[i]) == 0) return 0
   if (zpttHas(tag, 'BlockEntityTag') || zpttHas(tag, 'Items') || zpttHas(tag, 'contentsUuid')) return 0
   if (D.meds && tag && (id == 'lrtactical:consumable' || id == 'lrtactical:throwable')) { let m = D.meds[String(tag.getString(id == 'lrtactical:consumable' ? 'ConsumableId' : 'ThrowableId'))]; if (m !== undefined) return m }
@@ -39,9 +40,10 @@ function zpttBase(D, stack) {
   if (!ZPTT.armor) { ZPTT.armor = Java.loadClass('net.minecraft.world.item.ArmorItem'); ZPTT.block = Java.loadClass('net.minecraft.world.item.BlockItem') }
   let item = stack.item
   if (item instanceof ZPTT.armor) return O.armor
-  if (item.isEdible()) return O.food
-  if (item instanceof ZPTT.block) return O.block
-  return O.item
+  let low = D.low && D.low[id] ? D.low[id] : 0   // 12/28: ore, crops, fish
+  if (item.isEdible()) return Math.max(low, O.food)
+  if (item instanceof ZPTT.block) return Math.max(low, O.block)
+  return Math.max(low, O.item)
 }
 function zpttFmt(n) { return String(Math.floor(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + ' \u20BD' }
 function zpttLines(D, stack) {

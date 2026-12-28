@@ -3,14 +3,15 @@
 // the NBT ConsumableId / ThrowableId says which one it is, so everything here goes by that id.
 // Old Tarkov / Anomaly Zone / Extinction meds they replace are taken off these shelves (Zoya's whole Meds tab too). The items still exist.
 // Runs after zone_armoury_infirmary, zone_bandit_work and zone_catalogues* load (alphabetical, one shared scope), before they register.
+// 12/28 (Ward): the doctors sell ONLY LesRaisins meds (+ Anti-Rads): bandage, Salewa and Grizzly are off the shelf.
 var ZMDS = {
   // [ConsumableId or item id, price, tab, tier (2 = Trusted 150, 3 = Friend 350)]
   STOCK: [
-    ['tarkovdayz:bandge', 4000, 'Dressings', 1], ['lrtactical:vaseline', 5000, 'Dressings', 1], ['lrtactical:goldenstar', 8000, 'Dressings', 1],
+    ['lrtactical:vaseline', 5000, 'Dressings', 1], ['lrtactical:goldenstar', 8000, 'Dressings', 1],
     ['lrtactical:ibuprofen', 5000, 'Pills', 1], ['lrtactical:amoxycillin', 12000, 'Pills', 1], ['itz:anti_rads', 15000, 'Pills', 1],
     ['lrtactical:ai2', 10000, 'Kits', 1], ['lrtactical:blood_pack', 20000, 'Kits', 2], ['lrtactical:cms', 30000, 'Kits', 2],
-    ['tarkovdayz:salewafirstaidkit', 30000, 'Kits', 2], ['lrtactical:carfak', 35000, 'Kits', 2],
-    ['stimshot:adrenaline_stim', 40000, 'Injectors', 3], ['tarkovdayz:grizzly', 80000, 'Kits', 3], ['lrtactical:surv12', 90000, 'Kits', 3]
+    ['lrtactical:carfak', 35000, 'Kits', 2],
+    ['stimshot:adrenaline_stim', 40000, 'Injectors', 3], ['lrtactical:surv12', 90000, 'Kits', 3]
   ],
   SELLERS: { 'Doc Ilya': 'the Scavengers', 'Shieldsister Lesya': 'The Armoury' },
   // what the sell barrel pays, rubles each (about 20% of the shop price)

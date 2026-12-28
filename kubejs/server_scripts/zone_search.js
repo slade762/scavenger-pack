@@ -10,6 +10,9 @@
 //  - every spot except chests and barrels (and blocks the mod doesn't know): the loot window below stays for those
 //  - nothing is hidden: looking through it IS the search. Shared mode only. Same tables, same restock times
 //  - the loot lives in the furniture (MrCrayfish storage) or in data/scavenger_loot.dat (everything else), not in 'zsrch_shared'
+// 12/28 LOOTR (scavenger 0.15.0): every Lootr chest and barrel is a hands-on spot too, wherever it stands, with its own loot table. No list and no command
+//  needed: the lid opens, the loot lies in it, shared, same restock rules. A chest that a script puts back fresh (labs, weekly chest, dungeons) has a
+//  new Lootr id = new loot at once. LOOTR false, /zone_search mode personal, or creative + sneaking = Lootr's own window as before.
 // A spot can also hide a quest item: players with that CNPC quest active find it in there (once per quest run).
 // Spots come from Zone Architect blueprints (zone_builder 'search' op -> global.zoneSearchAdd / zoneSearchDel, /build undo
 // removes them again) or by hand with the op commands. Creative players sneaking use the block normally (to edit furniture).
@@ -32,8 +35,13 @@ var ZSRCH = {
     [/attachment|wedding_ring|cryo_container|waveguide|reagent|industrial_bearing|callsign|research_tablet|radio_tube|biosample|lead_ingot|motor|injection|neurostim|barricade|salewa|kevlar|armor_plate|battery|headlamp|charm_|rubble/, 2.1],
     [/smoke$|tarkovdayz:(tea|tape|tplug|vitamin|potassium|salinebag_empty)$|enamel_mug|playing_cards|kitchen_knife|bent_wrench|test_tube|:bolt$|:cola$|mayonnaise|solyanka|stew_can|energy_drink|copper_wire$|chemtape/, 0.7]
   ],
+  LOOTR: true, LOOTR_ID: { 'lootr:lootr_chest': 1, 'lootr:lootr_trapped_chest': 1, 'lootr:lootr_barrel': 1 },
+  ONCE: { '-1201,71,51': 1 },   // never by time, only when a script puts a fresh chest there (zone_weekly_chests.js)
   // restock periods in in-game days (default 3, like the caches' Lootr refresh)
-  DAYS: { 'zone:scavenge/armory': 4, 'zone:scavenge/workshop': 4, 'zone:scavenge/storage': 4, 'zone:scavenge/camp': 4, 'zone:scavenge/lab': 4 },  // every other table: 3 days (12/09)
+  DAYS: { 'zone:scavenge/armory': 4, 'zone:scavenge/workshop': 4, 'zone:scavenge/storage': 4, 'zone:scavenge/camp': 4, 'zone:scavenge/lab': 4,
+    // the good chests (Lootr gave these once per player, ever)
+    'zone:chests/city_dungeon': 5, 'zone:chests/city_vault': 7, 'zone:chests/dungeon_t1': 7, 'zone:chests/cache_lab': 7, 'zone:chests/kollektor_stash': 7,
+    'zone:chests/tunnels_stash': 7, 'anomalyzone:': 7, 'anomalyzone:chests/zombie_house_barrel_household': 3, 'anomalyzone:chests/zombie_house_barrel_stash': 4 },  // every other table: 3 days (12/09)
   // window size in rows (default 2)
   ROWS: { 'zone:scavenge/trash': 1, 'zone:scavenge/bathroom': 1, 'zone:scavenge/storage': 3, 'zone:scavenge/armory': 3, 'zone:scavenge/lab': 3, 'zone:scavenge/camp': 3 },
   SOUND: ['minecraft:item.armor.equip_leather', 'minecraft:block.wool.hit', 'minecraft:item.bundle.drop_contents']
@@ -50,6 +58,15 @@ function zsrchLoad(srv) {
   return zsrchSpots
 }
 function zsrchSave(srv) { zbigPut(srv.persistentData, 'zone_search', JSON.stringify(zsrchSpots)) }   // 12/09: split save (zone_bigstr.js)
+function zsrchDays(t) { return ZSRCH.DAYS[t] || ZSRCH.DAYS[String(t).split(':')[0] + ':'] || 3 }
+// a Lootr chest or barrel as a spot, null = something else (or no hands-on looting right now)
+function zsrchLootr(srv, b) {
+  if (!ZSRCH.LOOTR || !ZSRCH.LOOTR_ID[String(b.id)] || !zsrchShared(srv)) return null
+  var HO = zsrchHands(), lv = srv.getLevel('minecraft:overworld')
+  if (!HO || typeof HO.lootrTable !== 'function') return null
+  var t = String(HO.lootrTable(lv, b.x, b.y, b.z))
+  return t ? { t: t, id: String(HO.lootrId(lv, b.x, b.y, b.z)) } : null
+}
 function zsrchTable(t) { t = String(t); return t.indexOf(':') >= 0 ? t : 'zone:scavenge/' + t }
 function zsrchJava() {
   if (zsrchJ) return zsrchJ
@@ -80,7 +97,7 @@ global.zoneSearchAdd = function (srv, x, y, z, table, q) {
 }
 global.zoneSearchDel = function (srv, x, y, z) { zsrchLoad(srv); var k = x + ',' + y + ',' + z; if (!zsrchSpots[k]) return false; delete zsrchSpots[k]; zsrchSave(srv); return true }
 // ---- one player's contents of one spot
-function zsrchPeriod(level, table) { var d = ZSRCH.DAYS[table] || 3; return Math.floor(Number(level.getDayTime()) / (24000 * d)) }
+function zsrchPeriod(level, table) { var d = zsrchDays(table); return Math.floor(Number(level.getDayTime()) / (24000 * d)) }
 function zsrchRows(table) { return ZSRCH.ROWS[table] || 2 }
 // hide a stack until it has been searched
 function zsrchHide(st) {
@@ -113,14 +130,16 @@ function zsrchHands() {
 function zsrchHandsOn(srv, level, p, q, spot, HO) {
   var x = q[0], y = q[1], z = q[2]
   if (!HO.inUse(level, x, y, z)) {
-    var now = Number(level.getDayTime()), span = 24000 * (ZSRCH.DAYS[spot.t] || 3), e = Number(HO.restockAt(level, x, y, z))
-    if (e < 0 || now >= e || e - now > span * 1.3) {
+    var now = Number(level.getDayTime()), span = 24000 * zsrchDays(spot.t), e = Number(HO.restockAt(level, x, y, z))
+    if (ZSRCH.ONCE[q.join(',')] && e >= 0) e = now + 1
+    if (e < 0 || now >= e || e - now > span * 1.3 || (spot.id && String(HO.tag(level, x, y, z)) !== spot.id)) {
       var J = zsrchJava(), b = HO.batch(), max = zsrchRows(spot.t) * 9
       try {
         var params = new J.LPB(level).withParameter(J.LCP.ORIGIN, new J.V3(x + 0.5, y + 0.5, z + 0.5)).withParameter(J.LCP.THIS_ENTITY, p).withLuck(p.getLuck()).create(J.LCS.CHEST)
         var got = srv.getLootData().getLootTable(new J.RL(spot.t)).getRandomItems(params)
         for (var g = 0; g < got.size() && b.size() < max; g++) b.add(got.get(g))
         HO.fill(level, x, y, z, b, Math.floor(now + span * (1 + Math.random() * 0.25)))
+        if (spot.id) HO.setTag(level, x, y, z, spot.id)
       } catch (err) { zsrchErr('hands-on loot ' + spot.t, err) }
     }
   }
@@ -146,7 +165,7 @@ function zsrchLiveSave(srv, key) {
 function zsrchLiveGet(srv, level, p, key, spot, inv) {
   var l = zsrchLive[key]
   if (l && l.views.length) return l
-  var J = zsrchJava(), rows = zsrchRows(spot.t), now = Number(level.getDayTime()), span = 24000 * (ZSRCH.DAYS[spot.t] || 3)
+  var J = zsrchJava(), rows = zsrchRows(spot.t), now = Number(level.getDayTime()), span = 24000 * zsrchDays(spot.t)
   var menu = rows === 1 ? J.CM.oneRow(0, inv) : rows === 3 ? J.CM.threeRows(0, inv) : J.CM.twoRows(0, inv), cont = menu.getContainer()
   var root = srv.persistentData.getCompound('zsrch_shared'), rec = root.getCompound(key), e = Number(rec.getLong('e'))
   if (root.contains(key) && now < e && e - now <= span * 1.3) {
@@ -263,6 +282,7 @@ BlockEvents.rightClicked(function (event) {
     if (!p || String(b.dimension) !== 'minecraft:overworld') return
     zsrchLoad(srv)
     var key = b.x + ',' + b.y + ',' + b.z, spot = zsrchSpots[key]
+    if (ZSRCH.LOOTR_ID[String(b.id)]) spot = zsrchLootr(srv, b)
     if (!spot) return
     if (p.isCreative() && p.isShiftKeyDown()) return   // builders edit the furniture as usual
     var HO = zsrchShared(srv) ? zsrchHands() : false, lv = srv.getLevel('minecraft:overworld')
@@ -346,6 +366,7 @@ ServerEvents.commandRegistry(function (event) {
         var HO = zsrchHands(), lv = srv.getLevel('minecraft:overworld')
         if (HO && HO.supports(lv, q[0], q[1], q[2])) { if (HO.inUse(lv, q[0], q[1], q[2])) return; HO.unmark(lv, q[0], q[1], q[2]) }
         root.remove(k); delete zsrchLive[k]; n++ })
+      try { var HF = zsrchHands(); if (HF && typeof HF.forgetNear === 'function') n += Number(HF.forgetNear(srv.getLevel('minecraft:overworld'), Math.floor(p.x), Math.floor(p.y), Math.floor(p.z), 32)) } catch (e) { zsrchErr('reset', e) }   // 12/28: Lootr chests too
       srv.persistentData.put('zsrch_shared', root)
       zsrchSay(ctx.source, n + ' search spots within 32 blocks are fresh again'); return 1 }))
     .then(C.literal('mode').then(C.literal('shared').executes(function (ctx) { return zsrchModeCmd(ctx, 'shared') })).then(C.literal('personal').executes(function (ctx) { return zsrchModeCmd(ctx, 'personal') }))))

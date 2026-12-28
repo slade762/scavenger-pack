@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "affectVanillaItems": false,
+  "affectVanillaItems": true,
   "positionMainX": -0.011,
   "positionMainY": -0.003,
   "positionMainZ": -0.3,
