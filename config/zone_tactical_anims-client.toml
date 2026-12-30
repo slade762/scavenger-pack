@@ -867,7 +867,7 @@
 	#Shadow map size: 512, 1024, 2048 or 4096. Bigger = sharper but slower. With shadowDistance 48,
 	#1024 gives about 10 texels per block (crisp, slightly pixel-edged).
 	#Range: 512 ~ 4096
-	shadowResolution = 4096
+	shadowResolution = 1024
 	#How dark shadows are. 0.45 = shaded side is 45% darker in full sun.
 	#Range: 0.0 ~ 0.9
 	shadowStrength = 0.85
