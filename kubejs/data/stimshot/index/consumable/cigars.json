@@ -1,0 +1,20 @@
+{
+  "name": "item.stimshot.cigars",
+  "base_item": "lrtactical:consumable",
+  "desc": "item.stimshot.cigars.desc",
+  "data": {
+    "use_duration": 190,
+    "cooldown": 17,
+    "cooldown_category": "stimshot:cigars",
+    "stack_size": 3,
+    "max_durability": 0,
+    "durability_damage": 1,
+    "draw_time": 17,
+    "put_away_time": 10,
+    "heal": -1,
+    "food": 1,
+    "saturation": 0,
+    "use_mode": "toggle",
+    "effects": []
+  }
+}

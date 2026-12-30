@@ -4,7 +4,7 @@
   "extended_mag_ammo_amount": [
     20,
     50,
-    50
+    60
   ],
   "script": "ra1k:gun_logic",
   "script_param": {

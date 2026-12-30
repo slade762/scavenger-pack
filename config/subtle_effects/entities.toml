@@ -93,8 +93,8 @@ lessViewBlocking = false
 playerFell = true
 mobFell = true
 landMaceAttack = true
-playerRunning = true
-mobRunning = true
+playerRunning = false
+mobRunning = false
 playerRunningRequiresSpeed = false
 
 [burning]

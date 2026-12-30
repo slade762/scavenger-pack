@@ -17,7 +17,7 @@
 		#Enable visible breath from players and mobs in cold places
 		coldBreath = true
 		#Enable dust kicked up when running or landing on loose ground such as sand, dirt, gravel and snow
-		footstepDust = true
+		footstepDust = false
 		#Enable pollen drifting off flowers during the day
 		pollen = false
 		#Enable spores drifting off moss and mushrooms
