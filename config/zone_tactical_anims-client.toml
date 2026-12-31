@@ -930,7 +930,7 @@
 	leafGlow = 2.6250000000000004
 	#Distant terrain gets softer the deeper it is in the haze. 0 = off.
 	#Range: 0.0 ~ 2.0
-	fogBlur = 2.0
+	fogBlur = 2.5
 	#How tightly the leaf glow hugs the sun's direction: small = glows over a wide area, big = only right around the sun.
 	#Range: 0.5 ~ 8.0
 	leafGlowFocus = 2.0
