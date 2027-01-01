@@ -1,0 +1,3 @@
+#Stereo sounds of enemies, other players and blocks get a direction. false = as before.
+directionalSounds = true
+

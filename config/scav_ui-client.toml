@@ -2,4 +2,6 @@
 gearScreen = true
 #Our own buy, sell, storage and Esc screens. false = the old ones.
 zoneScreens = true
+#Our own hotbar, food and water lines. false = the old ones.
+zoneHud = true
 

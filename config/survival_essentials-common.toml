@@ -68,6 +68,11 @@
 	#1.6: walking speed lost with the Expedition Pack's compartment completely full (0.10 = 10%; scales with how full it is)
 	#Range: 0.0 ~ 0.5
 	expeditionSlowdown = 0.1
+	#1.37: one backpack per player, worn or carried. A second one stays on the ground or is put at your feet. Not in creative.
+	onePackOnly = true
+	#1.38: walking speed lost with the biggest pack's own 54 places completely full (running is off anyway)
+	#Range: 0.0 ~ 0.5
+	haulSlowdown = 0.15
 
 [materialsBag]
 	#1.1: besides anything placeable as a block and the item tag survival_essentials:materials_bag_items

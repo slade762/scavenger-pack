@@ -24,6 +24,14 @@
     {
       "id": "herbalists_delight:weeping_fern_tea",
       "required": false
+    },
+    {
+      "id": "tarkovdayz:tea",
+      "required": false
+    },
+    {
+      "id": "herbalists_delight:sky_lily_smoothie",
+      "required": false
     }
   ]
 }
