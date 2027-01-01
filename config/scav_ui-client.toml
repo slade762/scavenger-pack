@@ -1,3 +1,5 @@
 #The SCAVENGER Gear screen instead of the Curios inventory. false = the old screen.
 gearScreen = true
+#Our own buy, sell, storage and Esc screens. false = the old ones.
+zoneScreens = true
 

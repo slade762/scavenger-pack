@@ -867,7 +867,7 @@
 	#Shadow map size: 512, 1024, 2048 or 4096. Bigger = sharper but slower. With shadowDistance 48,
 	#1024 gives about 10 texels per block (crisp, slightly pixel-edged).
 	#Range: 512 ~ 4096
-	shadowResolution = 2048
+	shadowResolution = 1024
 	#How dark shadows are. 0.45 = shaded side is 45% darker in full sun.
 	#Range: 0.0 ~ 0.9
 	shadowStrength = 0.85
@@ -930,7 +930,7 @@
 	leafGlow = 2.6250000000000004
 	#Distant terrain gets softer the deeper it is in the haze. 0 = off.
 	#Range: 0.0 ~ 2.0
-	fogBlur = 2.5
+	fogBlur = 2.0
 	#How tightly the leaf glow hugs the sun's direction: small = glows over a wide area, big = only right around the sun.
 	#Range: 0.5 ~ 8.0
 	leafGlowFocus = 2.0

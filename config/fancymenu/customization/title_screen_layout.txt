@@ -464,7 +464,7 @@ vanilla_button {
   unhover_sound_volume = 1.0
   unhover_sound_channel = master
   automated_button_clicks = 0
-  is_hidden = false
+  is_hidden = true
   label = QUIT
   label_base_color = #D6D1C0
   label_hover_color = #D8B225
@@ -637,7 +637,7 @@ vanilla_button {
   unhover_sound_volume = 1.0
   unhover_sound_channel = master
   automated_button_clicks = 0
-  is_hidden = false
+  is_hidden = true
   label = MODS
   label_base_color = #D6D1C0
   label_hover_color = #D8B225
@@ -725,7 +725,7 @@ vanilla_button {
   unhover_sound_volume = 1.0
   unhover_sound_channel = master
   automated_button_clicks = 0
-  is_hidden = false
+  is_hidden = true
   label = MULTIPLAYER
   label_base_color = #D6D1C0
   label_hover_color = #D8B225
@@ -898,7 +898,7 @@ vanilla_button {
   unhover_sound_volume = 1.0
   unhover_sound_channel = master
   automated_button_clicks = 0
-  is_hidden = false
+  is_hidden = true
   label = SINGLEPLAYER
   label_base_color = #D6D1C0
   label_hover_color = #D8B225
@@ -986,7 +986,7 @@ vanilla_button {
   unhover_sound_volume = 1.0
   unhover_sound_channel = master
   automated_button_clicks = 0
-  is_hidden = false
+  is_hidden = true
   label = OPTIONS
   label_base_color = #D6D1C0
   label_hover_color = #D8B225
@@ -1500,64 +1500,5 @@ vanilla_button {
   unhover_sound_channel = master
   automated_button_clicks = 0
   is_hidden = true
-}
-
-element {
-  element_type = image
-  instance_identifier = 89e82bb4-31c5-42dc-a1d5-540c325a96b6-1794720340438
-  source = [source:local]/config/fancymenu/assets/scavenger_logo.png
-  repeat_texture = false
-  nine_slice_texture = false
-  nine_slice_texture_border_x = 5
-  nine_slice_texture_border_y = 5
-  image_tint = #FFFFFF
-  restart_animated_on_menu_load = false
-  anchor_point = mid-centered
-  x = -120
-  y = -84
-  width = 240
-  height = 60
-  appearance_delay = no_delay
-  disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
-  auto_sizing = false
-  auto_sizing_base_screen_width = 0
-  auto_sizing_base_screen_height = 0
-  auto_sizing_base_gui_scale = 0.0
-  sticky_anchor = false
-  stay_on_screen = true
-  enable_parallax = false
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  layer_hidden_in_editor = false
-  advanced_rotation_mode = false
-  advanced_vertical_tilt_mode = false
-  advanced_horizontal_tilt_mode = false
-  should_be_affected_by_decoration_overlays = true
-  in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
-  advanced_width = -2147483648
-  advanced_height = -2147483648
-  stretch_x = false
-  stretch_y = false
-  appearance_delay_seconds = 1.0
-  disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  parallax_intensity_x = 0.5
-  parallax_intensity_y = 0.5
-  rotation_degrees = 0.0
-  advanced_rotation_degrees = 0.0
-  vertical_tilt_degrees = 0.0
-  advanced_vertical_tilt_degrees = 0.0
-  horizontal_tilt_degrees = 0.0
-  advanced_horizontal_tilt_degrees = 0.0
-  element_loading_requirement_container_identifier = 0dab51df-309a-48b2-bd5f-e94ef4d4afd9-1794720340438
-  [loading_requirement_container_meta:0dab51df-309a-48b2-bd5f-e94ef4d4afd9-1794720340438] = [groups:][instances:]
 }
 

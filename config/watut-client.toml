@@ -30,7 +30,7 @@
 	#This is for the older non dynamic GUI only. If there isnt an exact Gui available for what the player is using, it will show the Chest Gui. If this is false, it will show nothing, lots of modded Guis will use this for now
 	showPlayerActiveGuiIfNotExactMatch = true
 	#Show 'Player is typing...' on the chat screen
-	screenTypingVisible = true
+	screenTypingVisible = false
 	#Adjust the X position where the 'Player is typing...' text shows in the chat Gui
 	#Range: > -2147483648
 	screenTypingRelativePosition_X = 0
