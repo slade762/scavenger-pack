@@ -930,7 +930,7 @@
 	leafGlow = 2.6250000000000004
 	#Distant terrain gets softer the deeper it is in the haze. 0 = off.
 	#Range: 0.0 ~ 2.0
-	fogBlur = 1.9000000000000001
+	fogBlur = 1.9
 	#How tightly the leaf glow hugs the sun's direction: small = glows over a wide area, big = only right around the sun.
 	#Range: 0.5 ~ 8.0
 	leafGlowFocus = 2.0
@@ -985,7 +985,7 @@
 	headlampBeamHazeOthers = 0.025
 	#1.0.27: ground mist: drifting banks lying in low ground, heavy at night and dawn, thin at midday, thicker in rain. 0 = off.
 	#Range: 0.0 ~ 3.0
-	mist = 2.5500000000000003
+	mist = 2.55
 	#World height (Y) the mist lies at; ground below it fills up, ground above it pokes out.
 	#Range: 0.0 ~ 200.0
 	mistLevel = 70.0

@@ -133,3 +133,16 @@ curiosInventory = true
 	#Range: 0.1 ~ 2.0
 	entityScale = 0.55
 
+#1.39 wallet on the belt, front left. Same meaning as the herb pouch's numbers
+[wallet]
+	#Range: -1.0 ~ 1.0
+	x = 0.14
+	#Range: -1.0 ~ 2.0
+	y = 0.64
+	#Range: -1.0 ~ 1.0
+	z = -0.135
+	#Range: -1.0 ~ 1.0
+	zJacket = -0.21
+	#Range: 0.1 ~ 2.0
+	scale = 0.42
+
